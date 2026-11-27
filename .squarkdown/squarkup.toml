@@ -6,7 +6,7 @@ github = 'Sup2point0/Assort'
 
 [errors]
 strict = true
-on-error = 'warn'
+on-error = 'kill'
 file-already-exists = 'overwrite'
 link-broken = 'mark-dead'
 link-inactive = 'mark-dead'
@@ -25,13 +25,13 @@ exclude = [
 
 [charm]
 flags = [
-	"feat", "index",
-	"dev", "depr", "archive",
-	"deep", # immerse
-	"woozy", # confuse
+	'feat', 'index',
+	'dev', 'depr', 'archive',
+	'deep', # immerse
+	'woozy', # confuse
 ]
 fields = [
-	"font",
+	'font',
 ]
 
 [out]
@@ -47,7 +47,7 @@ escape-braces = true
 repair-tables = true
 
 [assets]
-base-path = "/Assort/"
+base-path = '/Assort/'
 folder = '.assets/'
 site-assets-folder = '.assets/.site/'
 
