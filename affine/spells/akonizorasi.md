@@ -1,4 +1,9 @@
 # Vision-Sharpening Charm
+<!-- #SQUARK live!
+| dest = affine/spells/akonizorasi
+| capt = Affine Spell
+| series = spells / affine
+-->
 
 {desc}
 

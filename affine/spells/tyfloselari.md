@@ -1,4 +1,9 @@
 # Spell
+<!-- #SQUARK live!
+| dest = affine/spells/tyfloselari
+| capt = Affine Spell
+| series = spells / affine
+-->
 
 {desc}
 

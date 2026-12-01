@@ -1,4 +1,9 @@
-incantacion# Restoryzacion Charm
+# Restoryzacion Charm
+<!-- #SQUARK live!
+| dest = affine/spells/anastrophys
+| capt = Affine Spell
+| series = spells / affine
+-->
 
 {desc}
 

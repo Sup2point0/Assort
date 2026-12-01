@@ -1,4 +1,9 @@
-incantacion# Searing Sparks
+# Searing Sparks
+<!-- #SQUARK live!
+| dest = affine/spells/fonikospitha
+| capt = Affine Spell
+| series = spells / affine
+-->
 
 {desc}
 

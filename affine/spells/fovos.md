@@ -1,4 +1,9 @@
-incantacion# Spell
+# Spell
+<!-- #SQUARK live!
+| dest = affine/spells/fovos
+| capt = Affine Spell
+| series = spells / affine
+-->
 
 {desc}
 

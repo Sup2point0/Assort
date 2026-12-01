@@ -1,4 +1,9 @@
-incantacion# Deflection Spell
+# Deflection Spell
+<!-- #SQUARK live!
+| dest = affine/spells/volektrepis
+| capt = Affine Spell
+| series = spells / affine
+-->
 
 {desc}
 

@@ -1,4 +1,9 @@
-incantacion# Evincing Charm
+# Evincing Charm
+<!-- #SQUARK live!
+| dest = affine/spells/ypopyphanys
+| capt = Affine Spell
+| series = spells / affine
+-->
 
 {desc}
 
