@@ -1,4 +1,9 @@
 # Vitalis
+<!-- #SQUARK live!
+| dest = affine/affinitys/vitalis
+| capt = Affinity
+| series = affinities / affine
+-->
 
 > *For the same affinity used for negative purposes, see [antevitalis](antevitalis.md).*
 

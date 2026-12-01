@@ -1,4 +1,9 @@
 # Incorporealis
+<!-- #SQUARK live!
+| dest = affine/affinitys/incorporealis
+| capt = Affinity
+| series = affinities / affine
+-->
 
 > *Not to be confused with [invis](invis.md).*
 

@@ -1,9 +1,9 @@
 # Koniokinetis
-<!-- #SQUARK live! dev!
+<!-- #SQUARK live!
 | dest = affine/affinitys/koniokinetis
 | desc = The ability to psychokinetically control dust and other fine particulates
 | capt = Affinity
-| series = affine / affinities
+| series = affinities / affine
 | tags = long
 -->
 

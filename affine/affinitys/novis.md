@@ -1,4 +1,9 @@
 # Novis
+<!-- #SQUARK live!
+| dest = affine/affinitys/novis
+| capt = Affinity
+| series = affinities / affine
+-->
 
 > *Not to be confused with [invisibility](invisibility.md).*
 

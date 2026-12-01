@@ -1,4 +1,9 @@
 # Invis
+<!-- #SQUARK live!
+| dest = affine/affinitys/invis
+| capt = Affinity
+| series = affinities / affine
+-->
 
 > *Not to be confused with [novis](novis.md) (viral invisiblity) or [incorporealis](incorporealis.md) (incorporeality).*
 
