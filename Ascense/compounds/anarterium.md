@@ -1,4 +1,8 @@
 # Anarterium
+<!-- #SQUARK live!
+| dest = ascense/compounds/anarterium
+| series = compounds / ascense
+-->
 
 {desc}
 

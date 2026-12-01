@@ -1,4 +1,8 @@
 # Elements
+<!-- #SQUARK live!
+| dest = ascense/elements
+| series = ascense / lists
+-->
 
 | element | symbol |
 | :------ | :----- |

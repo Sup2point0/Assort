@@ -1,4 +1,8 @@
 # Lycium
+<!-- #SQUARK live!
+| dest = ascense/elements/lycium
+| series = elements / ascense
+-->
 
 {desc}
 

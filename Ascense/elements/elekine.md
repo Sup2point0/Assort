@@ -1,4 +1,8 @@
 # Elekine
+<!-- #SQUARK live!
+| dest = ascense/elements/elekine
+| series = elements / ascense
+-->
 
 {desc}
 

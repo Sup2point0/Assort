@@ -1,4 +1,8 @@
 # Mebium
+<!-- #SQUARK live!
+| dest = ascense/elements/mebium
+| series = elements / ascense
+-->
 
 {desc}
 

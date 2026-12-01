@@ -1,4 +1,8 @@
 # Cypton
+<!-- #SQUARK live!
+| dest = ascense/elements/cypton
+| series = elements / ascense
+-->
 
 {desc}
 

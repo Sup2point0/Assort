@@ -1,4 +1,8 @@
 # Sepron
+<!-- #SQUARK live!
+| dest = ascense/elements/sepron
+| series = elements / ascense
+-->
 
 {desc}
 

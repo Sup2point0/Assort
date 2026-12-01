@@ -1,4 +1,8 @@
 # Sharmium
+<!-- #SQUARK live!
+| dest = ascense/elements/sharmium
+| series = elements / ascense
+-->
 
 {desc}
 

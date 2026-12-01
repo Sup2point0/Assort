@@ -1,4 +1,8 @@
 # Gingaxium
+<!-- #SQUARK live!
+| dest = ascense/compounds/gingaxium
+| series = compounds / ascense
+-->
 
 {desc}
 

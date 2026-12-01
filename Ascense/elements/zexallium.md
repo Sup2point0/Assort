@@ -1,4 +1,8 @@
 # Zexallium
+<!-- #SQUARK live!
+| dest = ascense/elements/zexallium
+| series = elements / ascense
+-->
 
 {desc}
 

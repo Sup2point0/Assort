@@ -1,4 +1,8 @@
 # Superium
+<!-- #SQUARK live!
+| dest = ascense/elements/superium
+| series = elements / ascense
+-->
 
 {desc}
 
