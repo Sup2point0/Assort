@@ -24,8 +24,6 @@ The ultimate rhythm game.
 
 I don’t get how you can get better than this. It’s literally perfect. You can create anything in it, heck, you can even emulate other rhythm games in it. The graphics are simple, sure, but they’re elegant, and the devs do some super creative stuff with what they’ve got.
 
-> See [Phigros](../Phigros) for more.
-
 ### CHUNITHM
 I was actually so excited when I first found it, ideky. I think I’d just hyped it up myself, and after coming up empty at so many arcades, all the excitement had built up when I finally did find one.
 
