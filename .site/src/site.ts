@@ -9,12 +9,13 @@ export const BASE = dev ? "" : "/Assort";
 import type { PageData } from "#scripts/types";
 
 import { TAGS } from "./tags";
-import { pages, series, tags } from "#src/data/site.json" with { type: "json" };
+import { stats, pages, series, tags } from "#src/data/site.json" with { type: "json" };
 
 /** Aggregated site data from Squarkdown. */
-export const SITE: SiteData = {
+export const SITE: SiteData =
+{
+	stats,
 	pages,
-
 	series: Object.fromEntries(
 		Object.entries(series)
 		.map(([series, data]) => [
@@ -26,7 +27,6 @@ export const SITE: SiteData = {
 			}
 		])
 	),
-
 	tags: Object.fromEntries(
 		Object.entries(tags)
 		.map(([tag, pages]) => [

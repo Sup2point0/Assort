@@ -6,7 +6,7 @@ github = 'Sup2point0/Assort'
 
 [errors]
 strict = true
-on-error = 'kill'
+on-error = 'warn'
 file-already-exists = 'overwrite'
 link-broken = 'mark-dead'
 link-inactive = 'mark-dead'
