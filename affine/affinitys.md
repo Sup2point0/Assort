@@ -1,5 +1,6 @@
 # Affinitys
-<!-- #SQUARK live!
+<!-- #SQUARK live! index!
+| index = affinities
 | dest = affine/affinitys
 | desc = All the known affinitys
 | series = affine / lists

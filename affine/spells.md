@@ -1,4 +1,9 @@
 # Affinical Spells
+<!-- #SQUARK live! index!
+| index = spells
+| dest = affine / spells
+| series = affine / lists
+-->
 
 | spell | incantacion | effects |
 | :---- | :------------ | :------ |
