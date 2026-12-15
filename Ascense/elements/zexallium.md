@@ -36,7 +36,7 @@
   </tr>
   <tr>
     <td> etymologics </td>
-    <td> Japanese <em>zexal</em> + English </em>-ium</em> ‘element’ </td>
+    <td> Japanese <em>zexal</em> + English <em>-ium</em> ‘element’ </td>
   </tr>
   <tr>
     <td> category </td>

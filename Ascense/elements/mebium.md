@@ -36,7 +36,7 @@
   </tr>
   <tr>
     <td> etymologics </td>
-    <td> <a href="https://ultra.fandom.com/wiki/Ultraman_Mebius_(character)">Ultraman <em>Mebius</em></a> + English </em>-ium</em> ‘element’ </td>
+    <td> <a href="https://ultra.fandom.com/wiki/Ultraman_Mebius_(character)">Ultraman <em>Mebius</em></a> + English <em>-ium</em> ‘element’ </td>
   </tr>
   <tr>
     <td> category </td>
