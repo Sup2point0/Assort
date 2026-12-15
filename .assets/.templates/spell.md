@@ -10,7 +10,7 @@
   <tr>
     <td> class </td>
     <td> – </td>
-  </th>
+  </tr>
   <tr>
     <td> effects </td>
     <td> – </td>

@@ -15,7 +15,7 @@
   <tr>
     <td> class </td>
     <td> counterspell </td>
-  </th>
+  </tr>
   <tr>
     <td> effects </td>
     <td> deflects projectiles or spells </td>

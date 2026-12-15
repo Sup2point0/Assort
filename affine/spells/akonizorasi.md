@@ -15,7 +15,7 @@
   <tr>
     <td> class </td>
     <td> charm </td>
-  </th>
+  </tr>
   <tr>
     <td> effects </td>
     <td> temporarily enhances vision </td>
