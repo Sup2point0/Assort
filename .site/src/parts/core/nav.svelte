@@ -60,6 +60,7 @@ import NavLink from "./nav.link.svelte";
 			<NavLink text="decks" intern="yugioh/decks" />
 			<NavLink text="cards" intern="yugioh/cards" />
 			<NavLink text="lore" intern="yugioh/lore" />
+			<NavLink text="thoughts" intern="yugioh/thoughts" />
 		</NavLink>
 		<NavLink text="AirAttack 3" intern="games/aa3" />
 		<NavLink text="Asphalt Fantasy" intern="games/asphalt-fantasy" />
