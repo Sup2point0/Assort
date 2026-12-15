@@ -69,6 +69,7 @@ a {
 
 .right {
 	flex: 1;
+	max-width: max-content;
 	display: flex;
 	flex-flow: row wrap;
 	justify-content: end;
