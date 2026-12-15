@@ -8,8 +8,8 @@ import SITE from "#src/site";
 <article>
 	<table><tbody>
 		<tr>
-			<th> Built on </th>
-			<td> {SITE.stats.build_on} </td>
+			<th> Last built on </th>
+			<td> {SITE.stats.built_on} </td>
 		</tr>
 		<tr>
 			<th> Pages </th>

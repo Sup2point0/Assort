@@ -45,6 +45,7 @@ export default SITE;
 /** Aggregated site data from Squarkdown. */
 interface SiteData
 {
+	stats: Record<string, unknown>
 	pages: Record<string, PageData>
 
 	series:
