@@ -2,7 +2,7 @@
 <!-- #SQUARK live! dev!
 | dest = yugioh/art
 | desc = My favourite Yu-Gi-Oh card arts
-| series = yugioh / lists
+| series = yugioh-thoughts / yugioh / lists
 | tags = opinion
 -->
 

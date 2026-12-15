@@ -3,7 +3,7 @@
 | dest = yugioh/creating-custom-cards
 | capt = Exploring what goes into creating custom Yu-Gi-Oh cards
 | desc = My thoughts on what goes into a good custom Yu-Gi-Oh archetype, after creating countless myself.
-| series = yugioh / writing / opinion
+| series = yugioh-thoughts / yugioh / writing / opinion
 | tags = long
 | date = 2024 September
 -->

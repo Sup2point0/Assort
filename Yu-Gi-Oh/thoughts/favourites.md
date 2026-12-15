@@ -4,7 +4,7 @@
 | title = Favourites / Yu-Gi-Oh!
 | desc = My favourites in Yu-Gi-Oh!
 | head = Yu-Gi-Oh! Favourites
-| series = yugioh / lists / fav
+| series = yugioh-thoughts / yugioh / lists / fav
 | tags = opinion
 -->
 
