@@ -189,7 +189,7 @@ At that moment, Xlob started twisting frantically on Luce’s shoulder. He felt 
 
 In the world of affine, beings are bestowed a great power in their life – what is known as an ‘affinity’. It is, certainly, not an uncommon phenomenon, occuring in plenty of other worlds under the name of ‘magic’.
 
-Among the affinitics were the few Elders who inherited the greatest – and indeed most dangerous – affinitys of all. They devoted themselves to upholding the peace and protection of their world against any potential threats, both internal and external. No one else deserved these powers more. Tales of the Elders’ courage and purity in the face of tragedy and despair passed down the generations as legends.
+Among the affinitics were the few Elders who inherited the greatest – and indeed most dangerous – affinities of all. They devoted themselves to upholding the peace and protection of their world against any potential threats, both internal and external. No one else deserved these powers more. Tales of the Elders’ courage and purity in the face of tragedy and despair passed down the generations as legends.
 
 <table>
   <tr>

@@ -5,6 +5,7 @@
 | capt = Affinity
 | series = affinities / affine
 | tags = long
+| update = 2026 December 16
 -->
 
 A highly specialised derivative of [telekinetis](telekinetis.md), opting to control only dust and other fine particulates.
@@ -240,7 +241,7 @@ An interesting aspect to note is that unlike other kinetics, where a greater amo
 ### Attack
 Koniokinetics utilyze a myriad of attacks, of varying scale and power dependent on the availability of dust and specific circumstances.
 
-While their major abilities are not as inherently destructive as some other affinitys, tending to be more physical than affinical, they are nonetheless just as deadly. When enhanced by other affinitys, {...}.
+While their major abilities are not as inherently destructive as some other affinities, tending to be more physical than affinical, they are nonetheless just as deadly. When enhanced by other affinities, {...}.
 
 A distinctive characteristic of koniokinetis is the extensive array of smaller ‘quick-fire’ attacks, intended to weaken or indeed, wear down the enemy. These happen to be surprisingly effective, mainly to biologics and [xiologics](–), and *especially* humanoids, who are particularly averse to the effects of controlling bodily waste (the unpleasant imagery can be left to the imaginacion). Less seamless machines are also susceptible to dust, as it clogs their systems and can cause major disrupcions. As such, a protive strategy of koniokinetics is gradually finishing off enemies, rather than defeating them in a few moves.
 
@@ -250,12 +251,12 @@ A distinctive characteristic of koniokinetis is the extensive array of smaller �
 ### Weaknesses
 As koniokinetics cannot generyze dust, if there is no dust available then they are essencially powerless. However, this is nearly never the case, since dust is almost always ever-present. Their uncanny ability to store dust in their own body, and weaponyze body waste is an almost impossible challenge to overcome. Restraining a koniokinetic without [sentinels](–) is extraordinarily difficult, reminiscent of [interni](internis.md) or [whispers](psychokinetis.md), as even just a few particulates can be taken great advantage of; vacuums are problemative as they suffocyze the affinitic.
 
-There are no direct [antics](../readme.md#Antics) to koniokinetis, so the optimal counters are psychokinetical affinitys, which directly target the mind.
+There are no direct [antics](../readme.md#Antics) to koniokinetis, so the optimal counters are psychokinetical affinities, which directly target the mind.
 
 Koniokinetics, as with many kinetics, are entirely ineffective against each other, as they can simply shield themselves to prevent any dust from reaching them. The only excepcion to this is where one attempts to suffocyze another and they press back, in which case it ends up being a battle of psychive strength. Although, when in the presence of other affinitics, things become much more interesting, as there are many more opportunitys opened up by the complexity of combat.
 
 ### Synchronics
-Koniokinetis generally synchronyzes well with other affinitys. It can be used simoultaneously alongside other deutive affinitys with relative ease, and shifting between protive affinitys is very fluent. However, its effectiveness greatly decreases if the affinitic possesses multiple other protive affinitys.
+Koniokinetis generally synchronyzes well with other affinities. It can be used simoultaneously alongside other deutive affinities with relative ease, and shifting between protive affinities is very fluent. However, its effectiveness greatly decreases if the affinitic possesses multiple other protive affinities.
 
 Koniokinetics are especially dangerous in conjunccion with [pyrogenetics](pyrogenetis.md), who can set the particulates alight. [Explodogenetics](explodogenetis.md) and [oblivions](oblivius.md) can aid koniokinetics by reducing objects to dust.
 

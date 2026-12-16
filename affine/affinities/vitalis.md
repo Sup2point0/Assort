@@ -3,11 +3,12 @@
 | dest = affine/affinities/vitalis
 | capt = Affinity
 | series = affinities / affine
+| update = 2026 December 16
 -->
 
 > *For the same affinity used for negative purposes, see [antevitalis](antevitalis.md).*
 
-One of the most invaluable affinitys, the ability to control health.
+One of the most invaluable affinities, the ability to control health.
 
 
 <table>

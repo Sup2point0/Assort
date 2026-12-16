@@ -4,6 +4,7 @@
 | dest = affine
 | desc = magic, the way I envision it
 | series = affine
+| update = 2026 December 16
 -->
 
 > [!Note]
@@ -11,7 +12,7 @@
 
 *Affine* – magic or supernaturalism – is a phenomenon present in certain [xeriques](../xeriqui/readme.md), in particular the [Supxerique](../xeriqui/xeriques.md#supxerique).
 
-See [affinities](affinities/) for a full list of affinitys, or [spells](spells/) for a list of affinical spells. Here are some cool ones to check out first!
+See [affinities](affinities/) for a full list of affinities, or [spells](spells/) for a list of affinical spells. Here are some cool ones to check out first!
 
 ### Affinities
 📁 [koniokinetis](affinities/koniokinetics.md)  
@@ -29,7 +30,7 @@ See [affinities](affinities/) for a full list of affinitys, or [spells](spells/)
 
 ## Nomenclature
 
-Throughout different xeriques and in different contexts, affinitys and affinitics may be known by different names. For most, there is usually a *absolute* name ([*telekinetis*](affinities/telekinetis.md), [*psychosynchronis*](affinities/psychosynchronis.md)), which follows certain naming structures; and a *colloquial* name, often a regular word ([*whisper*](affinities/psychokinetic.md), [*legend*](affinities/legacy.md)). In formal or official scenarios, the absolute name is preferred, while informally the colloquial is often used. Often, affinitys will have a colloquial name for the affinitic, but not the affinity ([*accelis*](affinities/accelis.md), [*swift*](affinities/accelis.md)) – as such, in regular usage the absolute name tends to be used for the affinity, and the colloquial for the affinitic.
+Throughout different xeriques and in different contexts, affinities and affinitics may be known by different names. For most, there is usually a *absolute* name ([*telekinetis*](affinities/telekinetis.md), [*psychosynchronis*](affinities/psychosynchronis.md)), which follows certain naming structures; and a *colloquial* name, often a regular word ([*whisper*](affinities/psychokinetic.md), [*legend*](affinities/legacy.md)). In formal or official scenarios, the absolute name is preferred, while informally the colloquial is often used. Often, affinities will have a colloquial name for the affinitic, but not the affinity ([*accelis*](affinities/accelis.md), [*swift*](affinities/accelis.md)) – as such, in regular usage the absolute name tends to be used for the affinity, and the colloquial for the affinitic.
 
 
 <br>
@@ -73,9 +74,9 @@ Transporting something.
 
 ## Channels
 
-The various ways in which affinitys can be harnessed.
+The various ways in which affinities can be harnessed.
 
-To illustrate the differences, consider a [novus](affinities/novis.md). Usually, they will be a haptive novus – *haptonovis* – which means they can turn objects invisible by touching them. A rarer optic novus – *optonovis* – can achieve this simply by looking at objects. An even rarer psychive novus – *psychonovis* – can do this just by thinking about it, meaning they can affect objects they cannot see, sense or know exist. This is generally the hierarchy of power between the 3 channels, with psychive being the most potent – not that this means haptive affinitys are weak. Notice the signficant difference is range: while haptive affinitics must come into contact, psychive affinitics can attack from afar, which is more effective.
+To illustrate the differences, consider a [novus](affinities/novis.md). Usually, they will be a haptive novus – *haptonovis* – which means they can turn objects invisible by touching them. A rarer optic novus – *optonovis* – can achieve this simply by looking at objects. An even rarer psychive novus – *psychonovis* – can do this just by thinking about it, meaning they can affect objects they cannot see, sense or know exist. This is generally the hierarchy of power between the 3 channels, with psychive being the most potent – not that this means haptive affinities are weak. Notice the signficant difference is range: while haptive affinitics must come into contact, psychive affinitics can attack from afar, which is more effective.
 
 ### Psychive
 
@@ -107,7 +108,7 @@ While one’s mind is all that is required, psychive affinitics tend to find it 
   </tr>
 </table>
 
-Affinitys that channel through physical contact. This can be directly touching the skin, or through surfaces. If the latter, the exact constraints are variable. Generally, the thicker the surface, the less effective the affinity; penetrativity varies between affinitys, and can be improved through training. Rarely, an affinity can be especially penetrative, allowing the affinitic to freely affect any objects that are touching each other, as long as they all link back to xin.
+Affinitys that channel through physical contact. This can be directly touching the skin, or through surfaces. If the latter, the exact constraints are variable. Generally, the thicker the surface, the less effective the affinity; penetrativity varies between affinities, and can be improved through training. Rarely, an affinity can be especially penetrative, allowing the affinitic to freely affect any objects that are touching each other, as long as they all link back to xin.
 
 ### Proxive
 
@@ -154,7 +155,7 @@ The target *must* be visible for the affinity to be effective; even if its prese
   </tr>
 </table>
 
-Affinitys that stem from within an affinitic’s [affine core](foundational%20principles%20of%20affine.md). Notice that this is different to psychive – channelling innate affinitys feels like part of oneself, as natural as moving a limb.
+Affinitys that stem from within an affinitic’s [affine core](foundational%20principles%20of%20affine.md). Notice that this is different to psychive – channelling innate affinities feels like part of oneself, as natural as moving a limb.
 
 In moments of extreme emotion or circumstances, affinitics may unwittingly channel through their core, which releases affine far more powerful than normal.
 
@@ -192,7 +193,7 @@ Affinitys that retain their effect while no longer being controled.
 
 ## Affinitics
 
-The topic of the various **aspects** of affinitys.
+The topic of the various **aspects** of affinities.
 
 The aspects are generally dictated into 3 classes:
 - applyzation » *attack*, *defence*, *support*, *utility*
@@ -214,7 +215,7 @@ Supportive capability and significance.
 Usefulness in regular life.
 
 ### Affine
-Raw affine concentration. Some affinitys harness significantly more affine, like [necromancy](affinities/necromancy.md), while others less so, like [automorphis](affinities/automorphis.md). Affinical affinitics focus on unlocking and releasing more of this affine.
+Raw affine concentration. Some affinities harness significantly more affine, like [necromancy](affinities/necromancy.md), while others less so, like [automorphis](affinities/automorphis.md). Affinical affinitics focus on unlocking and releasing more of this affine.
 
 ### Power
 Raw strength and force. A notable example of its significance is with [telekinetics](affinities/telekinetis.md), for whom sheer strength of mind is hugely valued.
@@ -244,16 +245,16 @@ How far its effect can reach. Affinitys with further ranges are more effective a
 | especially high | enhanced psychive ~ anything further |
 
 ### Harmony
-How well it harmonyzes with xenotive affinitys. Certain affinitys may tend to clash with other affinitys, while some can harmonyze with any. Almost always, protive affinitys are less harmonical than deutive affinitys, as affinitics usually only have single or double protics.
+How well it harmonyzes with xenotive affinities. Certain affinities may tend to clash with other affinities, while some can harmonyze with any. Almost always, protive affinities are less harmonical than deutive affinities, as affinitics usually only have single or double protics.
 
 ### Synchrony
-How easy switching between it and xenotive affinitys is; also known as *fluency*. Not all affinitys can readily switch to another, and very few can freely mix, being constantly used interchangeably.
+How easy switching between it and xenotive affinities is; also known as *fluency*. Not all affinities can readily switch to another, and very few can freely mix, being constantly used interchangeably.
 
 ### Versatility
-General versatility in all aspects. Versatility is rare among affinitys, as almost all are specialyzed with distinct strengths and weaknesses.
+General versatility in all aspects. Versatility is rare among affinities, as almost all are specialyzed with distinct strengths and weaknesses.
 
 ### Enhancement
-Potential enhancement by other affinitys.
+Potential enhancement by other affinities.
 
 ### Competency
 How difficult it is to reach a level of competency.
@@ -267,4 +268,4 @@ How difficult it is to properly master.
 
 ## Evolution
 
-Most affinitys are entirely unique, spontaneously emerging. Some deryve from others through evolution, changing or specialising the way in which the affinity is harnessed. The *prime* affinitys are the primordial fundamental superpowers bestowed upon the first affinitics, and indeed remain the most common.
+Most affinities are entirely unique, spontaneously emerging. Some deryve from others through evolution, changing or specialising the way in which the affinity is harnessed. The *prime* affinities are the primordial fundamental superpowers bestowed upon the first affinitics, and indeed remain the most common.
