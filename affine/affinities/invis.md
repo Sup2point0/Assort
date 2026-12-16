@@ -1,6 +1,6 @@
 # Invis
 <!-- #SQUARK live!
-| dest = affine/affinitys/invis
+| dest = affine/affinities/invis
 | capt = Affinity
 | series = affinities / affine
 -->

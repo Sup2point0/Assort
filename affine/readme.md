@@ -7,18 +7,16 @@
 -->
 
 > [!Note]
-> Everything in this folder is written in [Antarctican English](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md). Most words are recognyzable, but those that may be ambiguous will have a [link](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/dict.md 'watch out for these!') you can hover over, to view its standard English equivalent.
->
-> I’m currently in the process of undoing this, so bear with me...
+> Everything in this folder was written in [Antarctican English](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md). I’m currently in the process of undoing this...
 
 *Affine* – magic or supernaturalism – is a phenomenon present in certain [xeriques](../xeriqui/readme.md), in particular the [Supxerique](../xeriqui/xeriques.md#supxerique).
 
-See [affinities](affinitys/) for a full list of affinitys, or [spells](spells/) for a list of affinical spells. Here are some cool ones to check out first!
+See [affinities](affinities/) for a full list of affinitys, or [spells](spells/) for a list of affinical spells. Here are some cool ones to check out first!
 
-### Affinitys
-📁 [koniokinetis](affinitys/koniokinetics.md)  
-📁 [novis](affinitys/novis.md)  
-📁 [vitalis](affinitys/vitalis.md)  
+### Affinities
+📁 [koniokinetis](affinities/koniokinetics.md)  
+📁 [novis](affinities/novis.md)  
+📁 [vitalis](affinities/vitalis.md)  
 
 ### Spells
 📂 [asphyxiskotadi](spells/asphyxiskotadi.md)  
@@ -31,7 +29,7 @@ See [affinities](affinitys/) for a full list of affinitys, or [spells](spells/) 
 
 ## Nomenclature
 
-Throughout different xeriques and in different contexts, affinitys and affinitics may be known by different names. For most, there is usually a *absolute* name ([*telekinetis*](affinitys/telekinetis.md), [*psychosynchronis*](affinitys/psychosynchronis.md)), which follows certain naming structures; and a *colloquial* name, often a regular word ([*whisper*](affinitys/psychokinetic.md), [*legend*](affinitys/legacy.md)). In formal or official scenarios, the absolute name is preferred, while informally the colloquial is often used. Often, affinitys will have a colloquial name for the affinitic, but not the affinity ([*accelis*](affinitys/accelis.md), [*swift*](affinitys/accelis.md)) – as such, in regular usage the absolute name tends to be used for the affinity, and the colloquial for the affinitic.
+Throughout different xeriques and in different contexts, affinitys and affinitics may be known by different names. For most, there is usually a *absolute* name ([*telekinetis*](affinities/telekinetis.md), [*psychosynchronis*](affinities/psychosynchronis.md)), which follows certain naming structures; and a *colloquial* name, often a regular word ([*whisper*](affinities/psychokinetic.md), [*legend*](affinities/legacy.md)). In formal or official scenarios, the absolute name is preferred, while informally the colloquial is often used. Often, affinitys will have a colloquial name for the affinitic, but not the affinity ([*accelis*](affinities/accelis.md), [*swift*](affinities/accelis.md)) – as such, in regular usage the absolute name tends to be used for the affinity, and the colloquial for the affinitic.
 
 
 <br>
@@ -77,7 +75,7 @@ Transporting something.
 
 The various ways in which affinitys can be harnessed.
 
-To illustrate the differences, consider a [novus](affinitys/novis.md). Usually, they will be a haptive novus – *haptonovis* – which means they can turn objects invisible by touching them. A rarer optic novus – *optonovis* – can achieve this simply by looking at objects. An even rarer psychive novus – *psychonovis* – can do this just by thinking about it, meaning they can affect objects they cannot see, sense or know exist. This is generally the hierarchy of power between the 3 channels, with psychive being the most potent – not that this means haptive affinitys are weak. Notice the signficant difference is range: while haptive affinitics must come into contact, psychive affinitics can attack from afar, which is more effective.
+To illustrate the differences, consider a [novus](affinities/novis.md). Usually, they will be a haptive novus – *haptonovis* – which means they can turn objects invisible by touching them. A rarer optic novus – *optonovis* – can achieve this simply by looking at objects. An even rarer psychive novus – *psychonovis* – can do this just by thinking about it, meaning they can affect objects they cannot see, sense or know exist. This is generally the hierarchy of power between the 3 channels, with psychive being the most potent – not that this means haptive affinitys are weak. Notice the signficant difference is range: while haptive affinitics must come into contact, psychive affinitics can attack from afar, which is more effective.
 
 ### Psychive
 
@@ -88,7 +86,7 @@ To illustrate the differences, consider a [novus](affinitys/novis.md). Usually, 
   </tr>
   <tr>
     <td> examples </td>
-    <td> <a href="affinitys/telekinetis.md"></a> </td>
+    <td> <a href="affinities/telekinetis.md"></a> </td>
   </tr>
 </table>
 
@@ -105,7 +103,7 @@ While one’s mind is all that is required, psychive affinitics tend to find it 
   </tr>
   <tr>
     <td> examples </td>
-    <td> <a href="affinitys/.md"></a> </td>
+    <td> <a href="affinities/.md"></a> </td>
   </tr>
 </table>
 
@@ -120,7 +118,7 @@ Affinitys that channel through physical contact. This can be directly touching t
   </tr>
   <tr>
     <td> examples </td>
-    <td> <a href="affinitys/vitakinetis.md"><em>proxivitalis</em></a> </td>
+    <td> <a href="affinities/vitakinetis.md"><em>proxivitalis</em></a> </td>
   </tr>
 </table>
 
@@ -135,7 +133,7 @@ Affinitys that work at close range, very similar to haptive. These usually chann
   </tr>
   <tr>
     <td> examples </td>
-    <td> <a href="affinitys/explodokinetis.md">opto-explodokinetis</a> </td>
+    <td> <a href="affinities/explodokinetis.md">opto-explodokinetis</a> </td>
   </tr>
 </table>
 
@@ -152,7 +150,7 @@ The target *must* be visible for the affinity to be effective; even if its prese
   </tr>
   <tr>
     <td> examples </td>
-    <td> <a href="affinitys/invisibility.md">invisibility</a>, <a href="affinitys/automorphis.md">automorphis</a> </td>
+    <td> <a href="affinities/invisibility.md">invisibility</a>, <a href="affinities/automorphis.md">automorphis</a> </td>
   </tr>
 </table>
 
@@ -216,10 +214,10 @@ Supportive capability and significance.
 Usefulness in regular life.
 
 ### Affine
-Raw affine concentration. Some affinitys harness significantly more affine, like [necromancy](affinitys/necromancy.md), while others less so, like [automorphis](affinitys/automorphis.md). Affinical affinitics focus on unlocking and releasing more of this affine.
+Raw affine concentration. Some affinitys harness significantly more affine, like [necromancy](affinities/necromancy.md), while others less so, like [automorphis](affinities/automorphis.md). Affinical affinitics focus on unlocking and releasing more of this affine.
 
 ### Power
-Raw strength and force. A notable example of its significance is with [telekinetics](affinitys/telekinetis.md), for whom sheer strength of mind is hugely valued.
+Raw strength and force. A notable example of its significance is with [telekinetics](affinities/telekinetis.md), for whom sheer strength of mind is hugely valued.
 
 ### Control
 How easy it is to control. Often, the greater the power, the harder it is to properly control, hence why training is so vital. Control is one of the most valued aspects, and should never be disregarded.

@@ -42,8 +42,8 @@ import NavLink from "./nav.link.svelte";
 	<section>
 		<h2> Realms </h2>
 		<NavLink text="affine" intern="affine" hover="Magic">
-			<NavLink text="affinitys" intern="affine/affinitys" />
-			<NavLink text="spells"    intern="affine/spells" />
+			<NavLink text="affinities" intern="affine/affinities" />
+			<NavLink text="spells"     intern="affine/spells" />
 		</NavLink>
 		<NavLink text="Ascense" intern="ascense" hover="Fictional Elements">
 			<NavLink text="elements"  intern="ascense/elements" />
