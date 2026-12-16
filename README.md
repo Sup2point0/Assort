@@ -88,6 +88,10 @@ I’ve licensed Assort under [CC BY-SA<sup>↗</sup>](https://creativecommons.or
 
 ## Generative AI
 
+<a href="https://brainmade.org">
+  <img align="right" height="40" src=".assets/brainmade.svg" />
+</a>
+
 See [AI](AI.md) o7
 
 
