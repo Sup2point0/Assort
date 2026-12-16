@@ -2,6 +2,8 @@
 <!-- #SQUARK live! index!
 | index = botc-characters
 | dest = botc/characters
+| head = Homebrew <em>Blood on the Clocktower</em> Characters
+| title = Homebrew Characters
 | series = botc / lists
 | date = 2026 December 16
 | update = 2026 December 16

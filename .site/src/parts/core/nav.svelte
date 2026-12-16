@@ -62,6 +62,9 @@ import NavLink from "./nav.link.svelte";
 			<NavLink text="lore" intern="yugioh/lore" />
 			<NavLink text="thoughts" intern="yugioh/thoughts" />
 		</NavLink>
+		<NavLink text="Blood on the Clocktower" intern="botc">
+			<NavLink text="homebrew characters" intern="botc/characters" />
+		</NavLink>
 		<NavLink text="AirAttack 3" intern="games/aa3" />
 		<NavLink text="Asphalt Fantasy" intern="games/asphalt-fantasy" />
 		<NavLink text="Plants vs Zombies 2" intern="games/pvz2" />
