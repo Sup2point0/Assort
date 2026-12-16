@@ -13,7 +13,7 @@
 
 *Affine* – magic or supernaturalism – is a phenomenon present in certain [xeriques](../xeriqui/readme.md), in particular the [Supxerique](../xeriqui/xeriques.md#supxerique).
 
-See [affinitys](affinitys.md) for a full list of affinitys, or [spells](spells.md) for a list of affinical spells. Here are some cool ones to check out first!
+See [affinitys](affinitys/) for a full list of affinitys, or [spells](spells.md) for a list of affinical spells. Here are some cool ones to check out first!
 
 ### Affinitys
 📁 [koniokinetis](affinitys/koniokinetics.md)  
