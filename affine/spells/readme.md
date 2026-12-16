@@ -5,18 +5,18 @@
 | series = affine / lists
 -->
 
-| spell | incantacion | effects |
+| spell | incantation | effects |
 | :---- | :------------ | :------ |
-| [vision-sharpening charm](spells/akonizorasi.md) | *akonizorasi* | enhances vision |
-| [–](spells/akontizo.md) | *akontizo* | |
-| [restoryzacion charm](spells/anastrophys.md) | *anastrophys* | |
-| [ultra restoryzacion charm](spells/anastrophys%20kalos.md) | *anastrophys kalos* | |
-| [darkchoke curse](spells/asphyxiskotadi.md) | *asphyxiskotadi* | suffocyzes target in darkness |
-| [searing sparks](spells/fonikospitha.md) | *fonikospitha* | |
-| [hex of terrors](spells/ephialtes) | *ephialtes* | induces nightmares on target |
-| [jinx of fear](spells/fovos.md) | *fovos* | induces fear in target |
-| [–](spells/horizo.md) | *horizo* | |
-| [–](spells/tyfloselari.md) | *tyfloselari* | dispels stream of blinding light at target |
-| [–](spells/veloskryos.md) | *veloskryos* | |
-| [deflection spell](spells/volektrepis.md) | *volektrepis* | deflects projectiles or spells |
-| [evincing charm](spells/ypopyphanys.md) | *ypopyphanys* | reveals true nature of target |
+| [vision-sharpening charm](akonizorasi.md) | *akonizorasi* | enhances vision |
+| [–](akontizo.md) | *akontizo* | |
+| [restorisation charm](anastrophys.md) | *anastrophys* | |
+| ultra restorisation charm | *anastrophys kalos* | |
+| [darkchoke curse](asphyxiskotadi.md) | *asphyxiskotadi* | suffocyzes target in darkness |
+| [searing sparks](fonikospitha.md) | *fonikospitha* | |
+| [hex of terrors](ephialtes) | *ephialtes* | induces nightmares on target |
+| [jinx of fear](fovos.md) | *fovos* | induces fear in target |
+| [–](horizo.md) | *horizo* | |
+| [–](tyfloselari.md) | *tyfloselari* | dispels stream of blinding light at target |
+| [–](veloskryos.md) | *veloskryos* | |
+| [deflection spell](volektrepis.md) | *volektrepis* | deflects projectiles or spells |
+| [evincing charm](ypopyphanys.md) | *ypopyphanys* | reveals true nature of target |
