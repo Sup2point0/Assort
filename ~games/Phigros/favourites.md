@@ -1,6 +1,6 @@
 # Favourite Charts
 <!-- #SQUARK live!
-| dest = games/phigros/favourites
+| dest = phigros/favourites
 | series = phigros / fav / games / lists
 -->
 
