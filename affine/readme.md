@@ -15,7 +15,7 @@
 See [affinities](affinities/) for a full list of affinities, or [spells](spells/) for a list of affinical spells. Here are some cool ones to check out first!
 
 ### Affinities
-📁 [koniokinetis](affinities/koniokinetics.md)  
+📁 [koniokinetis](affinities/koniokinetis.md)  
 📁 [novis](affinities/novis.md)  
 📁 [vitalis](affinities/vitalis.md)  
 
