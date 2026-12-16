@@ -103,6 +103,10 @@ article
 			font-size: 90%;
 		}
 
+		&.dev {
+			background: colour.change($col-cyan, $alpha: 0.4);
+			.gfm-alert-indicator { color: $col-cyan }
+		}
 		&.tip {
 			background: colour.change($col-yellow, $alpha: 20%);
 			.gfm-alert-indicator { color: $col-yellow }

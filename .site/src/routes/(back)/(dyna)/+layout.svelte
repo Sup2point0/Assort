@@ -27,6 +27,13 @@ let { children } = $props();
 		<Header />
 
 		<article>
+			{#if page.data.flags?.includes("dev")}
+				<blockquote class="gfm-alert dev">
+					<p class="gfm-alert-indicator"> UNDER DEVELOPMENT </p>
+					<p> This page is unfinished! </p>
+				</blockquote>
+			{/if}
+
 			{#if children != undefined}
 				{@render children()}
 			{:else}
