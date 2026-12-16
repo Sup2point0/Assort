@@ -18,6 +18,17 @@
 | character | text |
 | --------- | ---- |
 | Metallurgist | Once per game, at night, choose a dead player: they gain a random Townsfolk ability. If evil, they lose their dead vote. |
+|| Each night*, you learn how many players *attempted* to kill a player in the night. |
+
+
+<br>
+
+
+## Outsiders
+
+| character | text |
+| --------- | ---- |
+|| Once per game, if a player (except the Demon) chooses you in the night, they die. |
 
 
 <br>
@@ -31,6 +42,7 @@
 | Enchantress | The Demon registers as good. Each night, choose a player (not yourself): they register as evil until dusk. |
 | Heartbleed | Each night*, choose a player (different to last night): if woken tonight, they can choose to sleep. If they choose not to, they die after being put to sleep. |
 | Phagocyte | Your 2 Townsfolk neighbours are poisoned. If you die by execution, they die in the night. **[-1 Outsider]** |
+|| Each night*, you may pick an alive player and a dead player; the former dies and the latter is resurrected but poisoned until dusk. |
 
 
 <br>
@@ -47,3 +59,6 @@
 | Oblivion | Each night*, choose 1 alive player: they die. Alternatively, choose 3 dead players: they (silently) lose their dead votes. |
 | Starfrost | Each night*, choose a player: they are poisoned and cannot wake in the night to use their ability. Each night, if evil nominated today, all poisoned players die. |
 | Virulent | Each night*, choose a player: they die. You may choose to turn them evil, but you cannot use this ability tomorrow. |
+|| Each night*, choose a player: they die. If an alive player publicly claims to be evil during the day, you can choose 3 players that night, but you must include that player. |
+|| Minions wake with you in the night. Each night*, choose up to 3 players; next day, if anyone votes for their execution, they die immediately. |
+|| Each night*, choose a player: they are poisoned. Minions do not know who you are, and vice versa. After the Minions guess who you are in the night, any poisoned player dies immediately. |
