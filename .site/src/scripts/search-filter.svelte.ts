@@ -18,6 +18,7 @@ export class SearchFilter
 		}
 
 		return pages
+			.filter(page => !page.flags?.includes("woozy"))
 			.map(page =>
 				[
 					Math.max(
