@@ -6,8 +6,6 @@ export const BASE = dev ? "" : "/Assort";
 
 
 // == SITE == //
-import type { PageData } from "#scripts/types";
-
 import { TAGS } from "./tags";
 import { stats, pages, series, tags } from "#src/data/site.json" with { type: "json" };
 

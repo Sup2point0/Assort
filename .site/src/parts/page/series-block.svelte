@@ -6,12 +6,11 @@ An expanded block containing links to other pages that are part of the same seri
 <script lang="ts">
 
 import { SITE, BASE } from "#src/site";
-import type { PageData } from "#scripts/types";
 
 import { page } from "$app/state";
 
 
-let data = $derived(page.data as PageData);
+let data = $derived(page.data);
 
 </script>
 

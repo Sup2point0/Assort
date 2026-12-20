@@ -12,7 +12,7 @@
 <script lang="ts">
 
 import { Nav, Footer } from "#parts/core";
-import { Header, Tags, SeriesBlock } from "#parts/page";
+import { Header, Blockquotes, Tags, SeriesBlock } from "#parts/page";
 
 import { page } from "$app/state";
 
@@ -27,12 +27,7 @@ let { children } = $props();
 		<Header />
 
 		<article>
-			{#if page.data.flags?.includes("dev")}
-				<blockquote class="gfm-alert dev">
-					<p class="gfm-alert-indicator"> UNDER DEVELOPMENT </p>
-					<p> This page is unfinished! </p>
-				</blockquote>
-			{/if}
+			<Blockquotes data={page.data} />
 
 			{#if children != undefined}
 				{@render children()}

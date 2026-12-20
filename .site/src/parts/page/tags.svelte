@@ -6,12 +6,11 @@ A list of tags shown at the end of a page.
 <script lang="ts">
 
 import { SITE, BASE } from "#src/site";
-import type { PageData } from "#scripts/types";
 
 import { page } from "$app/state";
 
 
-let data = $derived(page.data as PageData);
+let data = $derived(page.data);
 
 </script>
 

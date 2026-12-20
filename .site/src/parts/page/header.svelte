@@ -10,14 +10,13 @@ The header for a page, which includes the:
 <script lang="ts">
 
 import { SITE, BASE } from "#src/site";
-import type { PageData } from "#scripts/types";
 
 import { Breadcrumbs } from "#parts/page";
 
 import { page } from "$app/state";
 
 
-let data = $derived(page.data as PageData);
+let data = $derived(page.data);
 
 </script>
 

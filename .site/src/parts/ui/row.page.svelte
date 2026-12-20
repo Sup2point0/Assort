@@ -5,11 +5,10 @@
 <script lang="ts">
 
 import { SITE, BASE } from "#src/site";
-import type { PageData } from "#scripts/types";
 
 
 interface Props {
-  page: PageData
+  page: App.PageData
 }
 
 let { page }: Props = $props();

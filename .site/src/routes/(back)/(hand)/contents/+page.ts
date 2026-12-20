@@ -1,7 +1,4 @@
-import type { PageData } from "stranger-quarkdown";
-
-
-export function load(): PageData<"long">
+export function load(): App.PageData
 {
 	return {
 		destination: "contents",
