@@ -18,8 +18,8 @@ let { page }: Props = $props();
 
 <a href="{BASE}/{page.destination}">
 	<div class="left">
-		<h3> {page.title} </h3>
-		<p> {page.description} </p>
+		<h3> {@html page.title} </h3>
+		<p> {@html page.description} </p>
 	</div>
 
 	<div class="right">
