@@ -54,7 +54,7 @@
 
 ### Emergence
 
-### Etymologics
+### Etymology
 Ancient Greek **φονικός** *fonikós* ‘deadly’ + **σπιθίζω** *spithízō* ‘sparkle’
 
 

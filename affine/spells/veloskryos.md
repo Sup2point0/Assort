@@ -54,7 +54,7 @@
 
 ### Emergence
 
-### Etymologics
+### Etymology
 Ancient Greek **βέλος** *bélos* ‘missile, arrow’ + **κρῠ́ος** *krúos* ‘cold, ice’
 
 

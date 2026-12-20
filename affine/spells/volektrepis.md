@@ -54,7 +54,7 @@
 
 ### Emergence
 
-### Etymologics
+### Etymology
 Ancient Greek **βολή** *bolḗ* ‘shot, throw’ + **εκτρέπω** *ektrépo* ‘deflect, swerve’
 
 

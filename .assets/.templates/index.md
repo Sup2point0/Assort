@@ -82,7 +82,7 @@
 </details>
 
 <details>
-  <summary> <b> Etymologics </b> </summary>
+  <summary> <b> Etymology </b> </summary>
 
 &emsp; – » 
 

@@ -54,7 +54,7 @@
 
 ### Emergence
 
-### Etymologics
+### Etymology
 Ancient Greek **ῠ̔πό** *hupó* ‘under’ + **ἐπιφανής** *epiphanḗs* ‘appearing, visible’
 
 

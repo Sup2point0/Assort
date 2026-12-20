@@ -49,7 +49,7 @@
 
 ### Emergence
 
-### Etymologics
+### Etymology
 Ancient Greek **–** *–* ‘’
 
 

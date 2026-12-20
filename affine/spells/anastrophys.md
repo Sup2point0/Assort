@@ -54,7 +54,7 @@
 
 ### Emergence
 
-### Etymologics
+### Etymology
 Greek **ᾰ̓νᾰστροφή** *anastrophḗ* ‘return’
 
 

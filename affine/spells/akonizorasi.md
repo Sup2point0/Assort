@@ -54,7 +54,7 @@
 
 ### Emergence
 
-### Etymologics
+### Etymology
 Greek **ακονίζω** *akonízo* ‘sharpen’ + **ὅρᾱσῐς** *hórāsia* ‘sight’
 
 

@@ -54,7 +54,7 @@
 
 ### Emergence
 
-### Etymologics
+### Etymology
 Greek **τυφλός** *tuphlós* ‘blind’ + **σέλᾰς** *sélas* ‘light, shine’
 
 

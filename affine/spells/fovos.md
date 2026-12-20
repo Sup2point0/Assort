@@ -54,7 +54,7 @@
 
 ### Emergence
 
-### Etymologics
+### Etymology
 Ancient Greek **φόβος** *phóbos* ‘fear, terror’
 
 
