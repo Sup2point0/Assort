@@ -8,16 +8,16 @@ A list of tags shown at the end of a page.
 import { SITE, BASE } from "#src/site";
 import type { PageData } from "#scripts/types";
 
-import { page as current_page } from "$app/state";
+import { page } from "$app/state";
 
 
-let page = $derived(current_page.data as PageData);
+let data = $derived(page.data as PageData);
 
 </script>
 
 
 <div class="tags">
-	{#each page.tags ?? [] as tag}
+	{#each data.tags ?? [] as tag}
 		<a class="tag" href="{BASE}/contents?tag={tag}">
 			<span>#</span> {SITE.tags[tag]?.title ?? tag}
 		</a>

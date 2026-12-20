@@ -14,10 +14,10 @@ import type { PageData } from "#scripts/types";
 
 import { Breadcrumbs } from "#parts/page";
 
-import { page as current_page } from "$app/state";
+import { page } from "$app/state";
 
 
-let page = $derived(current_page.data as PageData);
+let data = $derived(page.data as PageData);
 
 </script>
 
@@ -26,7 +26,7 @@ let page = $derived(current_page.data as PageData);
 	<div class="upper">
 		<Breadcrumbs />
 
-		{#if current_page.url.pathname !== `${BASE}/contents`}
+		{#if page.url.pathname !== `${BASE}/contents`}
 			<a class="search" href="{BASE}/contents" title="Search">
 				<svg viewBox="0 0 2598 2598" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" overflow="hidden">
 					<g><path d="M236.5 1162C236.5 661.354 642.354 255.5 1143 255.5 1643.65 255.5 2049.5 661.354 2049.5 1162 2049.5 1662.65 1643.65 2068.5 1143 2068.5 642.354 2068.5 236.5 1662.65 236.5 1162Z" stroke="currentColor" stroke-width="366.667" stroke-miterlimit="8" fill="none" fill-rule="evenodd"/><path d="M1784.5 1803.5 2362.39 2343.65" stroke="currentColor" stroke-width="366.667" stroke-linecap="round" stroke-miterlimit="8" fill="none" fill-rule="evenodd"/></g>
@@ -38,20 +38,20 @@ let page = $derived(current_page.data as PageData);
 	<div class="lower">
 		<div class="left">
 			<h1>
-				{#if page != undefined}
-					{@html page.heading}
+				{#if data != undefined}
+					{@html data.heading}
 				{:else}
 					Untitled Page
 				{/if}
 			</h1>
 
-			{#if page?.caption}
-				<p class="caption"> {@html page.caption} </p>
+			{#if data?.caption}
+				<p class="caption"> {@html data.caption} </p>
 			{/if}
 		</div>
 
 		<div class="right">
-			{#each page.series ?? [] as series}
+			{#each data.series ?? [] as series}
 				{@const series_data = SITE.series[series]}
 				{@const link = series_data?.index_page?.destination ?? `contents?series=${series}`}
 
@@ -61,9 +61,9 @@ let page = $derived(current_page.data as PageData);
 			{/each}
 		</div>
 		
-		{#if page?.last_update_raw != undefined}
+		{#if data?.last_update_raw != undefined}
 			<p class="date">
-				last updated <span>{page.last_update_raw}</span>
+				last updated <span>{data.last_update_raw}</span>
 			</p>
 		{/if}
 	</div>

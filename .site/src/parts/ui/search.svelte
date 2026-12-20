@@ -13,10 +13,15 @@ import { onMount } from "svelte";
 
 interface Props {
   filters: SearchFilter
+  open?: boolean
   placeholder?: string
 }
 
-let { filters = $bindable(), placeholder = "Search" }: Props = $props();
+let {
+	filters = $bindable(),
+	open = $bindable(false),
+	placeholder = "Search",
+}: Props = $props();
 
 
 let self: HTMLInputElement;
@@ -37,6 +42,9 @@ onMount(() => {
 
 
 <search>
+	{#if open != undefined}
+	{/if}
+	
 	<input type="search"
 		bind:this={self}
 		bind:value={filters.query}

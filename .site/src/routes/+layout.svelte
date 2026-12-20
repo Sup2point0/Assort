@@ -12,16 +12,15 @@ import "core-js/actual/array/to-sorted";
 
 import { get_font_for_theme, FONT_BODY, FONT_HEAD } from "./fonts";
 import { BASE } from "#src/site";
+import type { PageData } from "#scripts/types";
 
 import { page } from "$app/state";
 import { onNavigate } from "$app/navigation";
 
-import type { PageData } from "stranger-quarkdown";
-
 
 let { children } = $props();
 
-let data = $derived(page.data as PageData<"long">);
+let data = $derived(page.data as PageData);
 
 
 let font_body = $derived(data.font?.[0] ?? get_font_for_theme(FONT_BODY, data.tags));
