@@ -35,7 +35,7 @@
     <td> <code> /'sɪptɒn/ </code> </td> 
   </tr>
   <tr>
-    <td> etymologics </td>
+    <td> etymology </td>
     <td> Antarctican <em>cypto-</em> + <em>-on</em> ‘prime element’ </td>
   </tr>
   <tr>

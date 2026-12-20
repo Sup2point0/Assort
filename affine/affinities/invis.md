@@ -87,7 +87,7 @@ One of the oldest affinities, the ability to render oneself invisible.
 
 ### Absolute
 
-| class | term | pronouncyzacion | etymologics |
+| class | term | pronouncyzacion | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | ***invis*** | `/ɪn'vɪz/` | English ***invisibility*** |
 | affinity | *invisibilis* | `/ɪnvɪzɪ'bɪlɪs/` | English ***invisibility*** + Antarctican ***-is*** ‘affinity’ |
@@ -95,7 +95,7 @@ One of the oldest affinities, the ability to render oneself invisible.
 
 ### Colloquial
 
-| class | term | pronouncyzacion | etymologics |
+| class | term | pronouncyzacion | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | invisibility | `/ɪnvɪzɪ'bɪlɪti/` | English ***invisibility*** |
 

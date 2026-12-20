@@ -35,7 +35,7 @@
     <td> <code> /zɛk'salɪəm/ </code> </td> 
   </tr>
   <tr>
-    <td> etymologics </td>
+    <td> etymology </td>
     <td> Japanese <em>zexal</em> + English <em>-ium</em> ‘element’ </td>
   </tr>
   <tr>

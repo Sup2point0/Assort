@@ -86,14 +86,14 @@
 
 ### Absolute
 
-| class | term | pronoiuncyzacion | etymologics |
+| class | term | pronoiuncyzacion | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | novis | `/'noʊvɪs/` | Loric <br> possibly English ***no*** (possibly in *not*) + ***vis*** in *visible*, literally ‘not visible’ <br> possibly English ***nova*** + Antarctican ***-is*** ‘affinity’ |
 | affinitic | novus | `/'noʊvəs/` | ***novis*** + Antarctican ***-us*** ‘affinitic’ |
 
 ### Colloquial
 
-| class | term | pronoiuncyzacion | etymologics |
+| class | term | pronoiuncyzacion | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | viral invisibility | `–` | *viral* – transfering *invisibility* to other objects |
 | affinity | viral incorporeality | `–` | *viral* – transfering *incorporeality* to other objects |

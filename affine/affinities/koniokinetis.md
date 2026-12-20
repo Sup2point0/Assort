@@ -87,7 +87,7 @@ A highly specialised derivative of [telekinetis](telekinetis.md), opting to cont
 
 ### Absolute
 
-| class | term | pronunciation | etymologics |
+| class | term | pronunciation | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | koniokinetis | `/ˌkəʊniːəʊkɪˈnɛtɪs/` | Greek **κόνῐς** *konis* ‘dust’ + Antarctican ***kinetis*** ‘supernatural manipulation’ |
 | affinitic | koniokinetic | `/ˌkəʊniːəʊkɪˈnɛtɪk/` | Greek **κόνῐς** *konis* ‘dust’ + Antarctican ***kinetic*** ‘supernatural manipulater’ |

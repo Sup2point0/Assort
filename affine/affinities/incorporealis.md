@@ -127,14 +127,14 @@
 
 ### Absolute
 
-| class | term | pronouncyzacion | etymologics |
+| class | term | pronouncyzacion | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | incorporealis | `/ˌɪnkəˈpɔːrɪalɪs/` <br> `/ˌɪnkɔːˈpɔːrɪalɪs/` | English ***incorporeal*** + Antarctican ***-is*** ‘affinity’ |
 | affinitic | spectre | `/'spɛktə/` | *spectre* – a ghost, which is *incorporeal* |
 
 ### Colloquial
 
-| class | term | pronouncyzacion | etymologics |
+| class | term | pronouncyzacion | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | incorporeality | `/ˌɪnkəˈpɔːrɪalɪti/` <br> `/ˌɪnkɔːˈpɔːrɪalɪti/` | *incorporeality* – having no material existence |
 

@@ -35,7 +35,7 @@
     <td> <code> /su'pɪəɹɪəm/ </code> </td> 
   </tr>
   <tr>
-    <td> etymologics </td>
+    <td> etymology </td>
     <td> English <em>super</em> + <em>-ium</em> ‘element’ </td>
   </tr>
   <tr>

@@ -35,7 +35,7 @@
     <td> <code> /'lɪsɪəm, lʌɪ'sɪəm/ </code> </td> 
   </tr>
   <tr>
-    <td> etymologics </td>
+    <td> etymology </td>
     <td> spontaneous emergence </td>
   </tr>
   <tr>

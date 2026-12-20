@@ -35,7 +35,7 @@
     <td> <code> /'ɛləkiːn, 'ɛlɪkiːn/ </code> </td> 
   </tr>
   <tr>
-    <td> etymologics </td>
+    <td> etymology </td>
     <td> <a href="https://ultra.fandom.com/wiki/Eleking"><em>Eleking</em></a> (kaiju) </td>
   </tr>
   <tr>

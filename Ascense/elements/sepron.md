@@ -35,7 +35,7 @@
     <td> <code> /'sɛprɒn/ </code> </td> 
   </tr>
   <tr>
-    <td> etymologics </td>
+    <td> etymology </td>
     <td> Antarctican <em>sepr-</em> + <em>-on</em> ‘prime element’ </td>
   </tr>
   <tr>

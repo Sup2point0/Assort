@@ -31,7 +31,7 @@
     <td> <code> /–/ </code> </td> 
   </tr>
   <tr>
-    <td> etymologics </td>
+    <td> etymology </td>
     <td> – </td>
   </tr>
   <tr>

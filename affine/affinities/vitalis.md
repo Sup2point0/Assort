@@ -91,14 +91,14 @@ One of the most invaluable affinities, the ability to control health.
 
 ### Absolute|
 
-| class | term | pronouncyzacion | etymologics |
+| class | term | pronouncyzacion | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | vitalis | `/vʌɪˈtalɪs/` <br> `/vɪˈtalɪs/` | Latin ***vita*** ‘life’ + Antarctican ***-is*** ‘affinity’ |
 | affinitic | vitalus | `/vʌɪˈtaləs/` <br> `/vɪˈtaləs/` <br> `/vɪˈtɑːləs/` | Latin ***vita*** ‘life’ + Antarctican ***-us*** ‘affinitic’ |
 
 ### Colloquial
 
-| class | term | pronouncyzacion | etymologics |
+| class | term | pronouncyzacion | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | healing | `/'hiːlɪŋ/` | English ***healing*** |
 | affinitic | healer | `/'hiːlə/` | English ***healer*** |
