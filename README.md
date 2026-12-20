@@ -10,14 +10,6 @@ Here you’ll find all my interests, thoughts, writing, and productive unproduct
 
 ---
 
-<a href="~poetry/assort.md">
-  <img
-    alt="Assort, Assort"
-    width="80%"
-    src=".assets/assort/poem.png"
-  />
-</a>
-
 </div>
 
 
@@ -32,8 +24,8 @@ Here you’ll find all my interests, thoughts, writing, and productive unproduct
 ### Categories
 📁 [music](~music/)  
 📁 [dev](~dev/)  
-📁 [writing](~writing/)  
 📁 [poetry](~poetry/)  
+📁 [writing](~writing/)  
 📁 [graphic design](~graphics/)  
 
 ### Franchises
@@ -41,6 +33,26 @@ Here you’ll find all my interests, thoughts, writing, and productive unproduct
 📁 [affine](affine/)  
 📁 [kenzokinetics](kenzokinetics/)  
 📁 [xeriqui](xeriqui/)  
+
+
+<br>
+
+
+---
+
+<div align="center">
+
+<a href="~poetry/assort.md">
+  <img
+    alt="Assort, Assort"
+    width="80%"
+    src=".assets/assort/poem.png"
+  />
+</a>
+
+</div>
+
+---
 
 
 <br>
