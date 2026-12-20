@@ -1,33 +1,34 @@
 <!-- @component `<Breadcrumbs>`
 
+Breadcrumbs showing the current navigation hierarchy, at the top of a page.
 -->
 
 <script lang="ts">
 
 import { BASE } from "#src/site";
-import type { route, PageData } from "#scripts/types";
 
 import { AssortIcon } from "#parts/special";
 
 import { page } from "$app/state";
+import type { Path } from "$app/types";
 
 
-let data = $derived(page.data as PageData);
+let data = $derived(page.data);
 
 interface Breadcrumb {
 	title: string
-	intern: route
+	intern: Path
 }
 
 let breadcrumbs = $derived.by(() => {
 	let out: Breadcrumb[] = [];
-	let current: route = `${BASE}`;
+	let current: Path = `${BASE}` as Path;
 
 	let frags = data.destination.split("/");
 
 	for (let frag of frags) {
 		current += `/${frag}`;
-		out.push({ title: frag, intern: current });
+		out.push({ title: frag, intern: current as Path });
 	}
 
 	return out;

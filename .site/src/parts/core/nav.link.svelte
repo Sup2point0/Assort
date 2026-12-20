@@ -4,18 +4,18 @@
 
 <script lang="ts">
 
-import type { route } from "#scripts/types";
 import { BASE } from "#src/site";
 
 import { page } from "$app/state";
 import { slide } from "svelte/transition";
 import { expoInOut } from "svelte/easing";
 import type { Snippet } from "svelte";
+import type { Path } from "$app/types";
 
 
 interface Props {
   text: string
-  intern: route
+  intern: Path
   hover?: string
   children?: Snippet
   disabled?: boolean
