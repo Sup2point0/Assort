@@ -44,12 +44,12 @@ export default SITE;
 interface SiteData
 {
 	stats: Record<string, unknown>
-	pages: Record<string, PageData>
+	pages: Record<string, App.PageData>
 
 	series:
 		Record<string, {
 			title: string
-			index_page: PageData
+			index_page: App.PageData
 			pages: string[]
 		}>
 
