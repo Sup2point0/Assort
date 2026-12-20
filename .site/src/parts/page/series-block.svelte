@@ -99,7 +99,7 @@ td {
 		@include card("light");
 
 		&.current {
-			color: $col-cyan;
+			color: $cyan;
 		}
 	}
 }

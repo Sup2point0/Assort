@@ -50,12 +50,12 @@ blockquote {
 }
 
 .dev {
-	--colour: #{$col-cyan};
-	background: colour.change($col-cyan, $alpha: 0.4);
+	--colour: #{$cyan};
+	background: colour.change($cyan, $alpha: 0.4);
 }
 
 .depr {
-	--colour: #{$col-red};
+	--colour: #{$red};
 	background: rgb(black, 25%);
 }
 

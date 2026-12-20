@@ -116,7 +116,7 @@ section {
 		margin-left: 0.6rem;
 		margin-bottom: 0.25rem;
 		@include font-head;
-		color: $col-yellow;
+		color: $yellow;
 		font-size: 120%;
 		font-weight: 300;
 	}

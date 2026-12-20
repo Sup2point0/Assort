@@ -17,7 +17,7 @@ article
 		margin-top: 2rem;
 		margin-bottom: 2rem;
 		@include font-head;
-		color: $col-yellow;
+		color: $yellow;
 		font-weight: 200;
 		font-size: 250%;
 		width: 100%;
@@ -104,8 +104,8 @@ article
 		}
 
 		&.tip {
-			background: colour.change($col-yellow, $alpha: 20%);
-			.gfm-alert-indicator { color: $col-yellow }
+			background: colour.change($yellow, $alpha: 20%);
+			.gfm-alert-indicator { color: $yellow }
 		}
 		&.note {
 			background: colour.change($col-assort-light, $alpha: 20%);
@@ -163,7 +163,7 @@ article
 		@include font-head;
 		font-weight: calc($default-font-weight + 200);
 		background: $col-line;
-		border-bottom: 1px solid $col-yellow;
+		border-bottom: 1px solid $yellow;
 	}
 
 	td {
@@ -185,7 +185,7 @@ article .footnotes
 	}
 
 	li::marker {
-		color: $col-yellow;
+		color: $yellow;
 	}
 
 	a.footnote-backref {

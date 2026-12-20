@@ -8,7 +8,7 @@
 	transition: all 0.12s ease-out;
 
 	&:hover, &:focus-visible {
-		color: $col-yellow;
+		color: $yellow;
 	}
 
 	&:active {
@@ -23,7 +23,7 @@
 			bottom: -0.2em;
 			width: 90%;
 			height: 1px;
-			background-color: $col-yellow;
+			background-color: $yellow;
 			visibility: none;
 			opacity: 0;
 			transform: translateY(-0.1em);

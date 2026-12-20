@@ -82,7 +82,7 @@ a {
 	}
 
 	&:hover, &:focus-visible {
-		color: $col-yellow;
+		color: $yellow;
 		background: rgb(black, 10%);
 
 		.hover-text {
@@ -97,7 +97,7 @@ a {
 	}
 
 	&.current {
-		color: $col-cyan;
+		color: $cyan;
 		font-weight: 400;
 	}
 
