@@ -75,7 +75,7 @@ An archetype of Spells and Traps, supporting the [*Tekk-Knight*](Tekk-Knight.md)
 <br>
 
 
-## Strategics
+## Strategy
 
 See [k-Knight](k-Knight.md).
 

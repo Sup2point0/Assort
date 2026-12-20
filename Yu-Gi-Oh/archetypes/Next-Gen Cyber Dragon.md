@@ -81,7 +81,7 @@ An archetype of LIGHT Machine monsters, a revitalisation of the original [Cyber 
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

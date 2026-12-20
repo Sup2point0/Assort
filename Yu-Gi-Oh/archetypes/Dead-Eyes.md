@@ -83,7 +83,7 @@ An ‘*X*-Eyes Dragon’ archetype of DARK Zombie Dragon monsters.
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

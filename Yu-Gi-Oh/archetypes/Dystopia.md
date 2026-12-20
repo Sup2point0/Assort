@@ -91,7 +91,7 @@ An archetype of protively Warrior DARK Monsters, reolving around Xyz Summoning t
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

@@ -39,7 +39,7 @@ A series of Quick Spells specifically supporting the [GUYS](GUYS.md) archetype, 
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

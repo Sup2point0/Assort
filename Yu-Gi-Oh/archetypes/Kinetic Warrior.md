@@ -47,7 +47,7 @@ A series of Machine Union monsters that combine to form much more powerful Xyz m
 <br>
 
 
-## Strategics
+## Strategy
 
 
 <br>

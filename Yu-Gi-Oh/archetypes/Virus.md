@@ -75,7 +75,7 @@ An archetype of DARK Zombie monsters and complementary Traps that focus on destr
 <br>
 
 
-## Strategics
+## Strategy
 
 Each Deck virus Trap wrecks the opponent’s Deck in a particular way. The ‘Deck D... Virus’ Traps destroy cards in the Deck, while the ‘Deck E... Virus’ Traps banish cards in the Graveyard and Extra Deck. If unleashed in tandem, the opponent’s Deck can be ruined in a single strike.
 

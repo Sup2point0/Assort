@@ -64,7 +64,7 @@ An archetype of polyattributive Machine Union monsters, inspired by [CREW GUYS](
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

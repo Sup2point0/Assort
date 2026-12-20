@@ -42,7 +42,7 @@ A superarchetype of Celestial Warrior Monsters of every Attribute, harnessing ev
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

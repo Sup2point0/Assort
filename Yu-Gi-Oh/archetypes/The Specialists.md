@@ -66,7 +66,7 @@ A series of Cyberse Monsters, revolving around Link Summoning, with various supp
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

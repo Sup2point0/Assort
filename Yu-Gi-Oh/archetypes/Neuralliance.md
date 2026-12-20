@@ -84,7 +84,7 @@ A superarchetype of LIGHT, DARK and WATER monsters, inspired by the nervous syst
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

@@ -248,7 +248,7 @@ Again, the Counter Trap is not strictly part of the archetype, but very closely 
 <br>
 
 
-## Strategics
+## Strategy
 
 Since the Xyz Monsters cannot use their effects during the opponent’s turn, the focus of the deck is to protect them until your turn, when they can utterly dismantle the opponent’s board. The [rankup cards](#Rank-Up) are vital for protecting the ace from targeting effects, by ranking them up before the effect resolves.
 

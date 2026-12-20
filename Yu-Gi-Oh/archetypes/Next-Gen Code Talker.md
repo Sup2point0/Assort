@@ -70,7 +70,7 @@ An archetype of Cyberse Link Monsters, a revitalisation of the [*Code Talker*<su
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

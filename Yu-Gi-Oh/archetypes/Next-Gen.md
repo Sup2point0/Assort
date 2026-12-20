@@ -97,7 +97,7 @@ A superarchetype of revitalisations of various existing archetypes.
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

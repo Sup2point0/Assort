@@ -71,7 +71,7 @@ It is closely related to [Immunition](Immunition.md), which represents the offen
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

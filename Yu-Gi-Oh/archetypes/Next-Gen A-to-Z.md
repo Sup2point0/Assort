@@ -101,7 +101,7 @@ An archetype of LIGHT Machine Union monsters, harnessing contact fusion, a revit
 <br>
 
 
-## Strategics
+## Strategy
 
 {...}
 

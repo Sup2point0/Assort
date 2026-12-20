@@ -61,7 +61,7 @@ A series of upgrade FIRE Beast monsters that can attack directly and have resist
 <br>
 
 
-## Strategics
+## Strategy
 
 Despite this series being a joke, with the suitable support it can actually be devastyzing. Each monster can upgrade into its further enraged version after attacking, which become increasingly powerful.
 
