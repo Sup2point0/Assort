@@ -1,6 +1,7 @@
 # In Perfection – Rust
 <!-- #SQUARK live!
 | dest = dev/in-perfection/rust
+| title = Rust
 | series = in-perfection / dev / lists
 | tags = opinion
 | date = 2025 December 20

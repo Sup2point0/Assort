@@ -1,6 +1,7 @@
 # In Perfection – Haskell
 <!-- #SQUARK live!
 | dest = dev/in-perfection/haskell
+| title = Haskell
 | series = in-perfection / dev / lists
 | tags = opinion
 | date = 2025 December 19
@@ -79,3 +80,22 @@ The reason behind this (I would highly recommend reading around about this, it�
 The power of types is incredible. They can convey so much meaning, capture intent, constraints and context (and with sum types, these is even more potent), in a far more efficient manner than documentation or even identifier names.
 
 I mentioned Haskell came as a package. This is a really important part – each of these features is great in isolation, certainly, but it’s really the way Haskell puts them together that makes it truly special. It’s the ease with which you can introduce arbitrary type parameters to functions, making `a -> b -> b` the norm; the concision and density, resulting in short type names that make the signature easily comprehendable; currying, which tends to a certain optimal signature structure.
+
+
+<br>
+
+
+## What I Love Less
+
+### Density
+
+### Parentheses
+This could happen in other language
+<!-- TODO -->
+
+### Eta Reduction
+I get why it exists, and it’s pretty neat, but damn, I just can’t get behind it. I know in Haskell you tend to look at the type signature of a function to figure out what it does, but I rely equally on the type signature and definition. When I’m solving a problem and need to know how to use a function, I want to know as efficiently as possible what parameters I need to pass in. Having them  not all be listed hinders that greatly, because I now have to also figure out what’s been omitted.
+
+Sometimes it’s obvious, certainly, but it’s still *extra work*, and even a tiny amount is enough to disrupt your flow.
+
+It’s worse for more complex functions, especially where multiple parameters nay have the same type, and may not necessarily be adjacent.
