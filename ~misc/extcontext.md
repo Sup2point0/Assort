@@ -1,7 +1,7 @@
 # The Art of Out-of-Context Quotes
 <!-- #SQUARK live! dev!
 | dest = extcontext
-| desc = The unofficial tradition of the highest humorous sophistication.
+| desc = The unofficial tradition of the highest humourous sophistication.
 | series = writing
 | tags = ironic
 | date = 2024 December
