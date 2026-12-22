@@ -1,8 +1,8 @@
 # Ultraman Infinity
 <!-- #SQUARK live! dev!
 | dest = ultraman/infinity
-| desc = A really overpowered fictionak Ultraman
 | capt = Fictional Ultraman
+| desc = A really overpowered fictional Ultraman
 | series = ultraman / archives
 -->
 

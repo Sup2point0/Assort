@@ -36,7 +36,7 @@ We don’t end there. Keeping Xistence together, are the divine forces of nature
 
 The realm which they reside in is ***Xenique***, the outer outskirts of Xistence. United, they form the very membrane of Xistence, holding together the outline of the bubble. Indeed, it seems “all knowledge is precious whether or not it serves the slightest human use”, given that it’s the fabric of existence.
 
-Naturally, existence needs an antogonist. This is where antimatter comes in. Existing parallel to our Xistence are the antixeriques (or ***zerixes***) and antixeliques (or ***zelixes***) of ***Antixistence***, where everything consists of antimatter. Antimatter annihilates normal matter, so the two should never meet. The zelixes reside in ***Xenoque***.
+Naturally, existence needs an antagonist. This is where antimatter comes in. Existing parallel to our Xistence are the antixeriques (or ***zerixes***) and antixeliques (or ***zelixes***) of ***Antixistence***, where everything consists of antimatter. Antimatter annihilates normal matter, so the two should never meet. The zelixes reside in ***Xenoque***.
 
 And don’t we all love an inter-dimensional world-destruction war between 2 supreme celestial forces with existence on the line... yeah, I feel like that’d make a pretty epic saga.
 

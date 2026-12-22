@@ -65,7 +65,7 @@
     <td> <a href="cypton.md"> cypton </a> </td>
   </tr>
   <tr>
-    <td> ‹ <a href="runium.md"> runiuim </a> </td>
+    <td> ‹ <a href="runium.md"> runium </a> </td>
     <td> <a href="serenium.md"> serenium </a> › </td>
   </tr>
 </table>
