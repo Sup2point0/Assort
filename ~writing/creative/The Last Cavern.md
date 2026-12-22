@@ -20,6 +20,6 @@ It’s always an excursion getting here, but it’s always worth it.
 <br>
 
 
-<!-- #SQUARK leave? -->
+<!-- #SQUARK slash? -->
 (June 2022)
-<!-- #SQUARK leave. -->
+<!-- #SQUARK slash. -->

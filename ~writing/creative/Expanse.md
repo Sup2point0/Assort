@@ -21,6 +21,6 @@ They had told me what to expect. I came anyway.
 <br>
 
 
-<!-- #SQUARK leave? -->
+<!-- #SQUARK slash? -->
 (March 2022)
-<!-- #SQUARK leave. -->
+<!-- #SQUARK slash. -->

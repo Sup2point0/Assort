@@ -21,6 +21,6 @@ Like yesterday, and the day before, and every other day for as long as I can rem
 <br>
 
 
-<!-- #SQUARK leave? -->
+<!-- #SQUARK slash? -->
 (June 2022)
-<!-- #SQUARK leave. -->
+<!-- #SQUARK slash. -->

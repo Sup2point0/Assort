@@ -12,12 +12,12 @@
 
 &ensp; *Assort* (origin). v2.0.0, 2024 ~ ~. ~writing/origins.md.  
 &ensp; © 2024 Sup#2.0 (<https://github.com/Sup2point0>) 
-<!-- #SQUARK leave? -->
+<!-- #SQUARK slash? -->
 &ensp; Alt: *Origins of Sup*  
 &ensp; ACI: `20.04.`  
 &ensp; CXUL: `SP-LR-AS-AQ`  
 &ensp; IQTS: `6x3sF7-e2kzW0.02d`  
-<!-- #SQUARK leave. -->
+<!-- #SQUARK slash. -->
 
 </details>
 
@@ -225,15 +225,15 @@ With users striving to create unique, distinct and ultimately ‘cool’ <!-- th
 ### Capitalisation
 A hallmark of ‘online’ text is freedom of capitalisation. As mentioned earlier, however, not all platforms are case-sensitive, which can – and often does – ruin usernames that utilise it.
 
-Capitalisation is one of the core factors affecting the feeling of a username. We identify the following styles with disinct criteria for each. Note that the analysis of their effect may lack objectivity and context, and is only a generalisation.
+Capitalisation is one of the core factors affecting the feeling of a username. We identify the following styles with distinct criteria for each. Note that the analysis of their effect may lack objectivity and context, and is only a generalisation.
 
-| capitalisation | examples | critera | analysis |
-| :------------- | :------- | :------ | :------- |
-| lower | `soup`, `soupysoup` | All letters are lowercase. |
+| capitalisation | examples | criteria | analysis |
+| -------------- | -------- | -------- | -------- |
+| lower   | `soup`, `soupysoup` | All letters are lowercase. |
 | initial | `Soup`, `Soupysoup` | First letter is capitalised. |
-| title |`SoupySoup` | Every distinct word is capitalised. |
-| camel | `soupySoup` | Every word is capitalised, except the first. |
-| upper | `SOUP`, `SOUPYSOUP` | All letters are uppercase. | Loud, bold. Dependent on word length and choice. (Compare `ASH` and `HYPEREXPLOSION`) |
+| title   |`SoupySoup` | Every distinct word is capitalised. |
+| camel   | `soupySoup` | Every word is capitalised, except the first. |
+| upper   | `SOUP`, `SOUPYSOUP` | All letters are uppercase. | Loud, bold. Dependent on word length and choice. (Compare `ASH` and `HYPEREXPLOSION`) |
 | dynamic | `sOUP`, `sOuP`, `SoupYsouP` | Varying capitalisation, though may follow a pattern. |
 
 ### Decorations
