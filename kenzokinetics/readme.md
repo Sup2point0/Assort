@@ -40,12 +40,12 @@ In order of ascending scale:
 
 | kenzyl | ketyl | kexyl |
 | :----: | :---: | :---: |
-| ![kenzyl](../.assets/kenzokinetics/display/kenzyl.png) | ![katyl](../.assets/kenzokinetics/display/ketyl.png) | ![kexyl](../.assets/kenzokinetics/display/kexyl.png) |
+| ![kenzyl](../.assets/kenzokinetics/display/kenzyl.png) | ![ketyl](../.assets/kenzokinetics/display/ketyl.png) | ![kexyl](../.assets/kenzokinetics/display/kexyl.png) |
 | any structure <br> represents connection points to other structures | generic element <br> N, O, P, S | special element |
 
 | metyl | flekyl |
 | :---: | :----: |
-| ![metyl](../.assets/kenzokinetics/display/metyl.png) | ![fleky](../.assets/kenzokinetics/display/flekyl.png) |
+| ![metyl](../.assets/kenzokinetics/display/metyl.png) | ![flekyl](../.assets/kenzokinetics/display/flekyl.png) |
 | metal | fuel source |
 
 | core | driver |
@@ -56,7 +56,7 @@ In order of ascending scale:
 | monomer | enemy | projectile |
 | :-----: | :---: | :--------: |
 | ![monomer](../.assets/kenzokinetics/display/monomer.png) | ![enemy](../.assets/kenzokinetics/display/enemy.png) | ![projectile](../.assets/kenzokinetics/display/projectile.png)
-| polymer consituent | enemy structure | projectile |
+| polymer constituent | enemy structure | projectile |
 
 | tekyl | zekyl |
 | :---: | :---: |
