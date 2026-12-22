@@ -1,9 +1,9 @@
 # evodread
-<!-- #SQUARK live!
+<!-- #SQUARK live! woozy!
 | dest = sup/evodread
-| title = Evodread
 | capt = Dying inside.
-| desc = A peculiar psychological afflication that comes and goes.
+| title = Evodread
+| desc = A peculiar psychological affliction that comes and goes.
 | series = sup
 | tags = personal
 -->

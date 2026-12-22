@@ -109,6 +109,6 @@ The squiggly underline of a new bug detected:
 <br>
 
 
-<!-- #SQUARK leave? -->
+<!-- #SQUARK slash? -->
 (25–27 June 2024)
-<!-- #SQUARK leave. -->
+<!-- #SQUARK slash. -->

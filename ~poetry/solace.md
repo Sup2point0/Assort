@@ -76,7 +76,7 @@ Empty the brain
 Hear these words  
 But stop listening  
 We’ll tire out eventually  
-Quantitiy, not quality?  
+Quantity, not quality?  
 pft  
 just say whatever comes to mind  
 who’s this for?  
