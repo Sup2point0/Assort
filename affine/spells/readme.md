@@ -1,7 +1,7 @@
 # Affinical Spells
 <!-- #SQUARK live! index!
 | index = spells
-| dest = affine / spells
+| dest = affine/spells
 | series = affine / lists
 -->
 
