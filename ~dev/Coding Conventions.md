@@ -6,7 +6,7 @@
 | tags = opinion
 -->
 
-It’s getting way too difficult to keep track of all this in my mind, so I need somewhere to standardardise it for consistency.
+It’s getting way too difficult to keep track of all this in my mind, so I need somewhere to standardise it for consistency.
 
 
 <br>
@@ -17,7 +17,7 @@ It’s getting way too difficult to keep track of all this in my mind, so I need
 ### Indentation
 I’ve always preferred 2-space indentation. It’s far more subtle and elegant than 4-space. That being said, it does get out of hand when the nesting gets really deep – but if that happens, maybe the code needs refactoring.
 
-The only exception (heh) is C#, which made me start using 4-space identation. I’m not entirely sure why exactly, but it just looks clearer. Maybe it’s the long lines C# tends to entail or the braces-on-their-own line structure.
+The only exception (heh) is C#, which made me start using 4-space indentation. I’m not entirely sure why exactly, but it just looks clearer. Maybe it’s the long lines C# tends to entail or the braces-on-their-own line structure.
 
 And of course supcode throws that all out the window with 3-space indentation ;P
 

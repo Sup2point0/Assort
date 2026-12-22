@@ -24,7 +24,7 @@ For the examples above, their shards might look like `terabyte-connection` and `
 Shards *must* fulfil the following requirements:
 
 - They must unambiguously identify the entity.
-  - No two entitites should share the same shard.
+  - No two entities should share the same shard.
 - They must contain only lowercase letters `a-z`, numbers `0-9`, and `-`.
   - Shards take the `kebab-case` casing.
 

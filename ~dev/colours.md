@@ -18,7 +18,7 @@ My first time making choices for colours would’ve been when typing out supcode
 ## Preamble
 
 ### Why Care?
-I think the benefits of syntax highlighting are pretty evident. However, beyond that, why care so much about the particular colour choixes?
+I think the benefits of syntax highlighting are pretty evident. However, beyond that, why care so much about the particular colour choices?
 
 Well of course, a huge part is just personal preference. We like looking at nice things. Looking at nice things makes us comfortable. Being comfortable makes us relaxed and happy. And that means we can be more productive!
 

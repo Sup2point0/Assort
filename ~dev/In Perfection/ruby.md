@@ -78,7 +78,7 @@ ruby "sup-world.rb"
 ## What I Love Less
 
 ### `end`
-I’m just not a fan of `end` in general. It clutters the code with way too much irrelevant boilerplate text, which is nowhere near as easy to ignore as curly beaces.
+I’m just not a fan of `end` in general. It clutters the code with way too much irrelevant boilerplate text, which is nowhere near as easy to ignore as curly braces.
 
 ### Syntax
 Ruby’s syntax just looks a bit funky in general. I mean, it gives it character for sure, but it’s also somewhat inconsistent at times. It doesn’t magically ‘slot’ together in the same coherent way that Python manages?
@@ -98,7 +98,7 @@ end
 ### Symbols & Strings
 Converting between symbols and strings, and having to deal with `@` and `@@` in classes is fiddly.
 
-To be honest, while I love declarings hashes like:
+To be honest, while I love declaring hashes like:
 
 ```rb
 hash = {
