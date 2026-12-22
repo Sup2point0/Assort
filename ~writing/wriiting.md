@@ -14,7 +14,7 @@ Irony intended.
 
 Long sentences aren’t inherently bad, I don’t think – but they do lend themselves easily to ‘waffle’. It’s easy, or at least easier, to lose track of the meaning when they meander on for so long. I think what makes them difficult for me to avoid, though, is that they reflect how I think: one thought leads to many other branches, deepening or broadening the meaning, many of which are important and deserve a mention. It’s a very natural way of writing.
 
-Sentences don’t need to be short to be clear. But short sentences often come across as clearer. They sort of ‘compartmentalise’ the infirmation into very distinct chunks. It’s in a much more obvious way than long sentences, where you may need to scan entire lines to pick out the core parts.
+Sentences don’t need to be short to be clear. But short sentences often come across as clearer. They sort of ‘compartmentalise’ the information into very distinct chunks. It’s in a much more obvious way than long sentences, where you may need to scan entire lines to pick out the core parts.
 
 Then again, short sentences one after the other can feel abrupt and abrasive. It’s like you’re being bombarded. It doesn’t really read that nicely either. And it suffers from the same issue in that the content can be very dense – because of course, density is independent of length, really.
 
@@ -24,12 +24,12 @@ Technical documentation is someplace it really matters, I think. You want to con
 
 But to this end, I think paragraphs of text really aren’t the most effective medium. If it’s code, showing the source code or an example is massively beneficial – it’s almost like a picture, 1000 words. Break up the text with:
 
- - Lists
- - Tables
- - Diagrams
- - Sections
- - **Emphasis**
- - [Colour](writing.md 'suppety sup~')!
+- Lists
+- Tables
+- Diagrams
+- Sections
+- **Emphasis**
+- [Colour](writing.md 'suppety sup~')!
 
 > [!Tip]
 > And split off extraneous content into distinctly indicated sections that can be directly skipped.
@@ -40,7 +40,7 @@ One of the indicators of AI-generated content (at time of writing) is excessivel
 
 Concision is an endeavour. It takes effort to condense things down effectively, while preserving value and meaning. Eventually, it becomes more effort than it’s worth, or you lose more than you gain. It’s exactly like compression!
 
-The shorter you want it, the more effort it takes. You have to get harsher and harsher with what you cut away.[^poetic]
+The shorter you want it, the more effort it takes. You have to get harsher and harsher with what you cut away.[^poetic] As they say,
 
 [^poetic]: Woah, poetic. Unintended!
 

@@ -35,13 +35,13 @@ I’ll spend a couple minutes tweaking and tuning a paragraph, and then half an 
 
 Get the ideas down, and then refine.
 
-*Resist* he urge to go back and fix things, make changes, refer to what you’ve already written.
+*Resist* the urge to go back and fix things, make changes, refer to what you’ve already written.
 
 Context is everything, but the more you write, the more context there is, so the harder it becomes to write more.
 
 So ignore the context.
 
-Another thing is, stop flitting between things. Don’t get it perfect, but don’t leave it incomplete either. Finish what you were going to write, get all your thoughts down, before changing over to something else. Ofherwise maintaining that stack is gonna get pretty difficult. And sure, I’m somewhat adept at it, but I often end up missing stuff because of it.
+Another thing is, stop flitting between things. Don’t get it perfect, but don’t leave it incomplete either. Finish what you were going to write, get all your thoughts down, before changing over to something else. Otherwise maintaining that stack is gonna get pretty difficult. And sure, I’m somewhat adept at it, but I often end up missing stuff because of it.
 
 I think? It’s hard to say, because you don’t really know what you’ve forgotten, since, well, you’ve forgotten it.
 
