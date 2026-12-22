@@ -2,7 +2,6 @@ export const TAGS: Record<string, string> =
 {
 	"air-attack":             "AirAttack",
 	"asphalt-fantasy":        "Asphalt Fantasy",
-	"botc":                   "BOTC",
 	"creative-writing":       "Creative Writing",
 	"in-perfection":          "In Perfection",
 	"monkeyopolis-times":     "Monkeyopolis Times",
@@ -16,4 +15,11 @@ export const TAGS: Record<string, string> =
 	"k-knight":      "k-Knight",
 	"next-gen":      "Next-Gen",
 	"stranded-saga": "Stranded Saga",
+	
+	"botc":            "BOTC",
+	"botc-characters": "BOTC Characters",
+	"botc-townsfolk":  "BOTC Townsfolk",
+	"botc-outsiders":  "BOTC Outsiders",
+	"botc-minions":    "BOTC Minions",
+	"botc-demons":     "BOTC Demons",
 };
