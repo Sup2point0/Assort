@@ -16,7 +16,8 @@
 | [Avada Kedavra](<Avada Kedavra.md>) | If you say another player’s name, they might die. |
 | [Envoi](Envoi.md) | Each night*, choose a player, except an alive evil player: they die. Evil wins if you are the only alive evil player. |
 | [Kamikaze](Kamikaze.md) | All players know a Kamikaze is in play. Each night*, choose a player: they die. Evil wins if you die by execution and more good than evil players voted. |
-| [Oblivion](Oblivion.md) | Each night*, choose 1 alive player: they die. Alternatively, choose 3 dead players: they (silently) lose their dead votes. |
+| [Necrophage](Necrophage.md) | Each night*, choose 1 alive player: they die. Alternatively, choose 3 dead players: they lose their dead votes. |
+| [Oblivion](Oblivion.md) | On your 3rd night, 2 players die. Each night after your 3rd, choose 2 dead players: all players between them die. |
 | [Starfrost](Starfrost.md) | Each night*, choose a player: they are poisoned and cannot wake in the night to use their ability. Each night, if evil nominated today, all poisoned players die. |
 | [Syndicate](Syndicate.md) | All players know who the Minions are. Minions cannot die by execution unless evil voted. Each night*, choose a player: they die. |
 | [Virulent](Virulent.md) | Each night*, choose a player: they die. You may choose to turn them evil, but you cannot use this ability tomorrow. |
