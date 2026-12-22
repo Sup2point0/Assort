@@ -1,4 +1,5 @@
 # Skyscrapers
+<!-- TODO deprecate -->
 
 A collection of really awesome Skyscrapers puzzles.
 
