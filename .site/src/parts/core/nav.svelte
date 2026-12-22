@@ -64,13 +64,17 @@ import NavLink from "./nav.link.svelte";
 		</NavLink>
 		<NavLink text="Blood on the Clocktower" intern="botc">
 			<NavLink text="homebrew characters" intern="botc/characters" />
+			<!-- <NavLink text="homebrew townsfolk" intern="botc/townsfolk" />
+			<NavLink text="homebrew outsiders" intern="botc/outsiders" /> -->
+			<NavLink text="homebrew minions" intern="botc/minions" />
+			<NavLink text="homebrew demons" intern="botc/demons" />
 		</NavLink>
 		<NavLink text="AirAttack 3" intern="games/aa3" />
 		<NavLink text="Asphalt Fantasy" intern="games/asphalt-fantasy" />
 		<NavLink text="Plants vs Zombies 2" intern="games/pvz2" />
-		<NavLink disabled text="Soul Knight" intern="games/soul-knight" />
+		<!-- <NavLink text="Soul Knight" intern="games/soul-knight" /> -->
 		<NavLink text="Ultraman" intern="ultraman" />
-		<!-- <NavLink disabled text="diep.2.io" intern="diep2io" /> -->
+		<!-- <NavLink text="diep.2.io" intern="diep2io" /> -->
 	</section>
 
 	<!-- <section>
