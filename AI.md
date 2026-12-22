@@ -3,7 +3,7 @@
 | dest = info/ai
 | series = info / writing
 | date = 2024 June
-| update = 2026 August 22
+| update = 2026 December 22
 -->
 
 In an age of proliferating generative AI, human content is increasingly difficult to find.
@@ -18,7 +18,7 @@ Hm. Still sounds like nonsense. Welp, it’s still *my* nonsense, so we’ll rol
 
 This is how it goes. You search up a question or how-to, skip past the ads and AI answer that now cover the entire screen, and find some article or blog post. It looks promising. So you click on, and yeah, it seems fine, well-written, maybe even like they have half an idea what they’re talking about.
 
-Then you get to a fairly chonky paragraph, and a sinking feeling comes. There’s just something about the way it reads, a déja vu maybe, as if you’ve read this exact thing before.
+Then you get to a fairly chonky paragraph, and a sinking feeling comes. There’s just something about the way it reads, a déjà vu maybe, as if you’ve read this exact thing before.
 
 So you fire up an AI detector, and ctrl+CV.
 
