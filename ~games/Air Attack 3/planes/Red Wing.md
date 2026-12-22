@@ -63,7 +63,7 @@
 | ⭐⭐ | 🔹 10 | unlocks ability (*Phoenix Burst*) |
 | ⭐⭐⭐ | 🔹 25 | unlocks boost (+25% resistance to laser damage) <br> unlocks body custolyzation |
 | ⭐⭐⭐⭐ | 🔹 50 | upgrades passive (increased damage rate) <br> upgrades boost (+25% » **+50%** resistance to laser attack) |
-| ⭐⭐⭐⭐⭐ | 🔹 75 | ugprades ability (*Phoenix Burst* – scatters laser bullets) |
+| ⭐⭐⭐⭐⭐ | 🔹 75 | upgrades ability (*Phoenix Burst* – scatters laser bullets) |
 | ⭐⭐⭐⭐⭐⭐ | 🔹 100 | upgrades ability (*Scarlet Laser* – releases laser bullets) <br> unlocks secondary boost (+5% strength) |
 
 

@@ -63,7 +63,7 @@
 | ⭐⭐ | 🔹 15 | unlocks ability (*Dark Flamethrower*) |
 | ⭐⭐⭐ | 🔹 30 | unlocks boost (+25% resistance to explosive damage) <br> unlocks body custolyzation |
 | ⭐⭐⭐⭐ | 🔹 45 | upgrades passive (increased range) <br> upgrades boost (+25% » **+50%** resistance to explosive damage) |
-| ⭐⭐⭐⭐⭐ | 🔹 60 | ugprades ability (increased range) |
+| ⭐⭐⭐⭐⭐ | 🔹 60 | upgrades ability (increased range) |
 | ⭐⭐⭐⭐⭐⭐ | 🔹 75 | upgrades ability (infects planes with dark virus) <br> unlocks boost () |
 
 

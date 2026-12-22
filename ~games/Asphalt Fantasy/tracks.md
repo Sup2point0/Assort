@@ -111,7 +111,7 @@ Rocket Science
 Firing Up
 Launchpad
 Launchpad Reverse
-Astrophycics 🔘
+Astrophysics 🔘
 Terminal Velocity 🔘
 
 Virtual World
