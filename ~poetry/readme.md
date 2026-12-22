@@ -19,10 +19,15 @@ Oh yeah, and yeah no, I’m aware half of them don’t make any sense at all, an
 
 ## Index
 
+### 2026
+[Abs_ence](Abs_ence.md)  
+
 ### 2025
-> Looks like we had quite an occupied year. Didn’t end up finishing any...
+[solace](solace.md)  
 
 ### 2024
+[Assort](Assort.md)  
+[export protected final const Love;](export%20protected%20final%20const%20Love.md)  
 [折磨](折磨.md)  
 [Fractured, Shattered, Hearted](Fractured,%20Shattered,%20Hearted.md)  
 [The Programmer's Plight](The%20Programmer's%20Plight.md)  
@@ -47,3 +52,8 @@ Oh yeah, and yeah no, I’m aware half of them don’t make any sense at all, an
 [Time of the Times](Time%20of%20the%20Times.md)  
 [Heavy Crown](Heavy%20Crown.md)  
 [This](This.md)  
+
+<!-- #SQUARK slash? -->
+### Life
+[Henceforth](Henceforth.md)  
+<!-- #SQUARK slash. -->
