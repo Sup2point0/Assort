@@ -53,7 +53,7 @@ onNavigate(navigation => {
 </svelte:head>
 
 <div id="root"
-	class={data?.tags}
+	class={[...data?.series, ...data?.tags]}
 	style:BASE={BASE}
 	style:--font-body={font_body}
 	style:--font-head={font_head}
