@@ -7,6 +7,9 @@ export class SearchFilter
 	
 	view: "list" | "grid" = $state("grid")
 
+	show_descriptions = $state(true)
+	show_tags = $state(true)
+
 
 	/** Apply the search filters to the given `pages`. Returns `null` if no filtering needs to be applied. */
 	public apply(pages: App.PageData[]): App.PageData[] | null

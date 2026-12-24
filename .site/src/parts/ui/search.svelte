@@ -1,5 +1,6 @@
 <!-- @component `<Search>`
 
+A search bar which can expand to show search filters.
 -->
 
 <script lang="ts">
@@ -9,6 +10,8 @@ import { FrozenWeightedList } from "@sup2.0/weighted-list";
 import type { SearchFilter } from "#scripts/search-filter.svelte.ts";
 
 import { onMount } from "svelte";
+import { slide } from "svelte/transition";
+import { expoInOut } from "svelte/easing";
 
 
 interface Props {
@@ -42,18 +45,35 @@ onMount(() => {
 
 
 <search>
-	{#if open != undefined}
-	{/if}
-	
 	<input type="search"
 		bind:this={self}
 		bind:value={filters.query}
 		{placeholder}
 	/>
 
-	<button class:current={filters.view === "list"} onclick={() => filters.view = "list"}> List </button>
-	<button class:current={filters.view === "grid"} onclick={() => filters.view = "grid"}> Grid </button>
+	<button class:current={open} onclick={() => open = !open}> Filters </button>
 </search>
+
+{#if open}
+	<aside transition:slide={{ duration: 1000, easing: expoInOut }}>
+		<table><tbody>
+			<tr>
+				<th> Layout </th>
+				<td>
+					<button class:enabled={filters.view === "list"} onclick={() => filters.view = "list"}> List </button>
+					<button class:enabled={filters.view === "grid"} onclick={() => filters.view = "grid"}> Grid </button>
+				</td>
+			</tr>
+			<tr>
+				<th> Show </th>
+				<td>
+					<button class:enabled={filters.show_descriptions} onclick={() => filters.show_descriptions = !filters.show_descriptions}> Description </button>
+					<button class:enabled={filters.show_tags} onclick={() => filters.show_tags = !filters.show_tags}> Tags </button>
+				</td>
+			</tr>
+		</tbody></table>
+	</aside>
+{/if}
 
 
 <style lang="scss">
@@ -63,54 +83,88 @@ search {
 	flex-flow: row nowrap;
 	align-items: stretch;
 	gap: 0.5rem;
-}
 
-input[type='search'] {
-	appearance: none;
-	width: 60vw;
-	min-width: 30rem;
-	max-width: 80rem;
-	padding: 0.5rem 1rem;
+	input[type='search'] {
+		appearance: none;
+		width: 60vw;
+		min-width: 30rem;
+		max-width: 80rem;
+		padding: 0.5rem 1rem;
 
-	@include font-body;
-	color: white;
-	font-size: 100%;
-	background: rgb(white, 20%);
-	border: none;
-	border-radius: $border-radius;
-	outline: none;
-	transition: all 0.16s ease-out;
-
-	&::placeholder {
-		color: rgb(white, 50%);
+		@include font-body;
+		color: white;
+		font-size: 100%;
+		background: rgb(white, 20%);
+		border: none;
+		border-radius: $border-radius;
+		outline: none;
 		transition: all 0.16s ease-out;
+
+		&::placeholder {
+			color: rgb(white, 50%);
+			transition: all 0.16s ease-out;
+		}
+
+		&:hover, &:focus-visible {
+			background: rgb(white, 30%);
+		}
+		&:hover::placeholder {
+			color: rgb(white, 80%);
+		}
+
+		&::-webkit-search-cancel-button {
+			display: none;
+		}
 	}
 
-	&:hover, &:focus-visible {
-		background: rgb(white, 30%);
-	}
-	&:hover::placeholder {
-		color: rgb(white, 80%);
-	}
+	button {
+		padding: 0.5rem 1rem;
+		@include font-ui;
+		color: white;
+		@include card("light");
+		font-size: 100%;
+		border: none;
 
-	&::-webkit-search-cancel-button {
-		display: none;
+		&.current {
+			background: rgb(white, 40%);
+		}
+
+		&:hover, &:focus-visible {
+			cursor: pointer;
+		}
 	}
 }
 
-button {
-	padding: 0.5rem 1rem;
-	@include font-ui;
-	color: white;
-	@include card("light");
-	border: none;
+aside {
+	padding-top: 1rem;
 
-	&.current {
-		background: rgb(white, 40%);
+	tr th, tr td {
+		padding-top: 0.25rem;
+		padding-bottom: 0.25rem;
 	}
 
-	&:hover, &:focus-visible {
-		cursor: pointer;
+	th {
+		padding-right: 1rem;
+		@include font-head;
+		font-weight: normal;
+	}
+
+	button {
+		margin: 0 0.15rem;
+		padding: 0.5rem 1rem;
+		@include font-ui;
+		color: white;
+		@include card("light");
+		font-size: 100%;
+		border: none;
+
+		&.enabled {
+			background: rgb(white, 40%);
+		}
+
+		&:hover, &:focus-visible {
+			cursor: pointer;
+		}
 	}
 }
 
