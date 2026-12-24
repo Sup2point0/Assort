@@ -26,7 +26,7 @@
 | [*biokinetis*](biokinetis.md) | biokinetic | organic control |
 | [*biosynchronis*](biosynchronis.md) | biosynchronic | life sensing |
 | [*bonebreaking*](bonebreaking.md) | bonebreaker | break bones |
-| [*camoflage*](camoflage.md) | – | blend in with surroundings |
+| [*camouflage*](camouflage.md) | – | blend in with surroundings |
 | [*chronosynchronis*](chronosynchronis.md) | chronosynchronic / seer / eye | future sensing |
 | [*cincinnis*](cincinnic.md) | cincinnus / key | lock control |
 | [*conjuris*](conjuris.md) | conjurist | object conjuration |
@@ -90,7 +90,7 @@
 | [*vibrokinetis*](vibrokinetis.md) | vibrokinetic | vibration control |
 | [*virokinetis*](virokinetis.md) | virokinetic | virus control |
 | [*vitalis*](vitalis.md) | vitalus / healer | healing |
-| [*vitasynchronis*](vitasynchronis.md) | vitasychronic / spirit | life sensing |
+| [*vitasynchronis*](vitasynchronis.md) | vitasynchronic / spirit | life sensing |
 
 
 <br>

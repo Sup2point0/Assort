@@ -4,7 +4,7 @@
 | dest = affine
 | desc = magic, the way I envision it
 | series = affine
-| update = 2026 December 16
+| update = 2026 December 24
 -->
 
 > [!Note]
@@ -36,7 +36,7 @@ Throughout different xeriques and in different contexts, affinities and affiniti
 <br>
 
 
-## Affinityzacion
+## Affinitisation
 
 
 <br>
@@ -60,7 +60,7 @@ Throughout different xeriques and in different contexts, affinities and affiniti
 Control and Manipulation of existing things.
 
 ### Genetis
-Cryzing something out of void.
+Creating something out of void.
 
 ### Synchronis
 Sensing something.
@@ -76,7 +76,7 @@ Transporting something.
 
 The various ways in which affinities can be harnessed.
 
-To illustrate the differences, consider a [novus](affinities/novis.md). Usually, they will be a haptive novus – *haptonovis* – which means they can turn objects invisible by touching them. A rarer optic novus – *optonovis* – can achieve this simply by looking at objects. An even rarer psychive novus – *psychonovis* – can do this just by thinking about it, meaning they can affect objects they cannot see, sense or know exist. This is generally the hierarchy of power between the 3 channels, with psychive being the most potent – not that this means haptive affinities are weak. Notice the signficant difference is range: while haptive affinitics must come into contact, psychive affinitics can attack from afar, which is more effective.
+To illustrate the differences, consider a [novus](affinities/novis.md). Usually, they will be a haptive novus – *haptonovis* – which means they can turn objects invisible by touching them. A rarer optic novus – *optonovis* – can achieve this simply by looking at objects. An even rarer psychive novus – *psychonovis* – can do this just by thinking about it, meaning they can affect objects they cannot see, sense or know exist. This is generally the hierarchy of power between the 3 channels, with psychive being the most potent – not that this means haptive affinities are weak. Notice the significant difference is range: while haptive affinitics must come into contact, psychive affinitics can attack from afar, which is more effective.
 
 ### Psychive
 
@@ -91,9 +91,9 @@ To illustrate the differences, consider a [novus](affinities/novis.md). Usually,
   </tr>
 </table>
 
-Affinitys controled by the mind.
+Affinitys controlled by the mind.
 
-While one’s mind is all that is required, psychive affinitics tend to find it easier to channel their power by looking at what they are manipulyzing, along with corresponding hand movements. This is especially the case during protive training at a young age, where it is difficult to control one’s affinity.
+While one’s mind is all that is required, psychive affinitics tend to find it easier to channel their power by looking at what they are manipulating, along with corresponding hand movements. This is especially the case during protive training at a young age, where it is difficult to control one’s affinity.
 
 ### Haptive
 
@@ -138,7 +138,7 @@ Affinitys that work at close range, very similar to haptive. These usually chann
   </tr>
 </table>
 
-Affinitys controled by sight.
+Affinitys controlled by sight.
 
 The target *must* be visible for the affinity to be effective; even if its presence is known, without visual contact Manipulation is impossible. At high levels of mastery direct focus is not so much required – a fleeting glance suffices – but during training, intense focus helps affinitics channel their power more easily.
 
@@ -174,7 +174,7 @@ In moments of extreme emotion or circumstances, affinitics may unwittingly chann
   </tr>
 </table>
 
-Affinitys that must be actively controled to retain their effect.
+Affinitys that must be actively controlled to retain their effect.
 
 ### Lingering
 
@@ -185,7 +185,7 @@ Affinitys that must be actively controled to retain their effect.
   </tr>
 </table>
 
-Affinitys that retain their effect while no longer being controled.
+Affinitys that retain their effect while no longer being controlled.
 
 
 <br>
@@ -196,9 +196,9 @@ Affinitys that retain their effect while no longer being controled.
 The topic of the various **aspects** of affinities.
 
 The aspects are generally dictated into 3 classes:
-- applyzation » *attack*, *defence*, *support*, *utility*
+- application » *attack*, *defence*, *support*, *utility*
 - harnession » *affine*, *power*, *control*, *endurance*, *precision*, *range*
-- utilyzation » *harmony*, *synchrony*, *versatility*, *competency*, *mastery*
+- utilisation » *harmony*, *synchrony*, *versatility*, *competency*, *mastery*
 
 For all aspects, the higher the better, except for the final 2 – competency and mastery – which are neutral.
 
@@ -230,7 +230,7 @@ How energetically draining it is (the higher, the less draining); also known as 
 How precise control of it can be; also known as *finesse*. It is often viewed as the opposite of power.
 
 ### Range
-How far its effect can reach. Affinitys with further ranges are more effective at crowd control, while those that work at close range tend to possess higher precision. Range, as all aspects, can be improved through training, but does also directly correlyze to channel – training will move an affinitic up in the span for their particular channel, but the interval between different channels is too great for training to overcome.
+How far its effect can reach. Affinitys with further ranges are more effective at crowd control, while those that work at close range tend to possess higher precision. Range, as all aspects, can be improved through training, but does also directly correlate to channel – training will move an affinitic up in the span for their particular channel, but the interval between different channels is too great for training to overcome.
 
 | scale | range |
 | :---- | :---- |
@@ -245,13 +245,13 @@ How far its effect can reach. Affinitys with further ranges are more effective a
 | especially high | enhanced psychive ~ anything further |
 
 ### Harmony
-How well it harmonyzes with xenotive affinities. Certain affinities may tend to clash with other affinities, while some can harmonyze with any. Almost always, protive affinities are less harmonical than deutive affinities, as affinitics usually only have single or double protics.
+How well it harmonises with xenotive affinities. Certain affinities may tend to clash with other affinities, while some can harmonise with any. Almost always, protive affinities are less harmonical than deutive affinities, as affinitics usually only have single or double protics.
 
 ### Synchrony
 How easy switching between it and xenotive affinities is; also known as *fluency*. Not all affinities can readily switch to another, and very few can freely mix, being constantly used interchangeably.
 
 ### Versatility
-General versatility in all aspects. Versatility is rare among affinities, as almost all are specialyzed with distinct strengths and weaknesses.
+General versatility in all aspects. Versatility is rare among affinities, as almost all are specialised with distinct strengths and weaknesses.
 
 ### Enhancement
 Potential enhancement by other affinities.
