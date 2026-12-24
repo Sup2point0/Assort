@@ -4,14 +4,19 @@
 
 <script lang="ts">
 
+import type { SearchFilter } from "#scripts/search-filter.svelte.ts";
 import { SITE, BASE } from "#src/site";
+
+import { slide, fade } from "svelte/transition";
+import { expoInOut } from "svelte/easing";
 
 
 interface Props {
   page: App.PageData
+  filters: SearchFilter
 }
 
-let { page }: Props = $props();
+let { page, filters }: Props = $props();
 
 </script>
 
@@ -19,15 +24,22 @@ let { page }: Props = $props();
 <a href="{BASE}/{page.destination}">
 	<div class="left">
 		<h3> {@html page.heading} </h3>
-		<p> {@html page.description} </p>
+
+		{#if !(filters?.show_descriptions === false)}
+			<p transition:slide={{ duration: 1000, easing: expoInOut }}>
+				{@html page.description}
+			</p>
+		{/if}
 	</div>
 
 	<div class="right">
-		{#each page.tags ?? [] as tag}
-			<span class="tag">
-				{SITE.tags[tag]?.title ?? tag}
-			</span>
-		{/each}
+		{#if !(filters?.show_tags === false)}
+			{#each page.tags ?? [] as tag}
+				<span class="tag" transition:fade={{ duration: 1000, easing: expoInOut }}>
+					{SITE.tags[tag]?.title ?? tag}
+				</span>
+			{/each}
+		{/if}
 	</div>
 </a>
 

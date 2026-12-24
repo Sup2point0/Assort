@@ -60,15 +60,25 @@ onMount(() => {
 			<tr>
 				<th> Layout </th>
 				<td>
-					<button class:enabled={filters.view === "list"} onclick={() => filters.view = "list"}> List </button>
-					<button class:enabled={filters.view === "grid"} onclick={() => filters.view = "grid"}> Grid </button>
+					<button class:enabled={filters.view === "list"}
+						onclick={() => filters.view = "list"}
+					> List </button>
+
+					<button class:enabled={filters.view === "grid"}
+						onclick={() => filters.view = "grid"}
+					> Grid </button>
 				</td>
 			</tr>
 			<tr>
 				<th> Show </th>
 				<td>
-					<button class:enabled={filters.show_descriptions} onclick={() => filters.show_descriptions = !filters.show_descriptions}> Description </button>
-					<button class:enabled={filters.show_tags} onclick={() => filters.show_tags = !filters.show_tags}> Tags </button>
+					<button class:enabled={filters.show_descriptions}
+						onclick={() => filters.show_descriptions = !filters.show_descriptions}
+					> Description </button>
+
+					<button class:enabled={filters.show_tags}
+						onclick={() => filters.show_tags = !filters.show_tags}
+					> Tags </button>
 				</td>
 			</tr>
 		</tbody></table>
