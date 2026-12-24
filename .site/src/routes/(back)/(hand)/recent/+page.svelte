@@ -13,7 +13,7 @@ const recent_pages =
 	Object.values(SITE.pages)
 		.filter(page => (page.last_update ?? page.release_date) != undefined)
 		.toSorted((page1, page2) =>
-			/* NOTE: This is incredibly cursed, but it works because we haven't actually deserialised `last-udpate` and `release-date` into JS `Date` objects */
+			/* NOTE: This is incredibly cursed, but it works because we haven't actually deserialised `last-update` and `release-date` into JS `Date` objects */
 			(page2.last_update ?? page2.release_date).localeCompare(page1.last_update ?? page1.release_date)
 		)
 		.slice(0, 16)

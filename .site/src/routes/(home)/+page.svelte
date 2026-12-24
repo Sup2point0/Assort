@@ -29,7 +29,7 @@ enum Stage
 	DONE,
 }
 
-/** Durations of each animatino stage. */
+/** Durations of each animation stage. */
 const DURATION: Record<Stage, number> = {
 	[Stage.WELCOME]: 2000,
 	[Stage.ASSORT]: 4000,
