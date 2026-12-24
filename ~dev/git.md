@@ -1,9 +1,11 @@
 # `git checkout future-reference`
 <!-- #SQUARK live!
 | dest = dev/git
+| head = <code>git checkout future-reference</code>
 | title = Git Gud
 | desc = Really important Git commands to remember.
 | series = dev / resources / lists
+| update = 2026 December 24
 -->
 
 Unfortunately command line commands take a pretty significant amount of repetition and regular usage to sink in. I mean, I somehow managed to forget `mkdir` creates a folder, so... probably better to note down the really important ones here rather than have to dig up an old Stack Overflow post every time :v
@@ -22,18 +24,28 @@ Remember `git clone` creates a new folder for the cloned repo, so we don’t nee
 
 ## Messing with History
 
-If we’ve pushed to remote, then we’re screwed. If not, then...
+Best if we have not yet pushed to remote. If we did, then we’ll need a `git push --force`.
 
-### Undo the last commit, but keep the changes locally
+### Undoing Commits
 
-```
+Revert last commit, but keep the changes locally:
+
+```bash
 git reset --soft HEAD^
 ```
 
-### Undo the last commit, but erase the changes too
+Revert and *discard* the changes (dangerous):
 
-```
+```bash
 git reset --hard HEAD^
+```
+
+Revert the last *N* commits:
+
+```bash
+git reset --soft HEAD~1
+git reset --soft HEAD~2
+git reset --soft HEAD~N
 ```
 
 ### Retrace to a particular commit id
