@@ -2,6 +2,7 @@
 <!-- #SQUARK live! index!
 | index = in-perfection
 | dest = dev/in-perfection
+| head = <em>In Perfection</em>
 | series = dev
 | date = 2026 September 7
 | update = 2026 September 9

@@ -1,6 +1,7 @@
-# In Perfection – Haskell
+# *In Perfection* – Haskell
 <!-- #SQUARK live!
 | dest = dev/in-perfection/haskell
+| capt = <em>In Perfection</em> – Haskell
 | title = Haskell
 | series = in-perfection / dev / lists
 | tags = opinion

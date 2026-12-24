@@ -1,6 +1,7 @@
-# In Perfection – Rust
+# *In Perfection* – Rust
 <!-- #SQUARK live!
 | dest = dev/in-perfection/rust
+| capt = <em>In Perfection</em> – Rust
 | title = Rust
 | series = in-perfection / dev / lists
 | tags = opinion

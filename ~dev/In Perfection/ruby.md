@@ -1,6 +1,7 @@
-# In Perfection – Ruby
+# *In Perfection* – Ruby
 <!-- #SQUARK live!
 | dest = dev/in-perfection/ruby
+| capt = <em>In Perfection</em> – Ruby
 | title = Ruby
 | desc = Everything I love and dislove about the Ruby programming language
 | series = in-perfection / dev / lists
