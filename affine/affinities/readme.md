@@ -28,7 +28,7 @@
 | [*bonebreaking*](bonebreaking.md) | bonebreaker | break bones |
 | [*camouflage*](camouflage.md) | – | blend in with surroundings |
 | [*chronosynchronis*](chronosynchronis.md) | chronosynchronic / seer / eye | future sensing |
-| [*cincinnis*](cincinnic.md) | cincinnus / key | lock control |
+| [*cincinnis*](cincinnis.md) | cincinnus / key | lock control |
 | [*conjuris*](conjuris.md) | conjurist | object conjuration |
 | [*cryokinetis*](cryokinetis.md) | cryokinetic / shiver | control ice |
 | [*cuteness*](cuteness.md) | cutiepie | weaponised cuteness |

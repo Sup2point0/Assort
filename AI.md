@@ -3,7 +3,7 @@
 | dest = info/ai
 | series = info / writing
 | date = 2024 June
-| update = 2026 December 22
+| update = 2026 December 24
 -->
 
 In an age of proliferating generative AI, human content is increasingly difficult to find.
@@ -34,7 +34,7 @@ I enjoy experimenting with AI and discovering what sort of cool tricks I can do.
 
 But I don’t use it for writing. For one, I’m lucky enough to be competent (and proficient, I like to think) in English, the language of the internet, such that I have no problem writing things accurately and coherently for myself. And unlike most people, I genuinely find joy in writing about things I love, even when it’s difficult.
 
-Everything you see read in *Assort* was lovingly handcrafted, painstakingly edited, every word agonised over. This is a lifelong project born out of love and time. Obviously,[^obviously] any use of AI would irreversibly damage its integrity. 
+Everything you see in *Assort* was lovingly handcrafted, painstakingly edited, every word agonised over. This is a lifelong project born out of love and time. Obviously,[^obviously] any use of AI would irreversibly damage its integrity. 
 
 [^obviously]: It takes a *lot* for me to use this word, btw.
 
