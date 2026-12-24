@@ -43,6 +43,7 @@ blockquote {
 	border-left: 1px solid $col;
 	
 	h4.gfm-alert-indicator {
+		margin: 1rem 0;
 		color: $col;
 		font-size: 90%;
 		font-weight: normal;
