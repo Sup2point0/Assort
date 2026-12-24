@@ -1,6 +1,6 @@
 # Blacksmith
 <!-- #SQUARK live!
-| dest = botc/townsfolk/hydra
+| dest = botc/townsfolk/blacksmith
 | series = botc-townsfolk / botc-characters / botc
 | date = 2026 December 24
 | update = 2026 December 24
