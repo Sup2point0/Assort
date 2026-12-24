@@ -56,7 +56,7 @@ Personally, I don’t think this archetype should exist, like [Knightmare](#Knig
 
 Oh my, what a collection of insanely awesome anime-level Dragon Aces. I’m actually struggling to express my feelings here.
 
-“Clear Wing”! It’s so simple, but it iust sounds *so* cool. “Clear Wing Synchro Dragon” just flows in such a delicious way[^clear-wing-flow] that makes it so satisfying to say. I think it’s the combination of the 2 really ‘polished’ words “clear” and “wing”, along with the power of “Synchro Dragon”. It sounds... idk, *sharp*. It’s got an *edge*. Then you have *Crystal Wing*, which sounds like a perfect upgrade, into ***Crystal Clear Wing*** – this sorta hierarchy is what I LIVE FOR. It’s so. Damn. AWESOME.[^clear-wing-awesome]
+“Clear Wing”! It’s so simple, but it just sounds *so* cool. “Clear Wing Synchro Dragon” just flows in such a delicious way[^clear-wing-flow] that makes it so satisfying to say. I think it’s the combination of the 2 really ‘polished’ words “clear” and “wing”, along with the power of “Synchro Dragon”. It sounds... idk, *sharp*. It’s got an *edge*. Then you have *Crystal Wing*, which sounds like a perfect upgrade, into ***Crystal Clear Wing*** – this sorta hierarchy is what I LIVE FOR. It’s so. Damn. AWESOME.[^clear-wing-awesome]
 
 [^clear-wing-awesome]: Alliteration ON-POINT.
 
@@ -106,7 +106,7 @@ Also, the archetype has one of the coolest nicknames, so cool that it would be a
 
 > power polyphony!
 
-Power name, power concept, power archetype. Akaba Reiji with this was so basass in the anime, it was unreal. For sure one of the scariest antagonist decks. Names are a little wack, but the references to corporate positions is brilliant. [Dark Contract<sup>↗</sup>](https://yugipedia.com/wiki/Dark_Contract) is a flawless fit. I haven’t seen it much in actual Yu-Gi-Oh, but it’s definitely a Deck that takes a lot of brain juice.
+Power name, power concept, power archetype. Akaba Reiji with this was so badass in the anime, it was unreal. For sure one of the scariest antagonist decks. Names are a little wack, but the references to corporate positions is brilliant. [Dark Contract<sup>↗</sup>](https://yugipedia.com/wiki/Dark_Contract) is a flawless fit. I haven’t seen it much in actual Yu-Gi-Oh, but it’s definitely a Deck that takes a lot of brain juice.
 
 
 <br>
@@ -248,7 +248,7 @@ The 3 Main Deck Monsters can all easily Special Summon themselves (materials –
 
 As someone who doesn’t like generic Extra Deck Monsters, this whole archetype is just a relic from a stupid rule change ([MR5<sup>↗</sup>](https://yugipedia.com/wiki/Master_Rule)), and really shouldn’t exist. The fact any deck can easily access Trigger Effect-speed removal with barely any work is ludicrous, and it’s a massive reason for Yu-Gi-Oh’s crazy powercreep.
 
-That being said, *Knightmare* is a great pun, and the concept behind them being corruped *Mekk-Knight*s is wicked.
+That being said, *Knightmare* is a great pun, and the concept behind them being corrupted *Mekk-Knight*s is wicked.
 
 
 <br>
@@ -372,7 +372,7 @@ I wanted to try using the crossover with Drytron, but yeah, [Ultimate Flagship U
 
 > hold on, what game were we playing again?
 
-*Vaylantz*. Right, not “Valyzantz”. `/'veilants/`.
+*Vaylantz*. Right, not “Valyantz”. `/'veilants/`.
 
 I was so bewildered when I first faced this archetype, watching helplessly as my Draconids got thrown into the backrow.[^vaylantz-encounter] What strange sorcery was unfurling before my eyes?? From the Field Spells alone, I knew stuff was getting crazy.
 

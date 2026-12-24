@@ -6,7 +6,7 @@
 | series = yugioh-thoughts / yugioh / writing / opinion
 | tags = long
 | date = 2024 September
-| update = 2026 December 20
+| update = 2026 December 24
 -->
 
 Creating custom Yu-Gi-Oh cards is an art. 
@@ -100,9 +100,9 @@ Ah! So the strat is to just make all the URs, go figure @.@
 
 But the reason for this is that those would-be URs *are* the essence of the archetype. The character and playstyle should shine through in these cards. If we think about this like painting a picture, then those cards are the broad brushstrokes dictating the setting and atmosphere and colour palette. Getting these down first will probably make the rest of the cards much easier to design.[^easier-design]
 
-[^easier-design]: I’ve made a lot of generalisations here. They are generalisations, and they will broadly apply. But custom card creation is an art, and there is no right or wrong in art. So do keep in mind that all of what I say is meerly thoughts and suggestions – it’s what I’ve found to work or be true. There are always exceptions, but I think to break the rules, one should first learn the rules.
+[^easier-design]: I’ve made a lot of generalisations here. They are generalisations, and they will broadly apply. But custom card creation is an art, and there is no right or wrong in art. So do keep in mind that all of what I say is merely thoughts and suggestions – it’s what I’ve found to work or be true. There are always exceptions, but I think to break the rules, one should first learn the rules.
 
-However, you can totally create these with any amount of parallelism too! The beauty of Yu-Gi-Oh is that all these cards will mutually influence each other. This is where so much of the fun in custom card design comes in! This nebulous stage of intricate dances and tweaks, where an archetype is gradually solidfying towards a tangible form, is so exhilarating.
+However, you can totally create these with any amount of parallelism too! The beauty of Yu-Gi-Oh is that all these cards will mutually influence each other. This is where so much of the fun in custom card design comes in! This nebulous stage of intricate dances and tweaks, where an archetype is gradually solidifying towards a tangible form, is so exhilarating.
 
 
 <br>
