@@ -8,7 +8,7 @@
   "scripts":
   {
     "dev":      "vite dev",
-      "devx":   "npm run prep && vite dev --open",
+      "devx":   "npm run prep && vite dev --open contents",
     
     "prep":     "squarkdown --compact --no-warn",
       "prepx":  "squarkdown --fonts --assets",

@@ -29,11 +29,23 @@ article
 	h3 {
 		margin-top: 1.5rem;
 		margin-bottom: 0.5rem;
+		position: relative;
 		@include font-head;
 		color: white;
 		font-weight: 300;
 		font-size: 200%;
 		text-shadow: 0 0.5px 1px rgb(black, 60%);
+
+		&::after {
+			content: '//';
+			display: block;
+			position: absolute;
+			bottom: 0.25em;
+			left: -1.5em;
+			@include font-head;
+			color: $col-assort-light;
+			font-size: 60%;
+		}
 	}
 
 	h4 {
