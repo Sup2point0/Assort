@@ -3,7 +3,7 @@
 | index = stranded
 | dest = yugioh/archetypes/stranded
 | capt = Yu-Gi-Oh! Archetype
-| desc = An archetype connecting the various archetypes in the The Stranded Saga.
+| desc = An archetype connecting the various archetypes in the Stranded Saga.
 | series = yugioh-archetypes / stranded-saga / yugioh
 -->
 

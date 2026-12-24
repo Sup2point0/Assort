@@ -268,7 +268,7 @@ For instance, if a Vapour-Eyes Lightning Dragon is Summoned, and then ranked up 
 - *Vapour-Eyes* and [Vapour Rise](#Rank-Up) are wordplay on ‘vapourise’.
 - The prefixes in the names of Xyz Monsters follow a specific order.
   - ‘Dragon’ › ‘Neo Dragon’ › ‘Ultimate Dragon’ › ‘Neo Ultimate Dragon’
-- There are several pairs of [rankup cards](#Rank-Up) that share similaritys.
+- There are several pairs of [rankup cards](#Rank-Up) that share similarities.
   - Lightning Rise and Neo Evolution both have recursability.
   - Vapour Rise and Lightning Arc Rise both rankup from the Grave.
   - Lightning Ascension and Ultimate Evolution both rankup by 2 Ranks.
