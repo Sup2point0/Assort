@@ -6,7 +6,7 @@
 | update = 2026 December 16
 -->
 
-> *Not to be confused with [novis](novis.md) (viral invisiblity) or [incorporealis](incorporealis.md) (incorporeality).*
+> *Not to be confused with [novis](novis.md) (viral invisibility) or [incorporealis](incorporealis.md) (incorporeality).*
 
 One of the oldest affinities, the ability to render oneself invisible.
 
@@ -75,7 +75,7 @@ One of the oldest affinities, the ability to render oneself invisible.
   </tr>
   <tr>
     <td> related </td>
-    <td> <a href="avis.md">avis</a>, <a href="camoflage.md">camoflage</a> </td>
+    <td> <a href="avis.md">avis</a>, <a href="camouflage.md">camouflage</a> </td>
   </tr>
 </table>
 

@@ -38,7 +38,7 @@
     <th colspan="2"> <h4> Nomenclature </h4> </th>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /'noʊvɪs/ </code> </td>
   </tr>
   <tr>
@@ -46,7 +46,7 @@
     <td> viral invisibility, viral incorporeality </td>
   </tr>
   <tr>
-    <td> pronoiuncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /–/ </code> </td>
   </tr>
   <tr>
@@ -54,7 +54,7 @@
     <td> novus </td>
   </tr>
   <tr>
-    <td> pronoiuncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /'noʊvəs/ </code> </td>
   </tr>
   <tr>
@@ -86,16 +86,16 @@
 
 ### Absolute
 
-| class | term | pronoiuncyzacion | etymology |
+| class | term | pronunciation | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | novis | `/'noʊvɪs/` | Loric <br> possibly English ***no*** (possibly in *not*) + ***vis*** in *visible*, literally ‘not visible’ <br> possibly English ***nova*** + Antarctican ***-is*** ‘affinity’ |
 | affinitic | novus | `/'noʊvəs/` | ***novis*** + Antarctican ***-us*** ‘affinitic’ |
 
 ### Colloquial
 
-| class | term | pronoiuncyzacion | etymology |
+| class | term | pronunciation | etymology |
 | :---- | :--- | :------------ | :---------- |
-| affinity | viral invisibility | `–` | *viral* – transfering *invisibility* to other objects |
+| affinity | viral invisibility | `–` | *viral* – transferring *invisibility* to other objects |
 | affinity | viral incorporeality | `–` | *viral* – transfering *incorporeality* to other objects |
 
 

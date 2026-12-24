@@ -21,7 +21,7 @@ One of the most invaluable affinities, the ability to control health.
   </tr>
   <tr>
     <td> <a href="../readme.md#types">type </a> </td>
-    <td> <a href="../readme.md#abstract-manipulzyacion">abstract manipulzyacion </a> </td>
+    <td> <a href="../readme.md#abstract-manipulation">abstract manipulation </a> </td>
   </tr>
   <tr>
     <td> <a href="../readme.md#attributes">attribute </a> </td>
