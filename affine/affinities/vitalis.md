@@ -155,7 +155,7 @@ One of the most invaluable affinities, the ability to control health.
 
 ## Skills
 
-### Tecniques
+### Techniques
 
 ### Attack
 

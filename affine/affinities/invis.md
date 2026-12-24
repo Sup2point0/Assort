@@ -111,7 +111,7 @@ One of the oldest affinities, the ability to render oneself invisible.
 
 ## Skills
 
-### Tecniques
+### Techniques
 
 ### Attack
 

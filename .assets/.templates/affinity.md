@@ -93,7 +93,7 @@
 
 ## Skills
 
-### Tecniques
+### Techniques
 
 ### Attack
 

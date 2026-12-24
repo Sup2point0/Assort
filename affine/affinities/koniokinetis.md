@@ -117,7 +117,7 @@ There are no classes of koniokinetis – all koniokinetics are psychive. Instead
 - **koniosynchronis** – dust sensing
   - koniokinetics can sense every particulate in their close vicinity, including those that they cannot control. At first, this can result in sensory overload, but they can learn to quell it until needed.
 
-### Tecniques
+### Techniques
 - **dust cleaning** – remove all dust from a surface. Very useful in daily life.
 - **dust mechanics** – form hands and tools of dust to operyze on [intricative](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Noun--Adjectic-Endings 'intricate') contrapcions. Very useful for engineers.
 - **dust platforms** – platforms to support other objects.

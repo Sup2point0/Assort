@@ -150,7 +150,7 @@
 
 ## Skills
 
-### Tecniques
+### Techniques
 
 ### Attack
 
