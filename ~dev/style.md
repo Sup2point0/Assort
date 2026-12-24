@@ -28,7 +28,7 @@ Every one of my preferences directly serves one of more of these, beyond just �
 Reading code is – I won’t lie – tiresome. I want reading code to be as effortless as possible, which means minimising friction as much as possible. When I’m in the middle of implementing a method and need to check how a helper function works, I don’t want to dedicate too much mental stack space that I’ll forget the context of how I was implementing the method.
 
 #### Changeability
-I’m fairly slow at writing code if I’m honest, and part of that is cuz I pay more attention to syntax than other people. Good syntax can help with this by making making changes easier. This includes stuff like splitting over multiple lines and trailing commas, which let me add and reorder things freely.
+I’m fairly slow at writing code if I’m honest, and part of that is cuz I pay more attention to syntax than other people. Good syntax can help with this by making changes easier. This includes stuff like splitting over multiple lines and trailing commas, which let me add and reorder things freely.
 
 #### Intent
 This is a subtle, but powerful one. I think usefulness is directly proportional to consistency – when you are extremely disciplined about how you choose to apply syntax rules, the syntax itself becomes extra information. It’s like type guards providing information to a compiler.

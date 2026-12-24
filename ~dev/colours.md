@@ -260,7 +260,7 @@ I don’t actually like this red too much, but I’ve tried other colours and no
 
 #### Rationale
 Literals are like regular text but with special meaning, so are almost white but with a splash of light colour.
-I don’t get to use use italics enough, this is a great place to sprinkle them in.
+I don’t get to use italics enough, this is a great place to sprinkle them in.
 
 #### Lore
 I used to colour them Crescent Lilac due to a lack of colours. Not a great choice, because they conflicted with interfaces. But this was while I still mained Python, so we didn’t exactly have interfaces.

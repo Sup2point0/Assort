@@ -19,7 +19,7 @@ Alright, but if you’ll test this you’ll immediately run into a problem: when
 
 But wait, *when* do we want it to do that thing? When it’s first clicked? when the click is released? Some time in between?
 
-See, if a user clicks on something but doesn’t let go, it might mean they’re thinking or hesitating.[hesitate] In that case, it’d be nice if they could cancel their click by dragging their cursor off the button. Of course, this won’t be suitable for all scenarios, and like many things is a design decision very much dependent on context. For instance, while it’s probably better for a [SUBMIT]() button to be cancellable, something like a scrollbar (probably) won’t have side effects and can be easily reverted. Generally, I think most buttons 
+See, if a user clicks on something but doesn’t let go, it might mean they’re thinking or hesitating.[^hesitate] In that case, it’d be nice if they could cancel their click by dragging their cursor off the button. Of course, this won’t be suitable for all scenarios, and like many things is a design decision very much dependent on context. For instance, while it’s probably better for a [SUBMIT]() button to be cancellable, something like a scrollbar (probably) won’t have side effects and can be easily reverted. Generally, I think most buttons 
 
 [^hesitate]: Hey, why didn’t they just think it through before? Well, humans aren’t perfect, so the user might only realise it’s not what they intended *after* clicking down. It’s like playing touch-it-move-it in chess and realising only after you’ve picked a piece that it’s not gonna be the best play.
 
