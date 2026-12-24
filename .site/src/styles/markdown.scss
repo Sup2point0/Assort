@@ -13,7 +13,7 @@
 // == HEADINGS == //
 article
 {
-	h2 {
+	> h2 {
 		margin-top: 2rem;
 		margin-bottom: 2rem;
 		@include font-head;
@@ -26,7 +26,7 @@ article
 		text-shadow: 0 1px 2px rgb(black, 60%);
 	}
 
-	h3 {
+	> h3 {
 		margin-top: 1.5rem;
 		margin-bottom: 0.5rem;
 		position: relative;
@@ -48,7 +48,7 @@ article
 		}
 	}
 
-	h4 {
+	> h4 {
 		margin-top: 0.75rem;
 		margin-bottom: 0.25rem;
 		@include font-head;
