@@ -311,7 +311,7 @@ Number -D39: Dystopia Arc
 Number -D39: Dystopia Arc V  
 Number -D39: Dystopia Arc Victory  
 Number -K39: Dystopian Kaiser  
-Number -V39: Dysotpia Arc Legend  
+Number -V39: Dystopia Arc Legend  
 Number -V39: Dystopia Legend  
 Number -X39: Dystopia Exceed  
 Number -Y39: Dystopia Rising  
@@ -398,7 +398,7 @@ Legend of Atalon
 Next-Gen Raidraptor – Dawn  
 Next-Gen Raidraptor – Recruit  
 Next-Gen Raidraptor – Swoop  
-Organic Synthesiss  
+Organic Synthesis  
 Pot of Audacity  
 Pot of Solidarity  
 Pot of Souls  
@@ -514,7 +514,7 @@ Rubic Construction
 Spellcasters’ Sanctuary  
 Soul Sanctuary  
 Soul Walker  
-Spirit of the Supreme Sworsman  
+Spirit of the Supreme Swordsman  
 Substitution Reaction  
 The Geographic South  
 The Magnetic South  

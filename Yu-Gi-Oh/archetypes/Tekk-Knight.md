@@ -8,7 +8,7 @@
 
 An archetype of Celestial Warrior Monsters of every Attribute, inspired by the [*Mekk-Knight*](https://yugipedia.com/wiki/Mekk-Knight) archetype. It is part of the [k-Knight](k-Knight.md) superarchetype.
 
-The *Hi-Tekk-Knight* subarchetype features 1 Monster for each Summon tecnique (Ritual/Fusion/Synchro/Xyz/Link), which can all be Summoned using 2 *Tekk-Knight* monsters. The [*Dekk-Knight*](Dekk-Knight.md) archetype then consists of further upgraded Monsters for each Summon tecnique (except Ritual), which all require 2 *Hi-Tekk-Knight* monsters to Summon.
+The *Hi-Tekk-Knight* subarchetype features 1 Monster for each Summon technique (Ritual/Fusion/Synchro/Xyz/Link), which can all be Summoned using 2 *Tekk-Knight* monsters. The [*Dekk-Knight*](Dekk-Knight.md) archetype then consists of further upgraded Monsters for each Summon technique (except Ritual), which all require 2 *Hi-Tekk-Knight* monsters to Summon.
 
 The archetype is supported by the [*World Affinity*](World%20Affinity.md) archetype.
 
@@ -96,14 +96,14 @@ Additionally, each has an effect to search or recover a different Monster upon b
 ### Style
 The archetype is extremely consistent, especially with the support of *World Affinity* cards.
 
-The core strategic is to utilise every Summoning tecnique on the first turn, creating a formidable board with all 5 *Hi-Tekk-Knight* monsters. (Although the Ritual is often missing due to requiring a *World Affinity* card to be available.) In conjunction with [World Affinity Rivals](../cards/traps/World%20Affinity%20Rivals), this can lock the opponent completely out of their Extra Deck.
+The core strategic is to utilise every Summoning technique on the first turn, creating a formidable board with all 5 *Hi-Tekk-Knight* monsters. (Although the Ritual is often missing due to requiring a *World Affinity* card to be available.) In conjunction with [World Affinity Rivals](../cards/traps/World%20Affinity%20Rivals), this can lock the opponent completely out of their Extra Deck.
 
 The board is not unbreakable in any way – none of the monsters have any protection effects – and is dismantled with ease by Raigeki or Lightning Storm. However, the effects of all those monsters will trigger, searching out a huge number of *World Affinity* Spell/Traps, ready for an instant comeback next turn, even against negates – including powerful recovery cards such as [World Affinity Ascension](...).
 
 If the board remains intact, then the *Ark-Knight* monsters can easily be brought out on the second turn, with powerful omni-negates and battle effects to overwhelm the opponent. If called for, with 4 monsters of each type [Ark-Knight Cerulean Aventurescence](...) can be Summoned, clearing the opponent’s field and Graveyard ready for an OTK. [Hi-Tekk-Knight Radical Trinity](...) can also take advantage of an already established board to inflict massive amounts of damage.
 
 ### Combos
-Going first, a Set card and a Normal Summon are sufficient to allow more monsters to Summon themselves. While this does mean the Normal Summoned monster’s effect doesn’t activate, after being used as material it can easily be recovered to be used as another Special Summon. The most common target for this is [Tekk-Knight Azure Iris](...), which can search a *World Affinity* Spell/Trap, simoultaneously triggering the *Tekk-Knight* monster’s search. Since it is Summoned to the Extra Monster Zone, this also provides more space for Summons, while maintaining a column with 2 cards.
+Going first, a Set card and a Normal Summon are sufficient to allow more monsters to Summon themselves. While this does mean the Normal Summoned monster’s effect doesn’t activate, after being used as material it can easily be recovered to be used as another Special Summon. The most common target for this is [Tekk-Knight Azure Iris](...), which can search a *World Affinity* Spell/Trap, simultaneously triggering the *Tekk-Knight* monster’s search. Since it is Summoned to the Extra Monster Zone, this also provides more space for Summons, while maintaining a column with 2 cards.
 
 The most useful openers (as a Special Summon) are [Tekk-Knight Aqua Vision](...) and [Tekk-Knight Citrine Dream](...). Aqua Vision can send any *Tekk-Knight* monster that searches another (Citrine Dream, for instance), while the prime target for Citrine Dream is [World Affinity Legacy](...), a Field Spell with the effect to search another *World Affinity* card when sent the Graveyard (instead of when activated, like most archetypical Field Spells). [Tekk-Knight Teal Avidity](...) is also useful for recursing more materials for Special Summons.
 
@@ -130,4 +130,4 @@ See [k-Knight](k-Knight.md).
 - The names of the Main Deck Monsters (and the Link-1 [Tekk-Knight Azure Iris](#Monsters)) follow the pattern `<colour> <abstract>`, where `abstract` is an emotion or phenomenon.
   - The names of the Extra Deck monsters follow the pattern `<adjective> <feature>`, where `feature` is some kind of attribute or property (or simply a word that sounds cool), with both words being related to light.
   - These reflect the naming scheme of the *Mekk-Knights*.
-- The ability to demonstrate a myriad of Summon tecniques in one turn is inspired by the [*D/D*](https://yugipedia.com/wiki/D/D) and [*D/D/D*](https://yugipedia.com/wiki/D/D/D) deck used by [Declan Akaba](https://yugipedia.com/wiki/Declan_Akaba) in [*ARC-V*](https://yugipedia.com/wiki/Yu-Gi-Oh!_ARC-V).
+- The ability to demonstrate a myriad of Summon techniques in one turn is inspired by the [*D/D*](https://yugipedia.com/wiki/D/D) and [*D/D/D*](https://yugipedia.com/wiki/D/D/D) deck used by [Declan Akaba](https://yugipedia.com/wiki/Declan_Akaba) in [*ARC-V*](https://yugipedia.com/wiki/Yu-Gi-Oh!_ARC-V).

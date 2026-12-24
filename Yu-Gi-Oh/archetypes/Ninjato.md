@@ -4,6 +4,7 @@
 | capt = Yu-Gi-Oh! Archetype
 | desc = An archetype of primarily DARK Warrior Monsters, revolving around the ace Monster Ninjato who transforms into many Fusion evolutions by fusing with different Materials.
 | series = yugioh-archetypes / yugioh
+| update = 2026 December 24
 -->
 
 An archetype of primarily DARK Warrior Monsters, revolving around the ace Monster [Ninjato](../cards/monsters/standard/Ninjato.md) who transforms into many Fusion evolutions by fusing with different Materials.
@@ -242,7 +243,7 @@ Beyond acting as a boardbreaking Fusion Summon, Mystical Arts also provides grea
   </tr>
   <tr>
     <th></th>
-    <td> The master warrior embued with magical energy </td>
+    <td> The master warrior imbued with magical energy </td>
     <td> Harnessing the arcane magic of manifestation itself </td>
   </tr>
 </table>
@@ -491,10 +492,10 @@ I found this made them too consistent and recyclable, and while they don’t do 
 
 I had known it was probably too strong for a while, but I deemed it too fundamental to the Deck’s combos and versatility. I also couldn’t see how I could meaningfully nerf it without totally killing the card. Eventually, someone actually pointed out in a Duel (not too politely) that the card was kinda broken.
 
-I really thought over how I could balance it, and I realised banising the *Manifestation* Spell for cost provides a lot more challenge in resource management, since recovering the banished Spell is nontrivial and non-infinite. While the Trap is certainly still strong, it no longer acts as a search and consumes finite resources, making it more of a risk to use.
+I really thought over how I could balance it, and I realised banishing the *Manifestation* Spell for cost provides a lot more challenge in resource management, since recovering the banished Spell is nontrivial and non-infinite. While the Trap is certainly still strong, it no longer acts as a search and consumes finite resources, making it more of a risk to use.
 
 #### Buff: Ninja Manifestation
-[Ninja Manifestation](#ninja-manifestation) previously only added to hand, acting as either a search or recover. I upgraded it to be able to Summon as well, so that it has more utility and flexibility, particularly in engames.
+[Ninja Manifestation](#ninja-manifestation) previously only added to hand, acting as either a search or recover. I upgraded it to be able to Summon as well, so that it has more utility and flexibility, particularly in endgames.
 
 
 <br>

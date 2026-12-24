@@ -6,7 +6,7 @@
 | series = yugioh-archetypes / yugioh
 -->
 
-An archetype of protively Warrior DARK Monsters, reolving around Xyz Summoning through Rank-Down-Magic and destroying their own cards, a parody of the [*Utopic*](https://yugipedia.com/wiki/Utopic) archetype.
+An archetype of protively Warrior DARK Monsters, revolving around Xyz Summoning through Rank-Down-Magic and destroying their own cards, a parody of the [*Utopic*](https://yugipedia.com/wiki/Utopic) archetype.
 
 
 <br>

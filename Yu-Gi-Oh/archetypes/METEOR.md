@@ -20,7 +20,7 @@ A series of Quick Spells specifically supporting the [GUYS](GUYS.md) archetype, 
 
 | card | Type |
 | :--- | :--- |
-| [METEOR – Manouvre Mode](../cards/spells/quick/METEOR%20–%20Manouvre%20Mode.md) | ⚡︎ Quick |
+| [METEOR – Manoeuvre Mode](../cards/spells/quick/METEOR%20–%20Manoeuvre%20Mode.md) | ⚡︎ Quick |
 | [METEOR – Phantom Aviation](../cards/spells/quick/METEOR%20–%20Phantom%20Aviation.md) | ⚡︎ Quick |
 | [METEOR – Spacium Missiles](../cards/spells/quick/METEOR%20–%20Spacium%20Missiles.md) | ⚡︎ Quick |
 | [METEOR – Wringer Fan](../cards/spells/quick/METEOR%20–%20Wringer%20Fan.md) | ⚡︎ Quick |
