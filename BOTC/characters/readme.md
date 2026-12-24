@@ -22,3 +22,13 @@
 || Once per game, if a player (except the Demon) chooses you in the night, they die. |
 | Miscreant |
 | Scoundrel |
+
+<!-- #SQUARK only?
+
+<script>
+  import SeriesIndex from "#parts/page/series-index.svelte";
+</script>
+
+<SeriesIndex series="botc-characters" />
+
+     #SQUARK only. -->
