@@ -87,7 +87,7 @@ This gives the unique mechanic of being able to activate multiple *Excursion* ca
 | Epic Excursion to the Catastropical Peaks | *Catastropical* |
 | Endless Excursion into Ancient Aeterra | *Aetern* |
 | Epic Excursion to the Affine Lakes | *Affin* |
-| Epic Exursion to the Supnautican Depths | *Supnautic* |
+| Epic Excursion to the Supnautican Depths | *Supnautic* |
 | Epic Excursion to the Ever-Shining Skies | *Delphoenix* |
 
 
