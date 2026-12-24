@@ -41,7 +41,7 @@ let data = $derived(page.data);
 							class:current={other_page.destination === data.destination}
 							href="{BASE}/{other_page.destination}"
 						>
-							{other_page.title}
+							{@html other_page.heading}
 						</a>
 					{/each}
 				</td>
