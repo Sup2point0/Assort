@@ -13,18 +13,6 @@
 <br>
 
 
-## Townsfolk
-
-| character | text |
-| --------- | ---- |
-| Metallurgist | Once per game, at night, choose a dead player: they gain a random Townsfolk ability. If evil, they lose their dead vote. |
-| Nirvana | Each night, if you nominated yourself today, learn an evil player. If all Minions are dead, you lose this ability. |
-|| Each night*, you learn how many players *attempted* to kill a player in the night. |
-
-
-<br>
-
-
 ## Outsiders
 
 | character | text |

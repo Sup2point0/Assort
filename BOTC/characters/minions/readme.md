@@ -6,7 +6,6 @@
 | title = Homebrew Minions
 | capt = Index Page
 | series = botc / lists
-| date = 2026 December 22
 | update = 2026 December 24
 -->
 
