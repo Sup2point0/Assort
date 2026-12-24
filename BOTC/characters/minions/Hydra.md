@@ -1,6 +1,7 @@
 # Hydra
 <!-- #SQUARK live!
 | dest = botc/minions/hydra
+| capt = Minion
 | series = botc-minions / botc-characters / botc
 | date = 2026 December 22
 | update = 2026 December 22

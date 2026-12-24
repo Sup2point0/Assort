@@ -1,6 +1,7 @@
 # Blacksmith
 <!-- #SQUARK live!
 | dest = botc/townsfolk/blacksmith
+| capt = Townsfolk
 | series = botc-townsfolk / botc-characters / botc
 | date = 2026 December 24
 | update = 2026 December 24

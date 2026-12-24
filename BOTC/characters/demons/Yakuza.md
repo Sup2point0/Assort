@@ -1,6 +1,7 @@
 # Yakuza
 <!-- #SQUARK live!
 | dest = botc/demons/yakuza
+| capt = Demon
 | series = botc-demons / botc-characters / botc
 | date = 2026 December 22
 | update = 2026 December 22

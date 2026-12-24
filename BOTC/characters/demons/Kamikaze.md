@@ -1,6 +1,7 @@
 # Kamikaze
 <!-- #SQUARK live!
 | dest = botc/demons/kamikaze
+| capt = Demon
 | series = botc-demons / botc-characters / botc
 | date = 2026 December 22
 | update = 2026 December 22
