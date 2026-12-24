@@ -2,10 +2,10 @@
 <!-- #SQUARK live! index! dev! feat!
 | index = yugioh
 | dest = yugioh
-| desc = A childhood card game I never quite fell out of love with
-| head = Yu-Gi-Oh!
+| head = <em>Yu-Gi-Oh!</em>
 | capt = Index Page
-| series = yugioh / franchise
+| desc = A childhood card game I never quite fell out of love with
+| series = franchises / yugioh
 | tags = long
 -->
 

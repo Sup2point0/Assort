@@ -5,6 +5,7 @@
 | head = <em>Blood on the Clocktower</em>
 | title = Blood on the Clocktower
 | capt = Index Page
+| series = franchises
 -->
 
 <!-- #SQUARK only?

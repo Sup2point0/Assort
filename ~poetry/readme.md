@@ -23,7 +23,9 @@ Oh yeah, and yeah no, I’m aware half of them don’t make any sense at all, an
 [Abs_ence](Abs_ence.md)  
 
 ### 2025
+<!-- #SQUARK slash? -->
 [solace](solace.md)  
+<!-- #SQUARK slash. -->
 
 ### 2024
 [Assort](Assort.md)  
