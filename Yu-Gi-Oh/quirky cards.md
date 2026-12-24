@@ -18,7 +18,7 @@ The League of Uniform Nomenclature
 ### Art
 Chronicle Sorceress  
 Rescue Interlacer  
-Supression Collider  
+Suppression Collider  
 Iron Dragon Tiamaton  
 The Calibrator  
 Sublimation Knight  
