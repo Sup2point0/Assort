@@ -7,11 +7,12 @@
 | capt = Index Page
 | series = botc / lists
 | date = 2026 December 22
-| update = 2026 December 22
+| update = 2026 December 24
 -->
 
 | character | text |
 | --------- | ---- |
+| [Aphrodisiac](Aphrodisiac.md) | Once per game, at night*, choose a player: they are “mad” that they are the Demon until they die, or their team loses. |
 | [Aurora](Aurora.md) | On your 1st night, choose a number *X* from 2 to 4: on night *X*, no good players awake to use their ability. |
 | [Enchantress](Enchantress.md) | The Demon registers as good. Each night, choose a player (not yourself): they register as evil until dusk. |
 | [Heartbleed](Heartbleed.md) | Each night*, choose a player (different to last night): if woken tonight, they can choose to sleep. If they choose not to, they die after being put to sleep. |
