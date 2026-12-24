@@ -35,7 +35,7 @@
     <td> – </td>
   </tr>
   <tr>
-    <td> pronounciation </td>
+    <td> pronunciation </td>
     <td> <code> /–/ </code> </td> 
   </tr>
   <tr>

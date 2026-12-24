@@ -27,7 +27,7 @@
     <th colspan="2"> <h4> Nomenclature </h4> </th>
   </tr>
   <tr>
-    <td> pronounciation </td>
+    <td> pronunciation </td>
     <td> <code> /–/ </code> </td> 
   </tr>
   <tr>

@@ -39,7 +39,7 @@
     <td> arterium aneryde </td>
   </tr>
   <tr>
-    <td> pronounciation </td>
+    <td> pronunciation </td>
     <td> <code>/ˌanɑːˈtɛrɪəm/</code>, <code>/ɑː'tɛrɪəm 'anɛrʌɪd/</code> </td> 
   </tr>
   <tr>

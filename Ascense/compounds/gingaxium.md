@@ -39,7 +39,7 @@
     <td> galaxividium, axividium galaxyde, galaxium axivyde </td>
   </tr>
   <tr>
-    <td> pronounciation </td>
+    <td> pronunciation </td>
     <td> <code>/gɪŋ'gaksɪəm/</code>, <code>/gəˌlaksɪˈvɪdɪəm/</code> </td> 
   </tr>
   <tr>
