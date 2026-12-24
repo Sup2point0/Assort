@@ -31,7 +31,7 @@ I remember when I first saw these cards all over *Master Duel* – this was just
 
 [^bliss-feel]: I’m sure you know the feeling – when something is fresh and unfamiliar, and you’re navigating it for the first time. Everyone longs to have it back afterwards.
 
-As I’ve discovered the rest of the archetype though, and most importantly delved into its rich lore (courtesy of [GoldenNovaYugioh<sup>↗</sup>](https://youtube.com/@GoldenNovaYugioh)), I unknowingly came to love it. I still don’t play it, and don’t plan on playing it, but I absolutely adore the characters and art and the magnificent inter-weaving story. Can’t wait for part 2. I kinda hold an uncharged[^uncharged] respect for its efficiency and resiliency (for me at least, it’s one of the quintessential modern decks), and I do like that its combos have become more diverse and non-linear with the addition of all the new cards. Also, Branded is a blast to duel against.[^duel]
+As I’ve discovered the rest of the archetype though, and most importantly delved into its rich lore (courtesy of [GoldenNovaYugioh<sup>↗</sup>](https://youtube.com/@GoldenNovaYugioh)), I unknowingly came to love it. I still don’t play it, and don’t plan on playing it, but I absolutely adore the characters and art and the magnificent inter-weaving story. Can’t wait for part 2. I kinda hold an uncharged[^uncharged] respect for its efficiency and resiliency (for me at least, it’s one of the quintessential modern decks), and I do like that its combos have become more diverse and non-linear with the addition of all the new cards. Also, Branded is a blast to duel against.[^branded-duel]
 
 [^uncharged]: As in, kinda neutral, not really charged with any intense feeling.
 [^branded-duel]: I’m lookin’ at you, Drytron <3

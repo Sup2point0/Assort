@@ -39,7 +39,7 @@ In my time I’ve encountered 3 types of custom card players:[^players][^3-types
 
  - **Canon duelists**. They religiously stick to the rules and conventions of Yu-Gi-Oh, often play with canon decks that feature a single custom support card, and will lecture you into the Shadow Realm on why your custom archetype is broken af.
  - **Anime fans**. They love the duel, can appreciate cool card design, and might even be willing to drop some anime lines bordering on the edge of roleplay. There’s a good chance they’ve loved Yu-Gi-Oh since childhood.
- - **Delinquents**. They love power trips. You’ll see them whip out the most ridiculous[^ridicous] custom cards you’ve ever seen, aptly fitted with some stretched 200x800 JPEG image that has an iStock watermark all over it. Usually you can drop some snide comments and quit the duel before turn 2.
+ - **Delinquents**. They love power trips. You’ll see them whip out the most ridiculous[^ridiculous] custom cards you’ve ever seen, aptly fitted with some stretched 200x800 JPEG image that has an iStock watermark all over it. Usually you can drop some snide comments and quit the duel before turn 2.
 
 [^players]: Players, creators, same difference in all honesty. Who’s playing only with other people’s custom cards?
 [^3-types]: This is a generalisation, I do not mean to offend anyone.

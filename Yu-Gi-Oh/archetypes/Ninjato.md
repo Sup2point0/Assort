@@ -153,7 +153,7 @@ Both are Quick-Play Spells, making them very powerful for interruption during bo
 Helping to set up these Fusion Summons is **Manifestation Manoeuvres**. Aside from searching out Material in dire situations, its Grave effect is the more powerful one[^mano] – it acts as a search[^mano-search] and a spare Fusion, since it bypasses the restrictions of the Manifestation Spells by copying their effects.
 
 [^mano]: Funnily enough, I think I made this effect without thinking too much about it – I just wanted a way to activate Manifestation Spells on the fly if they had recovered themselves, but couldn’t be activated from hand. Then during playtesting I slowly realised how useful Manoeuvres was, and kicked myself for not using it sooner...
-[^mano-seach]: It used to actually search by burying from Deck instead of banishing. This was changed for balancing – see [§ Balancing](#balancing).
+[^mano-search]: It used to actually search by burying from Deck instead of banishing. This was changed for balancing – see [§ Balancing](#balancing).
 
 <table>
   <tr>
