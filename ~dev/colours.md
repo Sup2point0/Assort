@@ -1,10 +1,10 @@
 # My Syntax Highlighting Colours
 <!-- #SQUARK live!
 | dest = dev/colours
-| series = dev
+| series = dev / lists
 | tags = opinion
 | date = 2026 July 29
-| update = 2026 September 10
+| update = 2026 December 24
 -->
 
 I’ve stuck with (pretty much) the same colours for syntax highlighting code ever since I first customised them in VSCode. Some of my colour choices have firm principles behind them, but a lot were also kinda random. I thought I’d try justifying them, just for fun!
@@ -39,7 +39,7 @@ Related entities have similar hues. For instance, purple for types and orange fo
 Not much to say for this one, I think it’s pretty self-explanatory; it wouldn’t make sense to do it any other way.
 
 #### But Not Too Similar!
-That being said, having *very* similar colours is unideal. It all too easily turns into a meaningless mush. This is a problem with many colour themes I find out there. It’s kind of inevitable, really – you only have so many colours, but there can be so many entities to colour.
+That being said, having *really* similar colours isn’t ideal either. It all too easily turns into a meaningless mush. This is a problem with many colour themes I find out there. It’s kind of inevitable, really – you only have so many distinct colours, but there can be so many entities to colour.
 
 Luckily, since supcode Nova colours are so saturated, they naturally have high contrast with each other. However, in languages with a *lot* of syntax (like Rust), I’m really struggling with colours. It’s kinda rough.
 
@@ -69,6 +69,9 @@ Not much to say here. Including because some themes actually change the default 
 
 
 ### Errors: Nova Red
+```math
+\textcolor{ff0040}{\texttt{SyntaxError on line 42: missing semicolon}}
+```
 
 Using red for anything other than errors will always feel wrong to me. (No, my functions are *pink*, not red, tyvm ;)
 
@@ -81,6 +84,12 @@ It’s very satisfying when I get something wrong and get blasted with deeply sa
 ## Code Constructs
 
 ### Keywords: Nova Blue
+```math
+\textcolor{4090f1}{\texttt{for}}
+\texttt{ x}
+\textcolor{4090f1}{\texttt{ in}}
+\texttt{ y}
+```
 
 #### Includes
 - all language keywords such as `if`, `function`, `import`, etc.
@@ -97,16 +106,25 @@ Fun fact, there was a time I used Solar Yellow (#ffc720) for keywords, to mirror
 
 
 ### Namespaces: Nova Teal
+```math
+\textcolor{4090f1}{\texttt{import}}
+\textcolor{40f190}{\texttt{ colours}}
+```
 
 #### Includes
 - imported modules, such as Python’s `import random` or TypeScript’s `import * as path from "path"`
 - exported namespaces, such as C#’s `namespace Application` or Rust’s `mod application`
 
 #### Lore
-Nova Teal is probably the ‘brightest’ colour in the supcode Nova palette; it’s extremely distinctive. iirc, I very naturally gravitate towards using it for namespaces. No regrets, I just wish it showed up more in languages other than Python!
+Nova Teal is probably the ‘brightest’ colour in the supcode Nova palette; it’s extremely distinctive. iirc, I very naturally gravitate towards using it for namespaces. No regrets, I just wish it showed up more in languages other than Python and Rust!
 
 
 ### Functions: Nova Pink
+```math
+\textcolor{4090f1}{\texttt{function}}
+\textcolor{ff0090}{\texttt{ update}}
+\textcolor{ffffff}{\texttt{()}}
+```
 
 #### Includes
 - functions
@@ -115,6 +133,12 @@ Nova Teal is probably the ‘brightest’ colour in the supcode Nova palette; it
 
 
 ### Function Parameters: Spirit Pink
+```math
+\textcolor{ff0090}{\texttt{ update}}
+\textcolor{ffffff}{\texttt{(}}
+\textcolor{f190f1}{\texttt{parameter}}
+\textcolor{ffffff}{\texttt{)}}
+```
 
 #### Includes
 - functions parameters
@@ -125,6 +149,10 @@ Nova Teal is probably the ‘brightest’ colour in the supcode Nova palette; it
 
 
 ### Types: Nova Lilac
+```math
+\textcolor{4090f1}{\texttt{class}}
+\textcolor{9090f1}{\texttt{ ColourPreferences}}
+```
 
 #### Includes
 - classes
@@ -134,6 +162,10 @@ Nova Teal is probably the ‘brightest’ colour in the supcode Nova palette; it
 
 
 ### Interfaces: Crescent Lilac
+```math
+\textcolor{4090f1}{\texttt{interface}}
+\textcolor{c7c7ff}{\texttt{ ColourPreferences}}
+```
 
 #### Includes
 - interfaces
@@ -141,6 +173,14 @@ Nova Teal is probably the ‘brightest’ colour in the supcode Nova palette; it
 
 
 ### Type Parameters: Spirit Blue
+```math
+\textcolor{9090f1}{\texttt{HashMap}}
+\textcolor{ff9020}{\texttt{<}}
+\textcolor{70c7ff}{\texttt{Key}}
+\textcolor{90969e}{\texttt{, }}
+\textcolor{70c7ff}{\texttt{Value}}
+\textcolor{ff9020}{\texttt{>}}
+```
 
 #### Includes
 - type parameters in any context
@@ -154,6 +194,14 @@ I used to use Electric Blue (`#40e0ff`) before, but with how much type parameter
 
 
 ### Self & Super: Crescent Pink + Italic
+```math
+\textcolor{ff0090}{\texttt{update}}
+\textcolor{ffffff}{\texttt{(}}
+\textcolor{ffc7ff}{\texttt{self}}
+\textcolor{90969e}{\texttt{, }}
+\textcolor{f190f1}{\texttt{data}}
+\textcolor{ffffff}{\texttt{)}}
+```
 
 #### Includes
 - `self`
@@ -180,6 +228,10 @@ The question is, should `new Data()` be italicised? It’s a ‘type’, so it s
 
 
 ### Variables: White
+```math
+\textcolor{4090f1}{\texttt{var}}
+\textcolor{fffff}{\texttt{ colour\_preferences}}
+```
 
 #### Includes
 - variables and constants
@@ -204,6 +256,13 @@ When I look at themes that colour variables, I wince. Like, you’re sacrificing
 
 
 ### Fields: Mellow Yellow
+```math
+\textcolor{ffc7ff}{\texttt{self}}
+\textcolor{90969e}{\texttt{.}}
+\textcolor{fff0c0}{\texttt{preferences}}
+\textcolor{90969e}{\texttt{.}}
+\textcolor{fff0c0}{\texttt{colours}}
+```
 
 #### Includes
 - class/struct/interface/object fields
@@ -225,6 +284,11 @@ I actually picked this up from replit, they used a similar pastel yellow (iirc, 
 
 
 ### Numbers: Crescent Blue
+```math
+\textcolor{ffffff}{\texttt{x}}
+\textcolor{ff9020}{\texttt{ = }}
+\textcolor{c0f0ff}{\texttt{2.0}}
+```
 
 #### Includes
 - number literals of any base
@@ -238,6 +302,9 @@ I think most syntax highlighters bundle the `-` of a negative number with the li
 
 
 ### Strings: Crescent Red
+```math
+\textcolor{ffc0a9}{\texttt{"I think I have unusual colour preferences!"}}
+```
 
 #### Includes
 - string literals
@@ -253,6 +320,9 @@ I don’t actually like this red too much, but I’ve tried other colours and no
 
 
 ### Language Constants: Crescent Teal + Italic
+```math
+\textcolor{c1fff1}{\texttt{undefined}}
+```
 
 #### Includes
 - `true` `false`
@@ -267,15 +337,27 @@ I used to colour them Crescent Lilac due to a lack of colours. Not a great choic
 
 
 ### Enums: Crescent Lilac
+```math
+\textcolor{4090f1}{\texttt{enum}}
+\textcolor{c7c7ff}{\texttt{ Colour}}
+```
 
 
 ### Enum Members: Crescent Teal
+```math
+\textcolor{c7c7ff}{\texttt{Colour}}
+\textcolor{90969e}{\texttt{.}}
+\textcolor{c1fff1}{\texttt{BLUE}}
+```
 
 #### Excludes
 - algebraic enums (in Rust)
 
 #### Rationale
 They’re basically constants!
+
+
+<br>
 
 
 ## Punctuation
