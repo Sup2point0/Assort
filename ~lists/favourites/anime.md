@@ -6,7 +6,7 @@ Eh, this is supposed to be a tier list of favourites, but I guess I can just go 
 I have watched (and been into) Ultraman (on and off, as with many things) all my life. It’s live action, so it’s not really anime or manga; but it shares plenty of similarities, so I suppose it counts as constant exposure to Japanese content.
 
 ### Yu-Gi-Oh!
-I go through the details of my *Yu-Gi-Oh* journey over in [its folder](../../Yu-Gi-Oh!), but I suppose this would be the first ‘anime’ I watched as a kid. I never thought of it really as an anime tho, so I didn’t think I was into anime at all. I mean, I was who pronounced it ‘a-nime’ (`/ˈanʌɪm/`, as in ‘time’) at first :v
+I go through the details of my *Yu-Gi-Oh* journey over in [its folder](../../Yu-Gi-Oh), but I suppose this would be the first ‘anime’ I watched as a kid. I never thought of it really as an anime tho, so I didn’t think I was into anime at all. I mean, I was who pronounced it ‘a-nime’ (`/ˈanʌɪm/`, as in ‘time’) at first :v
 
 Then when I got back into it, I realised not only did I love the anime spirit of *Yu-Gi-Oh*, I also quite like Japanese content in general – I loved the music, the language, and all.
 

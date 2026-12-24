@@ -1,6 +1,6 @@
 # Spell
 <!-- #SQUARK live!
-| dest = affine/spells/horzio
+| dest = affine/spells/horizo
 | capt = Affine Spell
 | series = spells / affine
 -->

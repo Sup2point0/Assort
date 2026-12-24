@@ -42,7 +42,7 @@ Here you’ll find all my interests, thoughts, writing, and productive unproduct
 
 <div align="center">
 
-<a href="~poetry/assort.md">
+<a href="~poetry/Assort.md">
   <img
     alt="Assort, Assort"
     width="80%"
