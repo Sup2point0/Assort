@@ -61,7 +61,7 @@
   - Both have an archetypal Summon condition.
   - Both have a Continuous Effect that synergises with their archetype’s playstyle.
   - Both have a once per Chain effect that attaches other cards to themselves as Material.
-  - Both have a disruptive Quick Effect that follows their archetype’s playestyle.
+  - Both have a disruptive Quick Effect that follows their archetype’s plaestyle.
 
 
 <br>
