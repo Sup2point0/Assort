@@ -26,12 +26,12 @@ A series of Cyberse Monsters, revolving around Link Summoning, with various supp
 
 | card | Level | ATK/DEF | Type | Attribute |
 | :--- | :---- | :------ | :--- | :-------- |
-| [The Technician](../cards/monsters/standard/The%Technician.md) | 4 ★★★★ | – / – | | EARTH |
-| [The Scientist](../cards/monsters/standard/The%Scientist.md) | 4 ★★★★ | – / – | | WATER |
-| [The Tinkerer](../cards/monsters/standard/The%Tinkerer.md) | 4 ★★★★ | – / – | | FIRE |
-| [The Inventor](../cards/monsters/standard/The%Inventor.md) | 4 ★★★★ | – / – | | WIND |
-| [The Pioneer](../cards/monsters/standard/The%Pioneer.md) | 6 ★★★★★★ | 1100 / 2100 | Tuner | DARK |
-| [The Logician](../cards/monsters/standard/The%Logician.md) | 6 ★★★★★★ | 1000 / 2200 | Tuner | LIGHT |
+| [The Technician](../cards/monsters/standard/The%20Technician.md) | 4 ★★★★ | – / – | | EARTH |
+| [The Scientist](../cards/monsters/standard/The%20Scientist.md) | 4 ★★★★ | – / – | | WATER |
+| [The Tinkerer](../cards/monsters/standard/The%20Tinkerer.md) | 4 ★★★★ | – / – | | FIRE |
+| [The Inventor](../cards/monsters/standard/The%20Inventor.md) | 4 ★★★★ | – / – | | WIND |
+| [The Pioneer](../cards/monsters/standard/The%20Pioneer.md) | 6 ★★★★★★ | 1100 / 2100 | Tuner | DARK |
+| [The Logician](../cards/monsters/standard/The%20Logician.md) | 6 ★★★★★★ | 1000 / 2200 | Tuner | LIGHT |
 
 </details>
 

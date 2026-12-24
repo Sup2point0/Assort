@@ -137,7 +137,7 @@ But talking about Dogmatika here, damn, what an archetype. Brimming with flavour
 
 Then we have to talk about the gimmick, which I really, really enjoy. I think this is just a me thing where I vibe with anything unconventional or against the meta – and rejecting the Extra Deck is perfectly that. Sure, being on the receiving end isn’t that fun,[^dogmatika-receive] but you gotta hand it to them, this is an awesomely funny mechanic. My only complaint is that this becomes sort of the only thing the Deck does, to the point where it sucks at a lot of other stuff – like actually putting up a defence.
 
-[^dogmatika-receive]: Unless you’re [Dogmatika Drytron](../decks/dryconid.md)!!
+[^dogmatika-receive]: Unless you’re [Dogmatika Drytron](../decks/dryconix.md)!!
 
 [Alba Zoa<sup>↗</sup>](https://yugipedia.com/wiki/Dogmatika_Alba_Zoa) was THE MOST *insane* boss monster I had ever anticipated. When I first saw it appear in a [GoldenNovaYugioh<sup>↗</sup>](~) [Albaz lore video<sup>↗</sup>](~), I– well, let’s not get too explicit. But DAMN. That art is out of this world. The effect is *ridiculous*, ridiculously cool. We could not have gotten a more fitting final boss for the Dogmatika archetype. Tho I still think “White Zoa of Dogmatika” should’ve been kept as the name :V
 

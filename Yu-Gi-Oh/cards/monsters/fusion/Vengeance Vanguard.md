@@ -61,7 +61,7 @@
 ## Trivia
 
 - This Monster is the final boss of the [*Soul*](../../../archetypes/Soul.md) archetype, despite not being part of the archetype itself.
-- It is (very loosely) an evolution of [Soul Slayer](../sychro/Soul%20Slayer.md).
+- It is (very loosely) an evolution of [Soul Slayer](../synchro/Soul%20Slayer.md).
 - This card’s trigger effect is slightly similar to[Victory in Vengeance](../../traps/Victory%20in%20Vengeance.md).
 - This Monster was originally a (Link-4) Link Monster.
   - It specifically required Vengeful Soul as Material (at the time, that was the only ‘Soulful’ Monster, and the card that tied *Soul* to *Vengeance*).
