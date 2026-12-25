@@ -106,7 +106,7 @@
     <td> low </td>
   </tr>
   <tr>
-    <td> deryzacion </td>
+    <td> derivation </td>
     <td> <a href="../readme.md#prime">prime</a> </td>
   </tr>
   <tr>

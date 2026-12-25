@@ -25,7 +25,7 @@
     <td> – </td>
   </tr>
   <tr>
-    <td> incantyzacion </td>
+    <td> incantation </td>
     <td> <em> fovos </em> </td>
   </tr>
   <tr>

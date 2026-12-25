@@ -70,7 +70,7 @@ One of the most invaluable affinities, the ability to control health.
     <td> very low </td>
   </tr>
   <tr>
-    <td> deryzacion </td>
+    <td> derivation </td>
     <td> <a href="../readme.md#prime">prime</a> </td>
   </tr>
   <tr>

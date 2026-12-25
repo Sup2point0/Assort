@@ -5,7 +5,7 @@
 | capt = Affinity
 | series = affinities / affine
 | tags = long
-| update = 2026 December 16
+| update = 2026 December 25
 -->
 
 A highly specialised derivative of [telekinetis](telekinetis.md), opting to control only dust and other fine particulates.
@@ -98,9 +98,9 @@ A highly specialised derivative of [telekinetis](telekinetis.md), opting to cont
 
 ## Classes
 
-There are no classes of koniokinetis – all koniokinetics are psychive. Instead, there is a spectrus of specialyzacion, where restricting oneself to controlling fewer types of particulates gives increased power and control. For koniokinetics, this spectrus is fluid, and they can readily choose to harness or relinquish control of a type of particulate, to gain an edge in combat.
+There are no classes of koniokinetis – all koniokinetics are psychive. Instead, there is a spectrum of specialisation, where restricting oneself to controlling fewer types of particulates gives increased power and control. For koniokinetics, this spectrum is fluid, and they can readily choose to harness or relinquish control of a type of particulate, to gain an edge in combat.
 
-> *See [specialyzacion](../readme.md#affinitics) for more.*
+> *See [specialisation](../readme.md#affinitics) for more.*
 
 
 <br>
@@ -148,7 +148,7 @@ There are no classes of koniokinetis – all koniokinetics are psychive. Instead
 
 ## Affinitics
 
-When wielded [proficiantly](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Noun--Adjectic-Endings 'proficiently'), koniokinetis can be excepcionally powerful. Its high specialyzacion grants koniokinetics greatly enhancen strength and finesse, far exceeding that of a regular telekinetic. As a protive affinity, it is very versatile and flexible, effective at both attack and defence, along with combat and utility, which is often overlooken. With the ability to manipulyze dust however they desire, a koniokinetic’s potency is restricted only by their creativity and imaginacion. This adaptability and unpredictability is part of what makes them so powerful, especially to those who have never [encountern](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Verb-Endings 'encountered') koniokinetis before – which is often the case, due to its rarity.
+When wielded [proficiantly](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Noun--Adjectic-Endings 'proficiently'), koniokinetis can be excepcionally powerful. Its high specialisation grants koniokinetics greatly enhancen strength and finesse, far exceeding that of a regular telekinetic. As a protive affinity, it is very versatile and flexible, effective at both attack and defence, along with combat and utility, which is often overlooken. With the ability to manipulyze dust however they desire, a koniokinetic’s potency is restricted only by their creativity and imaginacion. This adaptability and unpredictability is part of what makes them so powerful, especially to those who have never [encountern](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Verb-Endings 'encountered') koniokinetis before – which is often the case, due to its rarity.
 
 <table>
   <tr>

@@ -65,7 +65,7 @@
     <td> moderate </td>
   </tr>
   <tr>
-    <td> deryzacion </td>
+    <td> derivation </td>
     <td> <a href="invisibility.md">invisibility</a> </td>
   </tr>
   <tr>
