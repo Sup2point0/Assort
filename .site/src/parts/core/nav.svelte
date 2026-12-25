@@ -65,7 +65,7 @@ import NavLink from "./nav.link.svelte";
 		<NavLink text="Blood on the Clocktower" intern="botc">
 			<NavLink text="homebrew characters" intern="botc/characters">
 				<NavLink text="townsfolk" intern="botc/townsfolk" />
-				<!-- <NavLink text="homebrew outsiders" intern="botc/outsiders" /> -->
+				<NavLink text="outsiders" intern="botc/outsiders" />
 				<NavLink text="minions" intern="botc/minions" />
 				<NavLink text="demons" intern="botc/demons" />
 			</NavLink>
