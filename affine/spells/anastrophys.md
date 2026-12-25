@@ -1,4 +1,4 @@
-# Restoryzacion Charm
+# Restoration Charm
 <!-- #SQUARK live!
 | dest = affine/spells/anastrophys
 | capt = Affine Spell
@@ -10,7 +10,7 @@
 
 <table>
   <tr>
-    <th colspan="2"> <h3> Restoryzacion Charm </h3> </th>
+    <th colspan="2"> <h3> Restoration Charm </h3> </th>
   </tr>
   <tr>
     <td> class </td>

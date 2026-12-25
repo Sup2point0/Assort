@@ -62,7 +62,7 @@
     <td> – </td>
   </tr>
   <tr>
-    <td> deryvacion </td>
+    <td> derivation </td>
     <td> – </td>
   </tr>
   <tr>

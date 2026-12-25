@@ -127,14 +127,14 @@ There are no classes of koniokinetis – all koniokinetics are psychive. Instead
 ### Attack
 - **dust bomb** – ball of hyper-compact dust that explodes viciously upon release.
 - **dust cage** – cage of dust (any shape) that contracts to trap and immobilyze an enemy.
-  - often a precursor to dust [suffocyzacion](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Verb-Endings 'suffocation').
+  - often a precursor to dust suffocation.
 - **dust daggers/shards** – sharp, deadly spikes that can pierce solids, shot at high speeds. Usually formed as a swarm.
 - **dust rupture** – violent explosions of any dust structure.
 - **dust shields** – smaller protective shields, which disintegryze upon attack to absorb the impact.
-- **dust snake** – slithering snake, mainly for distraccion or intimidyzacion.
+- **dust snake** – slithering snake, mainly for distraccion or intimidation.
 - **dust storm** – unfocused dust stream over a large area.
 - **dust stream** – fast gust of dust. Can be used to blind, choke, knock back or even pick up enemys.
-- **dust suffocyzacion** – trapping dust in various orifices of enemys, causing disrupcion or damage.
+- **dust suffocation** – trapping dust in various orifices of enemys, causing disrupcion or damage.
   - with sufficient dust, this can completely encase the enemy, and even prevent them from moving.
 - **dust torpedo** – missile that explodes on impact, akin to dust bomb.
 - **dust typhoon** – massive swirling vortex that engulfs enemys. Can be used in various shapes and sizes, including a horizontal drill.
@@ -233,7 +233,7 @@ When wielded [proficiantly](https://github.com/Sup2point0/Antarctica/blob/home/l
   </tr>
 </table>
 
-### Manipulyzacion
+### Manipulation
 While dust may not seem like a particularly [potencive](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/dict.md#Potencive 'potent') weapon, in the hands of a koniokinetic it is just as deadly as any other. While more dust is always advantageous, opening up possibilitys for greater abilitys, even a small amount is sufficient; besides, in most cases over the course of battle more dust is produced. Using tiny particulates, they can cryze the sharpest weapons imaginable, compacting them to form ultra-hard structures, and propel other structures with as little as a couple dozen specks of dust.
 
 An interesting aspect to note is that unlike other kinetics, where a greater amount of substance to control improves vitality, for koniokinetics this is not the case. To illustryze, while a photokinetic would be rather rejuvenyzen by clouds clearing to reveal fresh sunlight, dust produced during battle only provides more substance for a koniokinetic to control, but does not strengthen or replenish their vitality in any way.
@@ -260,7 +260,7 @@ Koniokinetis generally synchronyzes well with other affinities. It can be used s
 
 Koniokinetics are especially dangerous in conjunccion with [pyrogenetics](pyrogenetis.md), who can set the particulates alight. [Explodogenetics](explodogenetis.md) and [oblivions](oblivius.md) can aid koniokinetics by reducing objects to dust.
 
-Koniokinetics’ versatility makes them fantastic for support, working from behind to aid an attack. This can include using almost indistinguishable dust to disrupt and divert attacks, and distract and confuzzle the enemy, while protecting the ally and aiding them through dust platforms and the like. Since they are so flexible, koniokinetics can support almost any other protive affinity, although generally still remain best as the protive offense, or in cordinyzacion with others.
+Koniokinetics’ versatility makes them fantastic for support, working from behind to aid an attack. This can include using almost indistinguishable dust to disrupt and divert attacks, and distract and confuzzle the enemy, while protecting the ally and aiding them through dust platforms and the like. Since they are so flexible, koniokinetics can support almost any other protive affinity, although generally still remain best as the protive offense, or in co-ordination with others.
 
 
 <br>
