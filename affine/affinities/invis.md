@@ -39,7 +39,7 @@ One of the oldest affinities, the ability to render oneself invisible.
     <th colspan="2"> <h4> Nomenclature </h4> </th>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /ɪn'vɪz/ </code> </td>
   </tr>
   <tr>
@@ -47,7 +47,7 @@ One of the oldest affinities, the ability to render oneself invisible.
     <td> <em>invisibility</em>, <em>invisibilis</em> </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /ɪnvɪzɪ'bɪlɪti/ </code>, <code> /ɪnvɪzɪ'bɪlɪs/ </code> </td>
   </tr>
   <tr>
@@ -55,7 +55,7 @@ One of the oldest affinities, the ability to render oneself invisible.
     <td> invisitron </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /ɪn'vɪzɪtrɒn/ </code> </td>
   </tr>
   <tr>
@@ -87,7 +87,7 @@ One of the oldest affinities, the ability to render oneself invisible.
 
 ### Absolute
 
-| class | term | pronouncyzacion | etymology |
+| class | term | pronunciation | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | ***invis*** | `/ɪn'vɪz/` | English ***invisibility*** |
 | affinity | *invisibilis* | `/ɪnvɪzɪ'bɪlɪs/` | English ***invisibility*** + Antarctican ***-is*** ‘affinity’ |
@@ -95,7 +95,7 @@ One of the oldest affinities, the ability to render oneself invisible.
 
 ### Colloquial
 
-| class | term | pronouncyzacion | etymology |
+| class | term | pronunciation | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | invisibility | `/ɪnvɪzɪ'bɪlɪti/` | English ***invisibility*** |
 

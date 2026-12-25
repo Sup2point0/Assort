@@ -30,7 +30,7 @@ A deadly curse that paralyses victims, invoking perceived suffocation in darknes
     <td> <em> asphyxiskotadi </em> </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /asˌfɪksɪskəˈtɑːdiː/ </code> </td>
   </tr>
 </table>

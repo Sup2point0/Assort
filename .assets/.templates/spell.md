@@ -24,7 +24,7 @@
     <td> <em> – </em> </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /–/ </code> </td>
   </tr>
 </table>

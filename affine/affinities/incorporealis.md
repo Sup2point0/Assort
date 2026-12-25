@@ -36,7 +36,7 @@
     <th colspan="2"> <h4> Nomenclature </h4> </th>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /ˌɪnkəˈpɔːrɪalɪs, ˌɪnkɔːˈpɔːrɪalɪs/ </code> </td>
   </tr>
   <tr>
@@ -44,7 +44,7 @@
     <td> incorporeality </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /ˌɪnkəˈpɔːrɪalɪti, ˌɪnkɔːˈpɔːrɪalɪti/ </code> </td>
   </tr>
   <tr>
@@ -52,7 +52,7 @@
     <td> incorporealist, spectre </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /ˌɪnkəˈpɔːrɪalɪst/ </code>, <code> /'spɛktə/ </code> </td>
   </tr>
   <tr>
@@ -127,14 +127,14 @@
 
 ### Absolute
 
-| class | term | pronouncyzacion | etymology |
+| class | term | pronunciation | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | incorporealis | `/ˌɪnkəˈpɔːrɪalɪs/` <br> `/ˌɪnkɔːˈpɔːrɪalɪs/` | English ***incorporeal*** + Antarctican ***-is*** ‘affinity’ |
 | affinitic | spectre | `/'spɛktə/` | *spectre* – a ghost, which is *incorporeal* |
 
 ### Colloquial
 
-| class | term | pronouncyzacion | etymology |
+| class | term | pronunciation | etymology |
 | :---- | :--- | :------------ | :---------- |
 | affinity | incorporeality | `/ˌɪnkəˈpɔːrɪalɪti/` <br> `/ˌɪnkɔːˈpɔːrɪalɪti/` | *incorporeality* – having no material existence |
 

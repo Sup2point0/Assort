@@ -29,7 +29,7 @@
     <td> <em> ypopyphanys </em> </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /(<sup>h</sup>)ɪˌpɒpɪˈfanɪs, jɪˌpɒpɪˈfanɪs/ </code> </td>
   </tr>
 </table>

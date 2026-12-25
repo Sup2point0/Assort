@@ -29,7 +29,7 @@
     <td> <em> horizo </em> </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /'hɒrɪzəʊ/ </code> </td>
   </tr>
 </table>

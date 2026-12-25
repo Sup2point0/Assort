@@ -29,7 +29,7 @@
     <td> <em> fovos </em> </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /'fɒvɒs/ </code> </td>
   </tr>
 </table>

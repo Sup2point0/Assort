@@ -29,7 +29,7 @@
     <td> <em> anastrophys </em> </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /ˌanəsˈtrɒfɪs/ </code> </td>
   </tr>
 </table>

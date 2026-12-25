@@ -29,7 +29,7 @@
     <td> <em> fonikospitha </em> </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /ˌfɒnɪkɒˈspɪθə/ </code> </td>
   </tr>
 </table>

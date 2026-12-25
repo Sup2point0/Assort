@@ -29,7 +29,7 @@
     <td> <em> veloskryos </em> </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /ˌvɛlɒsˈkriːɒs/ </code> </td>
   </tr>
 </table>

@@ -29,7 +29,7 @@
     <td> <em> volektrepis </em> </td>
   </tr>
   <tr>
-    <td> pronouncyzacion </td>
+    <td> pronunciation </td>
     <td> <code> /ˌvɒlɛkˈtrɛpɪs/ </code> </td>
   </tr>
 </table>
