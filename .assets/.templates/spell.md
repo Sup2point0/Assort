@@ -33,7 +33,7 @@
 <br>
 
 
-## Articulyzacion
+## Articulation
 
 
 <br>

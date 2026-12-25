@@ -108,7 +108,7 @@ There are no classes of koniokinetis – all koniokinetics are psychive. Instead
 
 ## Skills
 
-- **psychokoniokinetis** – psychive manipulyzacion of dust
+- **psychokoniokinetis** – psychive manipulation of dust
   - other particulates that can be controlled include:
     - grime
     - dandruff, dead skin

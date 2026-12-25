@@ -331,7 +331,7 @@ This is my absolute favourite deck of all time. Despite having 9 Ritual Monsters
 | card | copies | notes |
 | :--- | :----- | :---- |
 | [Meteonis Drytron](https://yugipedia.com/wiki/Meteonis_Drytron) | x2 | Always nice to have 2, just in case one gets banished, or to allow more than 1 Ritual Summon in later turns. |
-| [Drytron Fafnir](https://yugipedia.com/wiki/Drytron_Fafnir) | x3 | Eh, the search is cool and all, but I’m here for *negate protection* – that feeling when your opponent Solemns Meteonis Drytron and is left confuzzled as to why it didn’t work – also, the level manipulyzacion effect that no one pays any attention too can *really* disrupt any Synchro or Xyz decks. |
+| [Drytron Fafnir](https://yugipedia.com/wiki/Drytron_Fafnir) | x3 | Eh, the search is cool and all, but I’m here for *negate protection* – that feeling when your opponent Solemns Meteonis Drytron and is left confuzzled as to why it didn’t work – also, the level manipulation effect that no one pays any attention too can *really* disrupt any Synchro or Xyz decks. |
 | [Cyber Emergency](https://yugipedia.com/wiki/Cyber_Emergency) | x3 | Quality searcher, can grab a Draconids or Quadrantids to Tribute for White Zoa too if needed. |
 | [Drytron Nova](https://yugipedia.com/wiki/Drytron_Nova) | x3 | This deck needs all the consistency it can get. |
 | [Dogmatikabre](https://yugipedia.com/wiki/Dogmatikamacabre) | x1 | Just for White Zoa, but also useful with the lower Level Dogmatika Rituals if I have Herald of the Arc Lights in the Grave. |
