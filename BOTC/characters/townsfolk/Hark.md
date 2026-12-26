@@ -26,7 +26,7 @@ The Hark can hear peril in the winds.
 
 ## Examples
 
-| State | Info |
-| ----- | ---- |
+| Context | Info |
+| ------- | ---- |
 | The Vigormortis kills a Minion, poisoning that Minion’s 2 Townsfolk neighbours. | That night, the Hark wakes and learns that the Storyteller “placed 2 Reminder Tokens in the Grimoire”. |
 | 2 Village Idiots are in play. | The Hark wakes on the 1st night. The Hark learns that the Storyteller “placed 2 of the same Character Token in the Grimoire”. |
