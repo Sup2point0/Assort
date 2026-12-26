@@ -17,6 +17,7 @@ export const TAGS: Record<string, string> =
 	"stranded-saga": "Stranded Saga",
 	
 	"botc":            "BOTC",
+	"botc-scripts":    "BOTC Scripts",
 	"botc-characters": "BOTC Characters",
 	"botc-townsfolk":  "BOTC Townsfolk",
 	"botc-outsiders":  "BOTC Outsiders",

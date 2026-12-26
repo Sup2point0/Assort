@@ -70,6 +70,7 @@ import NavLink from "./nav.link.svelte";
 				<NavLink text="demons" intern="botc/demons" />
 				<NavLink text="travellers" intern="botc/travellers" />
 			</NavLink>
+			<NavLink text="scripts" intern="botc/scripts" />
 		</NavLink>
 		<NavLink text="AirAttack 3" intern="games/aa3" />
 		<NavLink text="Asphalt Fantasy" intern="games/asphalt-fantasy" />
