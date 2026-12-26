@@ -4,7 +4,7 @@
 | head = <em>Yu-Gi-Oh!</em> Lore
 | capt = Index Page
 | title = Lore
-| desc = Yeah, guess I’m creating *Yu-Gi-Oh* lore now.
+| desc = Yeah, guess I’m creating Yu-Gi-Oh lore now.
 -->
 
 Yeah, guess I’m creating *Yu-Gi-Oh* lore now.
