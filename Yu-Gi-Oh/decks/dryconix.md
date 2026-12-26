@@ -1,6 +1,8 @@
 # *Dryconix*
 <!-- #SQUARK live! feat! dev!
 | dest = yugioh/decks/dryconix
+| head = <em>Dryconix</em>
+| capt = Yu-Gi-Oh! Deck
 | title = Dryconix
 | desc = My 60-card Dogmatika Drytron Ritual tech deck.
 | series = yugioh-decks / yugioh
