@@ -104,6 +104,10 @@ article
 	ul {
 		list-style: '›    ';
 		margin-left: 1.25em;
+
+		li::marker {
+			color: $yellow;
+		}
 	}
 
 	blockquote {
