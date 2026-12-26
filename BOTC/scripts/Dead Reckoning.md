@@ -1,6 +1,8 @@
 # *Dead Reckoning*
 <!-- #SQUARK live!
 | dest = botc/scripts/dead-reckoning
+| head = <em>Dead Reckoning</em>
+| title = Dead Reckoning
 | series = botc-scripts
 | date = 2026 December 12
 | update = 2026 December 26
