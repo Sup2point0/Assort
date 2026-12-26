@@ -1,8 +1,10 @@
 # *In Perfection* – Haskell
 <!-- #SQUARK live!
 | dest = dev/in-perfection/haskell
-| capt = <em>In Perfection</em> – Haskell
+| head = Haskell
+| capt = <em>In Perfection</em>
 | title = Haskell
+| desc = Everything I love and dislove about the Haskell programming language
 | series = in-perfection / dev / lists
 | tags = opinion
 | date = 2025 December 19

@@ -1,8 +1,10 @@
 # *In Perfection* – Rust
 <!-- #SQUARK live!
 | dest = dev/in-perfection/rust
-| capt = <em>In Perfection</em> – Rust
+| head = Rust
+| capt = <em>In Perfection</em>
 | title = Rust
+| desc = Everything I love and dislove about the Rust programming language
 | series = in-perfection / dev / lists
 | tags = opinion
 | date = 2025 December 20

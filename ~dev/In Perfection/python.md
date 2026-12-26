@@ -1,7 +1,8 @@
 # *In Perfection* – Python
 <!-- #SQUARK live!
 | dest = dev/in-perfection/python
-| capt = <em>In Perfection</em> – Python
+| head = Python
+| capt = <em>In Perfection</em>
 | title = Python
 | desc = Everything I love and dislove about the Python programming language
 | series = in-perfection / dev / lists
