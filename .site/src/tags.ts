@@ -22,4 +22,5 @@ export const TAGS: Record<string, string> =
 	"botc-outsiders":  "BOTC Outsiders",
 	"botc-minions":    "BOTC Minions",
 	"botc-demons":     "BOTC Demons",
+	"botc-travellers": "BOTC Travellers",
 };
