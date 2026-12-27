@@ -1,4 +1,9 @@
 # Grey Tail
+<!-- #SQUARK live!
+| dest = air-attack-3/planes/grey-tail
+| capt = Plane
+| series = aa3-planes / air-attack-3
+-->
 
 {desc}
 

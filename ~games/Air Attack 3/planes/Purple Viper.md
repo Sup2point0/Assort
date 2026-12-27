@@ -1,4 +1,9 @@
 # Purple Viper
+<!-- #SQUARK live!
+| dest = air-attack-3/planes/purple-viper
+| capt = Plane
+| series = aa3-planes / air-attack-3
+-->
 
 {desc}
 

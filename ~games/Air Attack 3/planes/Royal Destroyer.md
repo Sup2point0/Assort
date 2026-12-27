@@ -1,4 +1,9 @@
 # Royal Destroyer
+<!-- #SQUARK live!
+| dest = air-attack-3/planes/royal-destroyer
+| capt = Plane
+| series = aa3-planes / air-attack-3
+-->
 
 {desc}
 

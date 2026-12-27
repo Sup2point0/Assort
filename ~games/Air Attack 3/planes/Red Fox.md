@@ -1,4 +1,9 @@
 # Red Fox
+<!-- #SQUARK live!
+| dest = air-attack-3/planes/red-fox
+| capt = Plane
+| series = aa3-planes / air-attack-3
+-->
 
 {desc}
 

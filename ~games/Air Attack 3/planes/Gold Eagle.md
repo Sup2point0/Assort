@@ -1,4 +1,9 @@
 # Gold Eagle
+<!-- #SQUARK live!
+| dest = air-attack-3/planes/gold-eagle
+| capt = Plane
+| series = aa3-planes / air-attack-3
+-->
 
 {desc}
 

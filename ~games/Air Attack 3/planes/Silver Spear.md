@@ -1,4 +1,9 @@
 # Silver Spear
+<!-- #SQUARK live!
+| dest = air-attack-3/planes/silver-spear
+| capt = Plane
+| series = aa3-planes / air-attack-3
+-->
 
 {desc}
 
