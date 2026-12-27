@@ -22,7 +22,7 @@
   </tr>
   <tr>
     <td> health </td>
-    <td> 120 (<b>125</em>) </td>
+    <td> 120 (<b>125</b>) </td>
   </tr>
   <tr>
     <td> ability </td>
