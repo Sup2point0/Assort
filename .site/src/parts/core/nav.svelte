@@ -89,7 +89,6 @@ import NavLink from "./nav.link.svelte";
 			<NavLink text="articles" intern="mkt/articles" />
 			<NavLink text="ads" intern="mkt/ads" />
 		</NavLink>
-		<NavLink text="corporations" intern="corps" />
 	</section> -->
 	
 	<section>
