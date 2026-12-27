@@ -1,6 +1,6 @@
 export const TAGS: Record<string, string> =
 {
-	"air-attack":             "AirAttack",
+	"air-attack-3":           "AirAttack 3",
 	"asphalt-fantasy":        "Asphalt Fantasy",
 	"creative-writing":       "Creative Writing",
 	"in-perfection":          "In Perfection",

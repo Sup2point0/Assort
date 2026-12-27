@@ -1,12 +1,12 @@
-# *Air Attack 3*
+# *AirAttack 3*
 <!-- #SQUARK live! index!
-| index = air-attack
-| dest = games/aa3
-| head = Air Attack 3
+| index = air-attack-3
+| dest = air-attack-3
+| head = <em>Air Attack 3</em>
 | series = games
 -->
 
-A trequel to *[Air Attack](https://en.wikipedia.org/wiki/AirAttack)* and *[Air Attack 2](https://en.wikipedia.org/wiki/AirAttack_2)*, 2 of my favourite childhood games. Released in 2020.
+A trequel to *[AirAttack](https://en.wikipedia.org/wiki/AirAttack)* and *[AirAttack 2](https://en.wikipedia.org/wiki/AirAttack_2)*, 2 of my favourite childhood games.
 
 
 <br>
@@ -23,3 +23,14 @@ A trequel to *[Air Attack](https://en.wikipedia.org/wiki/AirAttack)* and *[Air A
     <a href="#store.md"> Store </a>
   </td>
 </table>
+
+
+<!-- #SQUARK only?
+
+<script>
+  import SeriesIndex from "#parts/page/series-index.svelte";
+</script>
+
+<SeriesIndex series="air-attack-3" />
+
+     #SQUARK only. -->
