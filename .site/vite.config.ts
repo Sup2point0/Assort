@@ -77,10 +77,20 @@ const config = sveltekit(
 		handleHttpError: "warn",
 		handleMissingId: "warn",
 	},
+	onwarn: (warning, handler) => {
+		if (!IGNORED_WARNINGS.includes(warning.code)) {
+			handler(warning);
+		}
+	},
 });
 
 
 export default defineConfig({ plugins: [config] });
+
+
+const IGNORED_WARNINGS = [
+	"a11y_missing_attribute"
+];
 
 
 /* Very scuffed workflow for implementing GitHub Alert blockquotes, but what can you do when MDsveX drops support for Unified ;-; */
