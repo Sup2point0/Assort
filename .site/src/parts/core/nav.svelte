@@ -72,7 +72,9 @@ import NavLink from "./nav.link.svelte";
 			</NavLink>
 			<NavLink text="scripts" intern="botc/scripts" />
 		</NavLink>
-		<NavLink text="AirAttack 3" intern="games/aa3" />
+		<NavLink text="AirAttack 3" intern="air-attack-3">
+			<NavLink text="planes" intern="air-attack-3/planes" />
+		</NavLink>
 		<NavLink text="Asphalt Fantasy" intern="games/asphalt-fantasy" />
 		<NavLink text="Plants vs Zombies 2" intern="games/pvz2" />
 		<!-- <NavLink text="Soul Knight" intern="games/soul-knight" /> -->

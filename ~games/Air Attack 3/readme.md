@@ -6,7 +6,7 @@
 | series = games
 -->
 
-A trequel to *[AirAttack](https://en.wikipedia.org/wiki/AirAttack)* and *[AirAttack 2](https://en.wikipedia.org/wiki/AirAttack_2)*, 2 of my favourite childhood games.
+A trequel to *[AirAttack](https://en.wikipedia.org/wiki/AirAttack)* and *[AirAttack 2](https://en.wikipedia.org/wiki/AirAttack_2)*, two of my favourite childhood games.
 
 
 <br>
