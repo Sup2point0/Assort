@@ -1,6 +1,9 @@
 # Units
 
 
+<br>
+
+
 ## Troops
 
 Wizard  
@@ -35,17 +38,13 @@ Necromancer
 
 | unit | speciality |
 | :--- | :--------- |
-
-Warhammer   -   Specializes in Health and Bombardment
-Thunderspear   -   Specializes in Damage and Speed
-Thunder Warhammer  -  Specializes in Health, Damage, Penetration and Bombardment
-Battlepounder   -   Specializes in Resistance and Penetration
-
-Destroyer   -   Specializes in Damage, Penetration and Health
-Royal Destroyer   -   Specializes in Damage, Penetration, Health, Resistance, Deflection and Range
-
-Groundbreaker   -   Specializes in 
-Dreadnought   -   Specializes in Speed, Stealth and Range
-Superhawk   -   Specializes in Speed, Stealth, Range and Assassination
-
-Obliterator   -   Specializes in Damage, Penetration, Health, Resistance, Deflection, and Range
+| Warhammer | Specializes in Health and Bombardment |
+| Thunderspear | Specializes in Damage and Speed |
+| Thunder Warhammer | Specializes in Health, Damage, Penetration and Bombardment |
+| Battlepounder | Specializes in Resistance and Penetration |
+| Destroyer | Specializes in Damage, Penetration and Health |
+| Royal Destroyer | Specializes in Damage, Penetration, Health, Resistance, Deflection and Range |
+| Groundbreaker | Specializes in  |
+| Dreadnought | Specializes in Speed, Stealth and Range |
+| Superhawk | Specializes in Speed, Stealth, Range and Assassination |
+| Obliterator | Specializes in Damage, Penetration, Health, Resistance, Deflection, and Range |
