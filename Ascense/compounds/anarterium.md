@@ -47,7 +47,7 @@
   </tr>
   <tr>
     <td> rarity </td>
-    <td> synthesyzed </td>
+    <td> synthesised </td>
   </tr>
   <tr>
     <td> state </td>

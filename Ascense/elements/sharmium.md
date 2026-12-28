@@ -21,7 +21,7 @@
   </tr>
   <tr>
     <td> <a href="../readme.md#archetype"> archetype </a> </td>
-    <td> synthesyzed </td>
+    <td> synthesised </td>
   </tr>
   <tr>
     <td> generation </td>
@@ -47,7 +47,7 @@
   </tr>
   <tr>
     <td> rarity </td>
-    <td> synthesyzed </td>
+    <td> synthesised </td>
   </tr>
   <tr>
     <td> state </td>

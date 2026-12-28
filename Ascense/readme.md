@@ -4,7 +4,7 @@
 | dest = ascense
 -->
 
-The Antarctican Scientific Complete Enumeration of Natural and Synthesyzed Elements.
+The Antarctican Scientific Complete Enumeration of Natural and Synthesised Elements.
 
 
 <br>
