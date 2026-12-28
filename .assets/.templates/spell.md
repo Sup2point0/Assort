@@ -20,7 +20,7 @@
     <td> – </td>
   </tr>
   <tr>
-    <td> incantacion </td>
+    <td> incantation </td>
     <td> <em> – </em> </td>
   </tr>
   <tr>

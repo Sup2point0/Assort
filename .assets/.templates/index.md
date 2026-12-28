@@ -47,12 +47,12 @@
 
 [*sense*](readme.md)
 
-1. definicion  
+1. definition  
 &ensp; *test*
 > similar: [](#)
 
 <details>
-  <summary> <b> Conjugacion </b> </summary> <br>
+  <summary> <b> Conjugation </b> </summary> <br>
 
 <table>
   <tr>
