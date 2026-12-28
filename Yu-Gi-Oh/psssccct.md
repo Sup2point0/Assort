@@ -115,7 +115,7 @@ A list of all the syntax changes.
 
 | original | novel | notes |
 | :------- | :---- | :---- |
-| `Condition: Cost; resolution. You can only {...} once per {...}.` | `[~] Condition: Cost; Resolution.` | resolution clause is also capitalyzen |
+| `Condition: Cost; resolution. You can only {...} once per {...}.` | `[~] Condition: Cost; Resolution.` | resolution clause is also capitalised |
 | `once per turn` <br> `You can only use this effect of ‘...’ once per turn.` | `[OPT]` <br> `[HOPT]` | placed at the start of the effect after the number |
 | `(Quick Effect)` | `[Quick]` | placed at start of effect, can be merged with other modifiers |
 | `Spell/Trap` | `S/T` | |

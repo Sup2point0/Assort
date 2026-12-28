@@ -75,4 +75,4 @@ An archetype of polyattributive Machine Union monsters, inspired by [CREW GUYS](
 ## Trivia
 
 - The *Gun Striker* doesn’t actually exist.
-- A Fusion of *Gun Winger* and *Gun Booster* would be called *Gun Falcon*, but hasn’t been cryzen.
+- A Fusion of *Gun Winger* and *Gun Booster* would be called *Gun Falcon*, but hasn’t been created.
