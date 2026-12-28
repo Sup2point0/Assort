@@ -38,8 +38,8 @@ Later that same night, wake the Stalker. If appropriate, indicate “no one” t
 
 ## Examples
 
-| Context | Information |
-| ------- | ----------- |
+| Context | Info |
+| ------- | ---- |
 | At the start of the 2nd night, the Stalker chooses Feyd, the **Fortune Teller**. Later that night, Feyd chooses Aster and Prim. | At the end of the 2nd night, the Stalker learns that Feyd chose Aster. |
 | On the 3rd night, Feyd is poisoned and chooses Aster and Rose. | At the end of the 3rd night, the Stalker learns that Feyd chose Rose. |
 | On the 4th night, Feyd is killed by the Demon. | At the end of the 4th night, the Stalker learns that Feyd chose no one. The Stalker will continue to learn this information every night from now on. |
