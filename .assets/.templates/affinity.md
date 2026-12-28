@@ -70,7 +70,7 @@
     <td> – </td>
   </tr>
   <tr>
-    <td> relyzen </td>
+    <td> related </td>
     <td> <a href="–">–</a> </td>
   </tr>
 </table>
@@ -192,7 +192,7 @@
 
 ### Weaknesses
 
-### Synchronics
+### Synchrony
 
 
 <br>

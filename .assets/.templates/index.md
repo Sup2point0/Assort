@@ -75,7 +75,7 @@
 </details>
 
 <details>
-  <summary> <b> Deryvatics </b> </summary>
+  <summary> <b> Derivatives </b> </summary>
 
 &emsp; [](#)  
 
@@ -89,7 +89,7 @@
 </details>
 
 <details>
-  <summary> <b> Relyzen </b> </summary>
+  <summary> <b> Related </b> </summary>
 
 &emsp; [](#)  
 
