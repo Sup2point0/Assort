@@ -13,7 +13,7 @@
   </tr>
   <tr>
     <td> fields </td>
-    <td> technologics, electronics, transport </td>
+    <td> technology, electronics, transport </td>
   </tr>
   <tr>
     <td> focus </td>
