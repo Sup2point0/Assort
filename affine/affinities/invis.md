@@ -70,7 +70,7 @@ One of the oldest affinities, the ability to render oneself invisible.
     <td> <a href="../readme.md#prime">prime</a> </td>
   </tr>
   <tr>
-    <td> deryzatics </td>
+    <td> derivatives </td>
     <td> <a href="novis.md">novis</a> </td>
   </tr>
   <tr>

@@ -66,7 +66,7 @@
     <td> – </td>
   </tr>
   <tr>
-    <td> deryvatics </td>
+    <td> derivatives </td>
     <td> – </td>
   </tr>
   <tr>

@@ -74,7 +74,7 @@ One of the most invaluable affinities, the ability to control health.
     <td> <a href="../readme.md#prime">prime</a> </td>
   </tr>
   <tr>
-    <td> deryzatics </td>
+    <td> derivatives </td>
     <td> – </td>
   </tr>
   <tr>

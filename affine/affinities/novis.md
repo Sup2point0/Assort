@@ -69,7 +69,7 @@
     <td> <a href="invisibility.md">invisibility</a> </td>
   </tr>
   <tr>
-    <td> deryzatics </td>
+    <td> derivatives </td>
     <td> none </td>
   </tr>
   <tr>
