@@ -25,7 +25,7 @@ Every one of my favourites in any category you could ever imagine (eventually).
 | hair colour | black | deep blue if you really feel like dyeing it |
 | hair type | straight and silky | |
 | holiday | April Fools’ | |
-| instrument | synthesyzer | piano, drums |
+| instrument | synthesiser | piano, drums |
 | month | September, April | |
 | music artist | Elektronomia | [view more](music.md) |
 | music genre | electronic dance music | epic cinematic music |

@@ -81,7 +81,7 @@ Each Deck virus Trap wrecks the opponent’s Deck in a particular way. The ‘De
 
 When dueling a new opponent, the main strategy is secrecy and concealment. All of the monsters are entirely defenceless and only serve as bait for the Traps. The air of secrecy can be kept by other effects that help to protect or conceal cards, such as [Tendrils of Concealing Darkness]() and [Pot of Secrecy]().
 
-The Virus archetype synergyzes well with the [Dead-Eyes](Dead-Eyes.md) archetype, specifically the ‘Doom’ Xyz Dragon monsters in the Extra Deck, since those require DARK Level 1 monsters, which are exactly what the monsters are.
+The Virus archetype synergises well with the [Dead-Eyes](Dead-Eyes.md) archetype, specifically the ‘Doom’ Xyz Dragon monsters in the Extra Deck, since those require DARK Level 1 monsters, which are exactly what the monsters are.
 
 
 <br>

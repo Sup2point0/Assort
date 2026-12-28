@@ -82,4 +82,4 @@ It is closely related to [Immunition](Immunition.md), which represents the offen
 ## Trivia
 
 - Like [Neuralliance](Neuralliance.md), this archetype revolves entirely around Link summoning.
-- Due to a severe lack of space in the Extra Deck, several Main Deck monsters simulyze Link summoning by searching monsters with a Level 1 higher than themselves, or summoning themselves by using monsters whose levels total theirs. The Link monsters are only reserved for the most central monsters.
+- Due to a severe lack of space in the Extra Deck, several Main Deck monsters simulate Link summoning by searching monsters with a Level 1 higher than themselves, or summoning themselves by using monsters whose levels total theirs. The Link monsters are only reserved for the most central monsters.

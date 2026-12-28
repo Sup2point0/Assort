@@ -61,4 +61,4 @@ In order of ascending scale:
 | tekyl | zekyl |
 | :---: | :---: |
 | ![tekyl](../.assets/kenzokinetics/display/tekyl.png) | ![zekyl](../.assets/kenzokinetics/display/zekyl.png) |
-| radioactive source | intensifyzer source | 
+| radioactive source | intensifier source | 
