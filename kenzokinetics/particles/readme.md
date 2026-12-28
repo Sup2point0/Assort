@@ -1,6 +1,6 @@
 # Particles
 
-Active weapons utilyzen by other [constructs](../constructs).
+Active weapons utilised by other [constructs](../constructs).
 
 
 <br>

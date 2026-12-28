@@ -1,6 +1,6 @@
 # Structures
 
-Distinctive entities comprised of various interconnected constructs and components. They are classyzen as *microstructures*, which have no core, and *macrostructures*, which do. Only sufficiently large structures require a core.
+Distinctive entities comprised of various interconnected constructs and components. They are classified as *microstructures*, which have no core, and *macrostructures*, which do. Only sufficiently large structures require a core.
 
 <table>
   <tr>
