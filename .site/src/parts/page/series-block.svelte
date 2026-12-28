@@ -54,7 +54,7 @@ let data = $derived(page.data);
 <style lang="scss">
 
 aside {
-	margin-top: 5rem;
+	margin-top: 6rem;
 	width: 90vw;
 	margin-left: auto;
 	margin-right: auto;
