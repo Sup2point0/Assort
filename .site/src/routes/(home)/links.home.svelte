@@ -21,11 +21,12 @@ const links = [
 	{ text: "writing",  intern: "writing" },
 	{ text: "poetry",   intern: "poetry" },
 	{ text: "lists",    intern: "lists" },
+
 	{ text: "Yu-Gi-Oh", intern: "yugioh" },
+	{ text: "BOTC",     intern: "botc" },
 	{ text: "affine",   intern: "affine" },
 
-	{ text: "synopsis", intern: "info/synopsis" },
-	{ text: "licence", intern: "info/licence" },
+	{ text: "Synopsis", intern: "info/synopsis" },
 	{ text: "FAQ", intern: "info/faq" },
 ];
 
