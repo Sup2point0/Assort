@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td> class </td>
-    <td> conjuracion </td>
+    <td> conjuration </td>
   </tr>
   <tr>
     <td> effects </td>
@@ -25,11 +25,11 @@
     <td> – </td>
   </tr>
   <tr>
-    <td> incantyzation </td>
+    <td> incantation </td>
     <td> <em> tyfloselari </em> </td>
   </tr>
   <tr>
-    <td> pronouncyzation </td>
+    <td> pronunciation </td>
     <td> <code> /ˌtɪfləʊsɛˈlɑːri, ˌtɪfləʊsəˈlɑːri/ </code> </td>
   </tr>
 </table>

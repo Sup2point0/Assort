@@ -14,7 +14,7 @@
   </tr>
   <tr>
     <td> class </td>
-    <td> conjuracion </td>
+    <td> conjuration </td>
   </tr>
   <tr>
     <td> effects </td>

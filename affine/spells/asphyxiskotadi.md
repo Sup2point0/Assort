@@ -26,7 +26,7 @@ A deadly curse that paralyses victims, invoking perceived suffocation in darknes
     <td> wisps of dark affine swirling slowly around target </td>
   </tr>
   <tr>
-    <td> incantacion </td>
+    <td> incantation </td>
     <td> <em> asphyxiskotadi </em> </td>
   </tr>
   <tr>

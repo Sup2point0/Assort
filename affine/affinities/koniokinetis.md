@@ -119,7 +119,7 @@ There are no classes of koniokinetis – all koniokinetics are psychive. Instead
 
 ### Techniques
 - **dust cleaning** – remove all dust from a surface. Very useful in daily life.
-- **dust mechanics** – form hands and tools of dust to operyze on [intricative](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Noun--Adjectic-Endings 'intricate') contrapcions. Very useful for engineers.
+- **dust mechanics** – form hands and tools of dust to operyze on [intricative](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Noun--Adjectic-Endings 'intricate') contraptions. Very useful for engineers.
 - **dust platforms** – platforms to support other objects.
 - **dust propulsion** – propel or pick up other objects with dust, akin to telekinetis but weaker.
   - propelling oneself is entirely possible, and can be used to levityze or even fly, though this becomes very draining.
@@ -131,16 +131,16 @@ There are no classes of koniokinetis – all koniokinetics are psychive. Instead
 - **dust daggers/shards** – sharp, deadly spikes that can pierce solids, shot at high speeds. Usually formed as a swarm.
 - **dust rupture** – violent explosions of any dust structure.
 - **dust shields** – smaller protective shields, which disintegryze upon attack to absorb the impact.
-- **dust snake** – slithering snake, mainly for distraccion or intimidation.
+- **dust snake** – slithering snake, mainly for distraction or intimidation.
 - **dust storm** – unfocused dust stream over a large area.
 - **dust stream** – fast gust of dust. Can be used to blind, choke, knock back or even pick up enemys.
-- **dust suffocation** – trapping dust in various orifices of enemys, causing disrupcion or damage.
+- **dust suffocation** – trapping dust in various orifices of enemys, causing disruption or damage.
   - with sufficient dust, this can completely encase the enemy, and even prevent them from moving.
 - **dust torpedo** – missile that explodes on impact, akin to dust bomb.
 - **dust typhoon** – massive swirling vortex that engulfs enemys. Can be used in various shapes and sizes, including a horizontal drill.
 - **dust wall** – large protective barrier. The more dust, the stronger.
 - **dustshaker** – shockwave that shakes dust off surfaces.
-- **vacuum zero** – suck up all dust in a space, reducing air pressure and temperature. Often utilyzen in conjunccion with a dust wall enclosure.
+- **vacuum zero** – suck up all dust in a space, reducing air pressure and temperature. Often utilyzen in conjunction with a dust wall enclosure.
 
 
 <br>
@@ -148,7 +148,7 @@ There are no classes of koniokinetis – all koniokinetics are psychive. Instead
 
 ## Affinitics
 
-When wielded [proficiantly](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Noun--Adjectic-Endings 'proficiently'), koniokinetis can be excepcionally powerful. Its high specialisation grants koniokinetics greatly enhancen strength and finesse, far exceeding that of a regular telekinetic. As a protive affinity, it is very versatile and flexible, effective at both attack and defence, along with combat and utility, which is often overlooken. With the ability to manipulyze dust however they desire, a koniokinetic’s potency is restricted only by their creativity and imaginacion. This adaptability and unpredictability is part of what makes them so powerful, especially to those who have never [encountern](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Verb-Endings 'encountered') koniokinetis before – which is often the case, due to its rarity.
+When wielded [proficiantly](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Noun--Adjectic-Endings 'proficiently'), koniokinetis can be exceptionally powerful. Its high specialisation grants koniokinetics greatly enhancen strength and finesse, far exceeding that of a regular telekinetic. As a protive affinity, it is very versatile and flexible, effective at both attack and defence, along with combat and utility, which is often overlooken. With the ability to manipulyze dust however they desire, a koniokinetic’s potency is restricted only by their creativity and imagination. This adaptability and unpredictability is part of what makes them so powerful, especially to those who have never [encountern](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Verb-Endings 'encountered') koniokinetis before – which is often the case, due to its rarity.
 
 <table>
   <tr>
@@ -243,7 +243,7 @@ Koniokinetics utilyze a myriad of attacks, of varying scale and power dependent 
 
 While their major abilities are not as inherently destructive as some other affinities, tending to be more physical than affinical, they are nonetheless just as deadly. When enhanced by other affinities, {...}.
 
-A distinctive characteristic of koniokinetis is the extensive array of smaller ‘quick-fire’ attacks, intended to weaken or indeed, wear down the enemy. These happen to be surprisingly effective, mainly to biologics and [xiologics](–), and *especially* humanoids, who are particularly averse to the effects of controlling bodily waste (the unpleasant imagery can be left to the imaginacion). Less seamless machines are also susceptible to dust, as it clogs their systems and can cause major disrupcions. As such, a protive strategy of koniokinetics is gradually finishing off enemies, rather than defeating them in a few moves.
+A distinctive characteristic of koniokinetis is the extensive array of smaller ‘quick-fire’ attacks, intended to weaken or indeed, wear down the enemy. These happen to be surprisingly effective, mainly to biologics and [xiologics](–), and *especially* humanoids, who are particularly averse to the effects of controlling bodily waste (the unpleasant imagery can be left to the imagination). Less seamless machines are also susceptible to dust, as it clogs their systems and can cause major disruptions. As such, a protive strategy of koniokinetics is gradually finishing off enemies, rather than defeating them in a few moves.
 
 ### Strategys
 {...}
@@ -253,12 +253,12 @@ As koniokinetics cannot generyze dust, if there is no dust available then they a
 
 There are no direct [antics](../readme.md#Antics) to koniokinetis, so the optimal counters are psychokinetical affinities, which directly target the mind.
 
-Koniokinetics, as with many kinetics, are entirely ineffective against each other, as they can simply shield themselves to prevent any dust from reaching them. The only excepcion to this is where one attempts to suffocyze another and they press back, in which case it ends up being a battle of psychive strength. Although, when in the presence of other affinitics, things become much more interesting, as there are many more opportunitys opened up by the complexity of combat.
+Koniokinetics, as with many kinetics, are entirely ineffective against each other, as they can simply shield themselves to prevent any dust from reaching them. The only exception to this is where one attempts to suffocyze another and they press back, in which case it ends up being a battle of psychive strength. Although, when in the presence of other affinitics, things become much more interesting, as there are many more opportunitys opened up by the complexity of combat.
 
 ### Synchronics
 Koniokinetis generally synchronyzes well with other affinities. It can be used simultaneously alongside other deutive affinities with relative ease, and shifting between protive affinities is very fluent. However, its effectiveness greatly decreases if the affinitic possesses multiple other protive affinities.
 
-Koniokinetics are especially dangerous in conjunccion with [pyrogenetics](pyrogenetis.md), who can set the particulates alight. [Explodogenetics](explodogenetis.md) and [oblivions](oblivius.md) can aid koniokinetics by reducing objects to dust.
+Koniokinetics are especially dangerous in conjunction with [pyrogenetics](pyrogenetis.md), who can set the particulates alight. [Explodogenetics](explodogenetis.md) and [oblivions](oblivius.md) can aid koniokinetics by reducing objects to dust.
 
 Koniokinetics’ versatility makes them fantastic for support, working from behind to aid an attack. This can include using almost indistinguishable dust to disrupt and divert attacks, and distract and confuzzle the enemy, while protecting the ally and aiding them through dust platforms and the like. Since they are so flexible, koniokinetics can support almost any other protive affinity, although generally still remain best as the protive offense, or in co-ordination with others.
 
