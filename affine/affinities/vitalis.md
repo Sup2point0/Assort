@@ -254,7 +254,7 @@ One of the most invaluable affinities, the ability to control health.
 
 ### Weaknesses
 
-### Synchronics
+### Synchrony
 
 
 <br>

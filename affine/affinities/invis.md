@@ -205,7 +205,7 @@ One of the oldest affinities, the ability to render oneself invisible.
 
 ### Weaknesses
 
-### Synchronics
+### Synchrony
 
 
 <br>

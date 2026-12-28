@@ -267,7 +267,7 @@
 
 ### Weaknesses
 
-### Synchronics
+### Synchrony
 
 
 <br>

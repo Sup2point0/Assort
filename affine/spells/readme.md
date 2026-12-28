@@ -11,7 +11,7 @@
 | [–](akontizo.md) | *akontizo* | |
 | [restorisation charm](anastrophys.md) | *anastrophys* | |
 | ultra restorisation charm | *anastrophys kalos* | |
-| [darkchoke curse](asphyxiskotadi.md) | *asphyxiskotadi* | suffocyzes target in darkness |
+| [darkchoke curse](asphyxiskotadi.md) | *asphyxiskotadi* | suffocates target in darkness |
 | [searing sparks](fonikospitha.md) | *fonikospitha* | |
 | [hex of terrors](ephialtes) | *ephialtes* | induces nightmares on target |
 | [jinx of fear](fovos.md) | *fovos* | induces fear in target |
