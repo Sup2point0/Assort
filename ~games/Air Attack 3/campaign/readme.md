@@ -1,4 +1,8 @@
 # Campaign
+<!-- #SQUARK live!
+| dest = air-attack-3/campaign
+| series = air-attack-3
+-->
 
 {desc}
 

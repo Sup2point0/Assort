@@ -1,4 +1,8 @@
 # Achievements
+<!-- #SQUARK live!
+| dest = air-attack-3/achivements
+| series = air-attack-3
+-->
 
 | achievement | action | reward |
 | :---------- | :----- | :----- |
