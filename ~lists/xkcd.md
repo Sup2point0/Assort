@@ -1,4 +1,8 @@
 # XKCD
+<!-- #SQUARK live!
+| dest = lists/xkcd
+| series = lists
+-->
 
 A collection of especially brilliant XKCD comics.
 

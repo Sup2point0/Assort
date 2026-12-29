@@ -1,16 +1,11 @@
 # 20 Horrific Places to Find Spiders
-
-<!-- #QUARK live!
-  EXPORT: lists/spiders
-  STYLE: creep
-  DUALITY: dark
-  INDEX: lists
+<!-- #SQUARK live!
+| dest = lists/spiders
+| series = lists
 -->
 
-<!-- #QUARK leave? -->
-> [!TIP]
+> [!Tip]
 > Imagine all this with perhaps a *touch* of colourful language.
-<!-- #QUARK leave. -->
 
 1. In a clothes drawer - Now you little bugger, where have you gone.
 2. Not in the clothes drawer - No. No, no, no, where has it gone. Why isn’t it in here.

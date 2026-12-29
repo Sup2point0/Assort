@@ -15,8 +15,6 @@ I could list all the lists here, but I won’t do that.
 
 On second thoughts...
 
-Nah.
-
 <!-- #SQUARK only?
 
 <script>
