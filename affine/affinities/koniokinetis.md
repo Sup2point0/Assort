@@ -5,7 +5,7 @@
 | capt = Affinity
 | series = affinities / affine
 | tags = long
-| update = 2026 December 25
+| update = 2026 December 29
 -->
 
 A highly specialised derivative of [telekinetis](telekinetis.md), opting to control only dust and other fine particulates.
@@ -119,7 +119,7 @@ There are no classes of koniokinetis – all koniokinetics are psychive. Instead
 
 ### Techniques
 - **dust cleaning** – remove all dust from a surface. Very useful in daily life.
-- **dust mechanics** – form hands and tools of dust to operate on [intricative](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Noun--Adjectic-Endings 'intricate') contraptions. Very useful for engineers.
+- **dust mechanics** – form hands and tools of dust to operate on intricate contraptions. Very useful for engineers.
 - **dust platforms** – platforms to support other objects.
 - **dust propulsion** – propel or pick up other objects with dust, akin to telekinetis but weaker.
   - propelling oneself is entirely possible, and can be used to levitate or even fly, though this becomes very draining.
@@ -148,7 +148,7 @@ There are no classes of koniokinetis – all koniokinetics are psychive. Instead
 
 ## Affinitics
 
-When wielded [proficiantly](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Noun--Adjectic-Endings 'proficiently'), koniokinetis can be exceptionally powerful. Its high specialisation grants koniokinetics greatly enhancen strength and finesse, far exceeding that of a regular telekinetic. As a protive affinity, it is very versatile and flexible, effective at both attack and defence, along with combat and utility, which is often overlooken. With the ability to manipulate dust however they desire, a koniokinetic’s potency is restricted only by their creativity and imagination. This adaptability and unpredictability is part of what makes them so powerful, especially to those who have never [encountern](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/readme.md#Verb-Endings 'encountered') koniokinetis before – which is often the case, due to its rarity.
+When wielded proficiently, koniokinetis can be exceptionally powerful. Its high specialisation grants koniokinetics greatly enhancen strength and finesse, far exceeding that of a regular telekinetic. As a protive affinity, it is very versatile and flexible, effective at both attack and defence, along with combat and utility, which is often overlooken. With the ability to manipulate dust however they desire, a koniokinetic’s potency is restricted only by their creativity and imagination. This adaptability and unpredictability is part of what makes them so powerful, especially to those who have never encountered koniokinetis before – which is often the case, due to its rarity.
 
 <table>
   <tr>
@@ -234,7 +234,7 @@ When wielded [proficiantly](https://github.com/Sup2point0/Antarctica/blob/home/l
 </table>
 
 ### Manipulation
-While dust may not seem like a particularly [potencive](https://github.com/Sup2point0/Antarctica/blob/home/logistics/linque/dict.md#Potencive 'potent') weapon, in the hands of a koniokinetic it is just as deadly as any other. While more dust is always advantageous, opening up possibilitys for greater abilitys, even a small amount is sufficient; besides, in most cases over the course of battle more dust is produced. Using tiny particulates, they can create the sharpest weapons imaginable, compacting them to form ultra-hard structures, and propel other structures with as little as a couple dozen specks of dust.
+While dust may not seem like a particularly potent weapon, in the hands of a koniokinetic it is just as deadly as any other. While more dust is always advantageous, opening up possibilitys for greater abilitys, even a small amount is sufficient; besides, in most cases over the course of battle more dust is produced. Using tiny particulates, they can create the sharpest weapons imaginable, compacting them to form ultra-hard structures, and propel other structures with as little as a couple dozen specks of dust.
 
 An interesting aspect to note is that unlike other kinetics, where a greater amount of substance to control improves vitality, for koniokinetics this is not the case. To illustrate, while a photokinetic would be rather rejuvenated by clouds clearing to reveal fresh sunlight, dust produced during battle only provides more substance for a koniokinetic to control, but does not strengthen or replenish their vitality in any way.
 
