@@ -133,7 +133,8 @@ search {
 		color: white;
 		@include card("light");
 		font-size: 100%;
-		border: none;
+		@include outline-when-focused;
+		outline: none;
 
 		&.current {
 			background: rgb(white, 40%);
@@ -166,7 +167,7 @@ aside {
 		color: white;
 		@include card("light");
 		font-size: 100%;
-		border: none;
+		@include outline-when-focused;
 
 		&.enabled {
 			background: rgb(white, 40%);

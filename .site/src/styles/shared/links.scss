@@ -1,7 +1,8 @@
 @use 'colours' as *;
 
 
-@mixin link($underline: true) {
+@mixin link($underline: true)
+{
 	position: relative;
 	color: $col-assort-light;
 	text-decoration: none;
@@ -39,5 +40,15 @@
 
 	&.dead-link {
 		opacity: 60%;
+	}
+}
+
+
+@mixin outline-when-focused
+{
+	border: 1px solid transparent;
+
+	&:focus-visible {
+		border-color: $col-assort-light;
 	}
 }
