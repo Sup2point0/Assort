@@ -45,50 +45,58 @@ onMount(() => {
 
 
 <search>
-	<input type="search"
-		bind:this={self}
-		bind:value={filters.query}
-		{placeholder}
-	/>
+	<div class="upper">
+		<input type="search"
+			bind:this={self}
+			bind:value={filters.query}
+			{placeholder}
+		/>
 
-	<button class:current={open} onclick={() => open = !open}> Filters </button>
+		<button class:current={open} onclick={() => open = !open}> Filters </button>
+	</div>
+
+	{#if open}
+		<aside transition:slide={{ duration: 1000, easing: expoInOut }}>
+			<table><tbody>
+				<tr>
+					<th> Layout </th>
+					<td>
+						<button class:enabled={filters.view === "list"}
+							onclick={() => filters.view = "list"}
+						> List </button>
+
+						<button class:enabled={filters.view === "grid"}
+							onclick={() => filters.view = "grid"}
+						> Grid </button>
+					</td>
+				</tr>
+				<tr>
+					<th> Show </th>
+					<td>
+						<button class:enabled={filters.show_descriptions}
+							onclick={() => filters.show_descriptions = !filters.show_descriptions}
+						> Description </button>
+
+						<button class:enabled={filters.show_tags}
+							onclick={() => filters.show_tags = !filters.show_tags}
+						> Tags </button>
+					</td>
+				</tr>
+			</tbody></table>
+		</aside>
+	{/if}
 </search>
-
-{#if open}
-	<aside transition:slide={{ duration: 1000, easing: expoInOut }}>
-		<table><tbody>
-			<tr>
-				<th> Layout </th>
-				<td>
-					<button class:enabled={filters.view === "list"}
-						onclick={() => filters.view = "list"}
-					> List </button>
-
-					<button class:enabled={filters.view === "grid"}
-						onclick={() => filters.view = "grid"}
-					> Grid </button>
-				</td>
-			</tr>
-			<tr>
-				<th> Show </th>
-				<td>
-					<button class:enabled={filters.show_descriptions}
-						onclick={() => filters.show_descriptions = !filters.show_descriptions}
-					> Description </button>
-
-					<button class:enabled={filters.show_tags}
-						onclick={() => filters.show_tags = !filters.show_tags}
-					> Tags </button>
-				</td>
-			</tr>
-		</tbody></table>
-	</aside>
-{/if}
 
 
 <style lang="scss">
 
 search {
+	position: sticky;
+	top: 2rem;
+	backdrop-filter: blur(16px);
+}
+
+.upper {
 	display: flex;
 	flex-flow: row nowrap;
 	align-items: stretch;
@@ -148,6 +156,7 @@ search {
 
 aside {
 	padding-top: 1rem;
+	padding-bottom: 0.5rem;
 
 	tr th, tr td {
 		padding-top: 0.25rem;
@@ -155,9 +164,11 @@ aside {
 	}
 
 	th {
+		padding-left: 1rem;
 		padding-right: 1rem;
 		@include font-head;
 		font-weight: normal;
+		text-align: start;
 	}
 
 	button {
