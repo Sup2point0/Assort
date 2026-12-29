@@ -1,5 +1,5 @@
 # Affine
-<!-- #SQUARK live! index! depr!
+<!-- #SQUARK live! index!
 | index = affine
 | dest = affine
 | desc = magic, the way I envision it
