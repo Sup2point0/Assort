@@ -157,33 +157,33 @@ article
 // == TABLES == //
 article
 {
-	table {
+	> table {
 		border-collapse: collapse;
-	}
 
-	tr:nth-child(even) {
-		background: rgb(black, 8%);
-	}
-
-	th, td {
-		padding: 0.4rem 0.6rem;
-		color: white;
-		border: 1px solid $col-line;
-
-		a {
-			@include link;
+		tr:nth-child(even) {
+			background: rgb(black, 8%);
 		}
-	}
 
-	th {
-		@include font-head;
-		font-weight: calc($default-font-weight + 200);
-		background: $col-line;
-		border-bottom: 1px solid $yellow;
-	}
+		th, td {
+			padding: 0.4rem 0.6rem;
+			color: white;
+			border: 1px solid $col-line;
 
-	td {
-		@include font-body;
+			a {
+				@include link;
+			}
+		}
+
+		th {
+			@include font-head;
+			font-weight: calc($default-font-weight + 200);
+			background: $col-line;
+			border-bottom: 1px solid $yellow;
+		}
+
+		td {
+			@include font-body;
+		}
 	}
 }
 
