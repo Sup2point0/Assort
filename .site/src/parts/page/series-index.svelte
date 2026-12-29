@@ -43,7 +43,7 @@ let results = $derived(
 <div style:height="2rem"></div>
 
 <ol class="results {filters.view}">
-	{#each pages as page}
+	{#each results as page}
 		<PageRow {page} {filters} />
 	{/each}
 </ol>
